@@ -1,0 +1,461 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Listening room</title>
+<meta name="claude:search" content="A guided listening app for ten classical pieces, from Bach to Mahler. Pick a piece from the list, play the recording, and watch a moving score and printed themes light up while short notes explain each section, with history and sources below. Deep red header with white score panels. Also called a listening guide, music appreciation player or guided concert program.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#141215);--ink:light-dark(#1b1a1f,#ece9ee);--mute:light-dark(#5d5862,#a8a2ad);
+--vel:light-dark(#6e1b2a,#7d2435);--vel2:light-dark(#8c2a3b,#9b3447);--onvel:#fff;
+--acc:light-dark(#b8790f,#e0a63a);--panel:light-dark(#f3f3f5,#1e1c21);--line:light-dark(#d9d7dd,#34313a);
+--sel:light-dark(#f6e9ec,#2e1d23)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none !important}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 "Source Sans 3",system-ui,sans-serif;overflow-x:clip}
+button,input,textarea{font:inherit;color:inherit}
+button{cursor:pointer}
+:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:700;line-height:1.05;margin:0}
+a{color:inherit;text-underline-offset:3px}
+header{background:var(--vel);color:var(--onvel)}
+.top{max-width:1320px;margin:0 auto;padding:22px 20px 20px;display:flex;gap:16px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.top h1{font-size:clamp(34px,5vw,50px)}
+.top p{margin:4px 0 0;opacity:.9}
+.btn{min-height:44px;padding:0 18px;border-radius:22px;border:2px solid currentColor;background:transparent;font-weight:600}
+header .btn{color:var(--onvel)}
+header .btn:hover{background:rgba(255,255,255,.14)}
+.wrap{max-width:1320px;margin:0 auto;padding:0 20px 48px;display:grid;grid-template-columns:300px minmax(0,1fr);gap:28px}
+aside{padding-top:22px}
+aside h2{font-family:inherit;font-size:14px;font-weight:600;color:var(--mute);margin:0 0 8px}
+#list{list-style:none;margin:0;padding:0;display:grid;gap:4px}
+#list button{width:100%;text-align:start;border:0;background:transparent;border-radius:10px;padding:10px 12px;display:grid;gap:1px;min-height:44px}
+#list button:hover{background:var(--panel)}
+#list button[aria-current=true]{background:var(--vel);color:var(--onvel)}
+#list .y{font-size:13px;color:var(--mute)}
+#list [aria-current=true] .y{color:inherit;opacity:.85}
+#list .t{font-weight:700;line-height:1.25}
+#list .c{font-size:14px}
+aside .btn{margin-top:16px;width:100%;color:var(--vel2);border-color:var(--vel2)}
+main{padding-top:22px}
+#who{color:var(--mute);font-weight:600}
+#title{font-size:clamp(32px,4.4vw,48px);margin-top:4px}
+#part{font-size:clamp(22px,2.6vw,28px);margin-top:4px;font-family:"Cormorant Garamond",Georgia,serif;font-weight:600}
+#mark{color:var(--mute);margin:6px 0 0}
+.player{display:flex;gap:14px;align-items:center;margin:18px 0 10px}
+#play{width:56px;height:56px;border-radius:50%;border:0;background:var(--vel);color:var(--onvel);flex:none;display:grid;place-items:center}
+#play svg{width:24px;height:24px;fill:currentColor}
+.bar{flex:1;display:grid;gap:4px}
+.ticks{position:relative;height:18px}
+.ticks button{position:absolute;top:0;width:22px;height:22px;margin-left:-11px;border:0;background:transparent;padding:0;display:grid;place-items:center}
+.ticks button::after{content:"";width:3px;height:14px;border-radius:2px;background:var(--mute)}
+.ticks button.on::after{background:var(--acc);width:4px}
+#seek{width:100%;accent-color:var(--vel2);height:28px;margin:0}
+.times{display:flex;justify-content:space-between;font-size:14px;color:var(--mute);font-variant-numeric:tabular-nums}
+.score{background:var(--panel);border-radius:14px;padding:14px;display:grid;gap:12px}
+#rollbox{display:grid;gap:10px}
+#roll{width:100%;height:clamp(200px,34vh,330px);display:block;border-radius:8px;background:var(--bg)}
+#chips{display:flex;flex-wrap:wrap;gap:6px}
+.chip{display:inline-flex;align-items:center;gap:6px;font-size:14px;padding:3px 10px 3px 8px;border-radius:14px;background:var(--bg);color:var(--mute);border:1px solid var(--line)}
+.chip i{width:10px;height:10px;border-radius:3px;background:var(--c);opacity:.45}
+.chip.on{color:var(--ink);font-weight:600;border-color:var(--c)}
+.chip.on i{opacity:1}
+.cap{font-size:14px;color:var(--mute);margin:0}
+#instr{margin:0}
+#ex{display:grid;gap:10px}
+.exc{background:var(--bg);border-radius:10px;padding:10px 12px;border:2px solid transparent;transition:border-color .3s}
+.exc.on{border-color:var(--acc)}
+.exc h3{font-family:inherit;font-size:15px;font-weight:700;margin:0 0 2px;display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.exc h3 .now{font-size:12px;font-weight:700;color:var(--bg);background:var(--acc);border-radius:8px;padding:1px 8px;display:none}
+.exc.on h3 .now{display:inline}
+.exc .abc{color:var(--ink)}
+.exc .abc svg{max-width:100%}
+.exc .abc path,.exc .abc text{fill:currentColor}
+.exc .abc .hl path,.exc .abc .hl text,.exc .abc path.hl,.exc .abc text.hl{fill:var(--acc)}
+.exc .abc .abcjs-staff path, .exc .abc .abcjs-staff-extra path{fill:currentColor}
+.exc p{margin:4px 0 0;font-size:15px;color:var(--mute)}
+#nowcard{margin:22px 0 0;display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 16px;align-items:baseline}
+#nowcard .k{font-size:14px;font-weight:700;color:var(--vel2);grid-column:1/-1}
+#nowcard .tm{font-variant-numeric:tabular-nums;color:var(--mute)}
+#nowcard h3{font-size:30px}
+#nowcard p{grid-column:1/-1;margin:2px 0 0;font-size:19px;max-width:68ch}
+section.more{margin-top:34px}
+section.more>h2{font-size:30px;margin-bottom:10px}
+#intro{margin:0 0 14px;max-width:70ch}
+#events{list-style:none;margin:0;padding:0;display:grid;gap:2px}
+#events li{border-radius:10px;padding:4px 12px 10px;display:grid;grid-template-columns:4.2em minmax(0,1fr);gap:0 12px}
+#events li.on{background:var(--sel)}
+#events li:hover{background:var(--panel)}#events li.on:hover{background:var(--sel)}
+#events .evb{grid-column:1/-1;display:grid;grid-template-columns:4.2em minmax(0,1fr);gap:12px;text-align:start;border:0;background:transparent;padding:6px 0 2px;min-height:44px;align-items:center}
+#events .tm{font-variant-numeric:tabular-nums;color:var(--mute);font-weight:600}
+#events .ti{font-weight:700}
+#events .tx{grid-column:2;color:var(--ink);max-width:70ch}
+.tag{border:0;background:transparent;padding:0 2px;font-size:12px;font-weight:700;color:var(--vel2);vertical-align:super;line-height:1}
+dl{display:grid;grid-template-columns:minmax(7em,auto) minmax(0,1fr);gap:8px 18px;margin:0;max-width:80ch}
+dt{font-weight:700}dd{margin:0}
+details{margin-top:34px;border-top:1px solid var(--line);padding-top:14px}
+summary{font-family:"Cormorant Garamond",Georgia,serif;font-weight:700;font-size:28px;cursor:pointer;min-height:44px}
+#hist{margin:10px 0 0;padding-left:1.4em;display:grid;gap:8px;max-width:72ch}
+#credits{font-size:15px;max-width:80ch}
+#credits h3{font-family:inherit;font-size:15px;font-weight:700;margin:14px 0 4px}
+#credits p{margin:0 0 6px}
+#srcs{list-style:none;padding:0;margin:0;display:grid;gap:6px}
+#srcs li{display:grid;grid-template-columns:3.6em minmax(0,1fr);gap:8px}
+#srcs li.flash{background:var(--sel);border-radius:6px}
+#srcs b{color:var(--vel2)}
+#srcs a,#credits a{overflow-wrap:anywhere}
+#msg{color:var(--mute)}
+.ov{position:fixed;inset:0;background:rgba(10,8,12,.55);display:none;place-items:center;padding:16px;z-index:9}
+.ov.open{display:grid}
+.dlg{background:var(--bg);color:var(--ink);border-radius:16px;padding:22px;width:min(520px,100%);max-height:calc(100vh - 32px);overflow:auto}
+.dlg h2{font-size:32px;margin-bottom:6px}
+.dlg label{display:block;font-weight:600;margin:12px 0 4px}
+.dlg input,.dlg textarea{width:100%;font-size:16px;padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:var(--bg)}
+.dlg textarea{min-height:90px;resize:vertical}
+.row{display:flex;gap:10px;justify-content:flex-end;margin-top:16px;flex-wrap:wrap}
+.pri{background:var(--vel);color:var(--onvel);border-color:var(--vel)}
+.dlg .btn{color:var(--ink)}.dlg .pri{color:var(--onvel)}
+#sent p{margin:8px 0}
+#sent code{overflow-wrap:anywhere;font-size:15px}
+@media(max-width:900px){
+ .wrap{grid-template-columns:minmax(0,1fr);gap:8px}
+ aside{padding-top:14px}
+ #list{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:8px;padding-bottom:6px}
+ #list li{flex:0 0 220px;scroll-snap-align:start}
+ #list button{background:var(--panel);height:100%}
+ aside .btn{display:none}
+}
+@media(max-width:600px){#nowcard h3{font-size:26px}#nowcard p{font-size:18px}#events li,#events .evb{grid-template-columns:3.6em minmax(0,1fr)}}
+@media(prefers-reduced-motion:reduce){.exc{transition:none}}
+</style>
+</head>
+<body>
+<header><div class="top"><div><h1>Listening room</h1><p>Ten pieces, with notes that follow the music.</p></div><button class="btn" id="req1" type="button">Request a piece</button></div></header>
+<div class="wrap">
+<aside><h2>Pieces, in the order they were written</h2><ol id="list"></ol><button class="btn" id="req2" type="button">Request a piece</button></aside>
+<main>
+<p id="msg">Loading the pieces…</p>
+<div id="piece" hidden>
+ <div id="who"></div>
+ <h2 id="title"></h2>
+ <div id="part"></div>
+ <p id="mark"></p>
+ <div class="player">
+  <button id="play" type="button" aria-label="Play"><svg viewBox="0 0 24 24" id="ico"><path d="M7 4l13 8-13 8z"/></svg></button>
+  <div class="bar"><div class="ticks" id="ticks"></div><input id="seek" type="range" min="0" max="100" step="0.1" value="0" aria-label="Position in the recording"><div class="times"><span id="cur">0:00</span><span id="dur">0:00</span></div></div>
+ </div>
+ <div class="score">
+  <div id="rollbox"><canvas id="roll" aria-label="Moving score: each bar is a note, colored by instrument; the line marks what you hear now"></canvas><div id="chips" aria-live="off"></div><p class="cap" id="rollcap">Moving score: each bar is a note, placed by pitch and colored by instrument. The gold line is what you hear now. A label lights up while that part plays.</p></div>
+  <p id="instr"></p>
+  <div id="ex"></div>
+ </div>
+ <div id="nowcard" aria-live="polite"></div>
+ <section class="more"><h2>Listening guide</h2><p id="intro"></p><ol id="events"></ol></section>
+ <section class="more"><h2>About the piece</h2><dl id="facts"></dl></section>
+ <details id="histbox"><summary>History and stories</summary><ol id="hist"></ol></details>
+ <details id="credbox" open><summary>Recording, score and sources</summary><div id="credits"></div></details>
+</div>
+<audio id="au" preload="metadata"></audio>
+</main>
+</div>
+<div class="ov" id="ov" role="dialog" aria-modal="true" aria-labelledby="dh"><div class="dlg">
+ <form id="form"><h2 id="dh">Request a piece</h2><p>Tell Kavish which piece to add. This opens an email in your email app, ready to send.</p>
+  <label for="f1">Piece</label><input id="f1" required autocomplete="off" placeholder="For example, Schubert, Symphony No. 8">
+  <label for="f2">Performer or recording you like (optional)</label><input id="f2" autocomplete="off">
+  <label for="f3">Anything else (optional)</label><textarea id="f3"></textarea>
+  <div class="row"><button class="btn" type="button" id="cancel">Cancel</button><button class="btn pri" type="submit">Write the email</button></div></form>
+ <div id="sent" hidden><h2>Almost done</h2><p>Your email app opens with the request. Check it and press <b>Send</b> there.</p><p>If no email app opens, <a id="mail2" href="#">open the email again</a>, or write to <code id="addr"></code> and copy the request text:</p><p><code id="body"></code></p><div class="row"><button class="btn" type="button" id="copy">Copy the text</button><button class="btn pri" type="button" id="done">Close</button></div></div>
+</div></div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/abcjs/6.7.3/abcjs-basic-min.min.js"></script>
+<script>
+{
+const $ = s => document.querySelector(s);
+const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const fmt = t => { t = Math.max(0, Math.floor(t || 0)); return Math.floor(t / 60) + ':' + String(t % 60).padStart(2, '0'); };
+const ADDR = 'kmbrgandhi@gmail.com';
+const KEY = 'listening-room-v1';
+const COL = {
+  light: {st:'#257de0', br:'#f47230', ww:'#00b894', vo:'#f2a600', pc:'#ee7fac', kb:'#257de0', kb2:'#f47230', kb3:'#00b894'},
+  dark:  {st:'#338ced', br:'#e76624', ww:'#00a888', vo:'#d28e05', pc:'#e24d8b', kb:'#338ced', kb2:'#e76624', kb3:'#00a888'}};
+const au = $('#au'), seek = $('#seek'), canvas = $('#roll');
+let G = null, P = null, roll = null, store = {}, raf = 0, lastEv = -2, lastEx = '', lastChips = '', exState = [];
+
+try { store = JSON.parse(localStorage.getItem(KEY) || '{}') || {}; } catch (e) { store = {}; }
+const save = () => { try { localStorage.setItem(KEY, JSON.stringify(store)); } catch (e) {} };
+const dark = () => { const t = document.documentElement.dataset.theme; return t ? t === 'dark' : matchMedia('(prefers-color-scheme: dark)').matches; };
+
+function tags(text) {
+  return esc(text).replace(/\s*\[([A-Za-z-]+(?:; [A-Za-z-]+)*)\]/g, (m, g) =>
+    ' <span class="tags">' + g.split('; ').map(t => {
+      const s = (P.sources.find(x => x.tag === t) || {}).text || '';
+      return '<button type="button" class="tag" data-tag="' + esc(t) + '" title="' + esc(s) + '">' + esc(t) + '</button>';
+    }).join('') + '</span>');
+}
+
+function lower(arr, v) { let lo = 0, hi = arr.length; while (lo < hi) { const m = (lo + hi) >> 1; if (arr[m] < v) lo = m + 1; else hi = m; } return lo; }
+
+function curBar(t) {
+  if (!roll) return null;
+  const i = lower(roll.bt, t + 1e-6) - 1;
+  if (i < 0) return null;
+  // between the last bar and the end, or inside a long gap, still count as that bar
+  return roll.bn[i];
+}
+
+function renderList() {
+  $('#list').innerHTML = G.pieces.map(p =>
+    '<li><button type="button" data-id="' + esc(p.id) + '"><span class="y">' + esc(p.year) + ' · ' + fmt(p.dur) + '</span><span class="t">' + esc(p.short) + '</span><span class="c">' + esc(p.composer) + '</span></button></li>').join('');
+}
+
+function renderExcerpts() {
+  const box = $('#ex');
+  exState = [];
+  if (!P.excerpts.length) { box.innerHTML = '<p class="cap">Wikipedia has no printed example for this movement. Follow the moving score above.</p>'; return; }
+  box.innerHTML = P.excerpts.map((x, i) =>
+    '<div class="exc" id="exc' + i + '"><h3>' + esc(x.title) + '<span class="now">Now</span></h3><div class="abc" id="abc' + i + '"></div>' +
+    (x.note ? '<p>' + tags(x.note) + '</p>' : '') + '</div>').join('');
+  P.excerpts.forEach((x, i) => {
+    const el = $('#abc' + i), w = Math.max(260, el.clientWidth - 8);
+    let n = 0;
+    try {
+      ABCJS.renderAbc(el, x.abc, {add_classes: true, staffwidth: w, wrap: {minSpacing: 1.6, maxSpacing: 2.6, preferredMeasuresPerLine: w < 520 ? 2 : 4}, paddingtop: 4, paddingbottom: 4, paddingleft: 0, paddingright: 0, scale: w < 520 ? 0.85 : 1});
+      el.querySelectorAll('[class*="abcjs-mm"]').forEach(node => { const m = /abcjs-mm(\d+)/.exec(node.getAttribute('class')); if (m) n = Math.max(n, +m[1] + 1); });
+    } catch (e) { el.textContent = 'This example could not be drawn.'; }
+    exState.push({x, n, hl: -1});
+  });
+}
+
+function renderPiece() {
+  $('#who').textContent = P.composer;
+  $('#title').textContent = P.title;
+  $('#part').textContent = P.part;
+  $('#mark').textContent = P.marking;
+  $('#dur').textContent = fmt(P.dur);
+  seek.max = P.dur;
+  $('#ticks').innerHTML = P.events.map((e, i) =>
+    '<button type="button" data-t="' + e.t + '" data-i="' + i + '" style="left:' + (e.t / P.dur * 100).toFixed(3) + '%" aria-label="Go to ' + esc(e.title) + ', ' + fmt(e.t) + '" title="' + fmt(e.t) + ' ' + esc(e.title) + '"></button>').join('');
+  $('#rollbox').hidden = !P.roll;
+  $('#instr').innerHTML = P.instruments ? '<b>Instruments:</b> ' + tags(P.instruments) : '';
+  $('#instr').hidden = !P.instruments;
+  $('#intro').innerHTML = tags(P.intro);
+  $('#events').innerHTML = P.events.map((e, i) =>
+    '<li id="ev' + i + '"><button type="button" class="evb" data-t="' + e.t + '"><span class="tm">' + fmt(e.t) + '</span><span class="ti">' + esc(e.title) + '</span></button><div class="tx">' + tags(e.text) + '</div></li>').join('');
+  $('#facts').innerHTML = P.facts.map(f => '<dt>' + esc(f.k) + '</dt><dd>' + tags(f.v) + '</dd>').join('');
+  $('#hist').innerHTML = P.history.map(h => '<li>' + tags(h) + '</li>').join('');
+  $('#histbox').querySelector('summary').textContent = 'History and stories (' + P.history.length + ')';
+  const r = P.recording, s = P.score;
+  $('#credits').innerHTML =
+    '<h3>Recording</h3><p>' + esc(r.who) + '. License: ' + esc(r.license) + '. <a href="' + esc(r.page) + '" target="_blank" rel="noopener">Recording page</a>' +
+    (r.extra ? '. Musopen: <a href="' + esc(r.extra) + '" target="_blank" rel="noopener">' + esc(r.extra) + '</a>' : '') + '.</p>' +
+    (s ? '<h3>Score data for the moving score</h3><p>' + esc(s.text) + '. <a href="' + esc(s.page) + '" target="_blank" rel="noopener">Score page</a>.</p>' : '') +
+    (P.excerpts.length ? '<h3>Printed examples</h3><p>From Wikipedia (CC BY-SA 4.0); see the sources marked W or WF. They were converted from LilyPond to ABC notation and drawn with abcjs. Where a theme is tied to the recording, its bars light up as you hear them.</p>' : '') +
+    '<h3>Sources</h3><ul id="srcs">' + P.sources.map(x => '<li id="src-' + esc(x.tag) + '"><b>' + esc(x.tag) + '</b><span>' + esc(x.text) + (x.url ? ' <a href="' + esc(x.url) + '" target="_blank" rel="noopener">Open</a>' : '') + '</span></li>').join('') + '</ul>';
+  document.querySelectorAll('#list button').forEach(b => b.setAttribute('aria-current', String(b.dataset.id === P.id)));
+  lastEv = -2; lastEx = ''; lastChips = '';
+  renderExcerpts();
+  $('#chips').innerHTML = P.roll ? '<span class="cap">Loading the moving score…</span>' : '';
+}
+
+async function loadRoll(id) {
+  const res = await fetch('data/' + id + '.json');
+  const total = +res.headers.get('Content-Length') || 0;
+  let got = 0; const parts = [];
+  const rd = res.body && res.body.getReader ? res.body.getReader() : null;
+  if (!rd) return res.json();
+  for (;;) {
+    const {done, value} = await rd.read();
+    if (done) break;
+    parts.push(value); got += value.length;
+    if (P && P.id === id) $('#chips').innerHTML = '<span class="cap">Loading the moving score… ' + Math.round(got / 1024) + ' KB' + (total ? ' of ' + Math.round(total / 1024) + ' KB' : '') + '</span>';
+  }
+  const buf = new Uint8Array(got); let o = 0; for (const p of parts) { buf.set(p, o); o += p.length; }
+  return JSON.parse(new TextDecoder().decode(buf));
+}
+
+function prepRoll(d) {
+  const N = d.notes, n = N.length / 4, idx = [...Array(n).keys()].sort((a, b) => N[a * 4] - N[b * 4]);
+  const s = new Float32Array(n), e = new Float32Array(n), p = new Uint8Array(n), tr = new Uint8Array(n);
+  let lo = 127, hi = 0, maxD = 0;
+  idx.forEach((k, i) => { s[i] = N[k * 4] / 100; e[i] = s[i] + N[k * 4 + 1] / 100; p[i] = N[k * 4 + 2]; tr[i] = N[k * 4 + 3];
+    lo = Math.min(lo, p[i]); hi = Math.max(hi, p[i]); maxD = Math.max(maxD, e[i] - s[i]); });
+  const bars = d.bars.slice().sort((a, b) => a[1] - b[1]);
+  return {s, e, p, tr, n, lo: lo - 1, hi: hi + 1, maxD, tracks: d.tracks, bt: bars.map(b => b[1]), bn: bars.map(b => b[0])};
+}
+
+function renderChips() {
+  const c = COL[dark() ? 'dark' : 'light'];
+  $('#chips').innerHTML = roll.tracks.map((t, i) => '<span class="chip" id="chip' + i + '" style="--c:' + c[t.family] + '"><i></i>' + esc(t.label) + '</span>').join('');
+  lastChips = '';
+}
+
+function drawRoll(now) {
+  if (!roll || $('#rollbox').hidden) return;
+  const dpr = window.devicePixelRatio || 1, W = canvas.clientWidth, H = canvas.clientHeight;
+  if (!W) return;
+  if (canvas.width !== Math.round(W * dpr) || canvas.height !== Math.round(H * dpr)) { canvas.width = Math.round(W * dpr); canvas.height = Math.round(H * dpr); }
+  const x = canvas.getContext('2d'), c = COL[dark() ? 'dark' : 'light'];
+  x.setTransform(dpr, 0, 0, dpr, 0, 0);
+  x.clearRect(0, 0, W, H);
+  const win = W < 600 ? 7 : 11, px = W / win, x0 = Math.round(W * 0.24), t0 = now - x0 / px, t1 = now + (W - x0) / px;
+  const rows = roll.hi - roll.lo + 1, rh = (H - 10) / rows, nh = Math.max(2.5, Math.min(9, rh - 1));
+  x.fillStyle = dark() ? 'rgba(255,255,255,.07)' : 'rgba(0,0,0,.07)';
+  for (let i = Math.max(0, lower(roll.bt, t0)); i < roll.bt.length && roll.bt[i] <= t1; i++) x.fillRect(Math.round(x0 + (roll.bt[i] - now) * px), 0, 1, H);
+  const on = new Set();
+  for (let i = lower(roll.s, t0 - roll.maxD); i < roll.n && roll.s[i] <= t1; i++) {
+    const s = roll.s[i], e = roll.e[i];
+    if (e < t0) continue;
+    const xs = x0 + (s - now) * px, w = Math.max(2, (e - s) * px - 2), y = 5 + (roll.hi - roll.p[i]) * rh + (rh - nh) / 2;
+    const sounding = s <= now && e > now;
+    if (sounding) on.add(roll.tr[i]);
+    x.globalAlpha = sounding ? 1 : (e <= now ? 0.28 : 0.62);
+    x.fillStyle = c[roll.tracks[roll.tr[i]].family];
+    x.beginPath();
+    if (x.roundRect) x.roundRect(xs, y, w, nh, Math.min(2, nh / 2)); else x.rect(xs, y, w, nh);
+    x.fill();
+  }
+  x.globalAlpha = 1;
+  x.fillStyle = dark() ? '#e0a63a' : '#b8790f';
+  x.fillRect(x0 - 1, 0, 2, H);
+  const key = [...on].sort().join(',');
+  if (key !== lastChips) {
+    lastChips = key;
+    roll.tracks.forEach((t, i) => { const el = $('#chip' + i); if (el) el.classList.toggle('on', on.has(i)); });
+  }
+}
+
+function update(now) {
+  $('#cur').textContent = fmt(now);
+  if (document.activeElement !== seek) seek.value = now;
+  let ei = -1;
+  P.events.forEach((e, i) => { if (e.t <= now + 0.05) ei = i; });
+  if (ei !== lastEv) {
+    lastEv = ei;
+    document.querySelectorAll('#events li').forEach((li, i) => li.classList.toggle('on', i === ei));
+    document.querySelectorAll('#ticks button').forEach((b, i) => b.classList.toggle('on', i === ei));
+    const e = P.events[Math.max(0, ei)];
+    $('#nowcard').innerHTML = '<span class="k">' + (ei < 0 ? 'Coming up' : 'Now') + '</span><span class="tm">' + fmt(e.t) + '</span><h3>' + esc(e.title) + '</h3><p>' + tags(e.text) + '</p>';
+  }
+  const bar = curBar(now), evx = ei >= 0 ? P.events[ei].ex : null;
+  const states = exState.map(st => {
+    const x = st.x; let on = false, hl = -1;
+    if (x.anchor != null && bar != null) { const k = bar - x.anchor; if (k >= 0 && k < st.n) { on = true; hl = k; } }
+    if (x.glow) on = on || x.glow.some(g => now >= g[0] && now < g[1]);
+    if (!on && evx === x.id && x.anchor == null && !x.glow) on = true;
+    return [on, hl];
+  });
+  const key = JSON.stringify(states);
+  if (key !== lastEx) {
+    lastEx = key;
+    states.forEach(([on, hl], i) => {
+      const st = exState[i], box = $('#exc' + i);
+      if (box) box.classList.toggle('on', on);
+      if (st.hl !== hl) {
+        document.querySelectorAll('#abc' + i + ' .hl').forEach(el => el.classList.remove('hl'));
+        if (hl >= 0) document.querySelectorAll('#abc' + i + ' .abcjs-mm' + hl).forEach(el => el.classList.add('hl'));
+        st.hl = hl;
+      }
+    });
+  }
+  drawRoll(now);
+}
+
+function loop() { update(au.currentTime); raf = au.paused ? 0 : requestAnimationFrame(loop); }
+
+async function choose(id, keepHash) {
+  const p = G.pieces.find(x => x.id === id) || G.pieces[0];
+  if (P && P.id === p.id) return;
+  if (P) { store.pos = store.pos || {}; store.pos[P.id] = au.currentTime; }
+  au.pause();
+  P = p; roll = null;
+  store.piece = p.id; save();
+  if (!keepHash && location.hash !== '#' + p.id) { try { history.replaceState(null, '', '#' + p.id); } catch (e) {} }
+  $('#msg').hidden = true; $('#piece').hidden = false;
+  renderPiece();
+  au.src = p.audio;
+  const start = (store.pos && store.pos[p.id]) || 0;
+  au.addEventListener('loadedmetadata', () => { if (start && start < p.dur - 2) au.currentTime = start; update(au.currentTime); }, {once: true});
+  update(0);
+  if (p.roll) {
+    try { const d = await loadRoll(p.id); if (P !== p) return; roll = prepRoll(d); renderChips(); update(au.currentTime); }
+    catch (e) { $('#chips').innerHTML = '<span class="cap">The moving score could not be loaded.</span>'; }
+  }
+}
+
+function setIcon() {
+  const playing = !au.paused;
+  $('#play').setAttribute('aria-label', playing ? 'Pause' : 'Play');
+  $('#ico').innerHTML = playing ? '<path d="M6 4h4v16H6zM14 4h4v16h-4z"/>' : '<path d="M7 4l13 8-13 8z"/>';
+}
+
+function jump(t) { au.currentTime = Math.max(0, Math.min(P.dur - 0.1, +t)); update(au.currentTime); if (au.paused) au.play().catch(() => {}); }
+
+$('#play').addEventListener('click', () => { if (au.paused) au.play().catch(() => { $('#nowcard').insertAdjacentHTML('afterbegin', '<span class="k">The recording could not start. Try again.</span>'); }); else au.pause(); });
+au.addEventListener('play', () => { setIcon(); if (!raf) raf = requestAnimationFrame(loop); });
+au.addEventListener('pause', () => { setIcon(); if (P) { store.pos = store.pos || {}; store.pos[P.id] = au.currentTime; save(); } });
+au.addEventListener('seeked', () => update(au.currentTime));
+au.addEventListener('ended', () => { if (P) { store.pos = store.pos || {}; store.pos[P.id] = 0; save(); } });
+au.addEventListener('error', () => { $('#nowcard').innerHTML = '<span class="k">The recording could not be loaded.</span>'; });
+seek.addEventListener('input', () => { au.currentTime = +seek.value; update(+seek.value); });
+document.addEventListener('click', e => {
+  const g = e.target.closest('.tag');
+  if (g) { const li = document.getElementById('src-' + g.dataset.tag); if (li) { $('#credbox').open = true; li.scrollIntoView({behavior: 'smooth', block: 'center'}); li.classList.add('flash'); setTimeout(() => li.classList.remove('flash'), 1600); } return; }
+  const t = e.target.closest('[data-t]');
+  if (t) { jump(t.dataset.t); return; }
+  const b = e.target.closest('#list button');
+  if (b) choose(b.dataset.id);
+}, true);
+document.addEventListener('keydown', e => {
+  if (!P || e.target.closest('input,textarea,button,summary') || $('#ov').classList.contains('open')) return;
+  if (e.key === ' ') { e.preventDefault(); $('#play').click(); }
+  else if (e.key === 'ArrowRight') { au.currentTime = Math.min(P.dur, au.currentTime + 5); update(au.currentTime); }
+  else if (e.key === 'ArrowLeft') { au.currentTime = Math.max(0, au.currentTime - 5); update(au.currentTime); }
+});
+window.addEventListener('hashchange', () => { const id = location.hash.slice(1); if (G && G.pieces.some(p => p.id === id)) choose(id, true); });
+let rt = 0;
+const ro = new ResizeObserver(() => { clearTimeout(rt); rt = setTimeout(() => { if (P) { renderExcerpts(); lastEx = ''; update(au.currentTime); } }, 250); });
+ro.observe($('#ex'));
+matchMedia('(prefers-color-scheme: dark)').addEventListener('change', () => { if (roll) { renderChips(); update(au.currentTime); } });
+new MutationObserver(() => { if (roll) { renderChips(); update(au.currentTime); } }).observe(document.documentElement, {attributes: true, attributeFilter: ['data-theme']});
+
+// Request a piece
+const ov = $('#ov');
+let mailHref = '';
+function openReq() { $('#form').hidden = false; $('#sent').hidden = true; ov.classList.add('open'); $('#f1').focus(); }
+function closeReq() { ov.classList.remove('open'); $('#req1').focus(); }
+$('#req1').addEventListener('click', openReq);
+$('#req2').addEventListener('click', openReq);
+$('#cancel').addEventListener('click', closeReq);
+$('#done').addEventListener('click', closeReq);
+ov.addEventListener('keydown', e => { if (e.key === 'Escape') closeReq(); });
+ov.addEventListener('click', e => { if (e.target === ov) closeReq(); });
+$('#form').addEventListener('submit', e => {
+  e.preventDefault();
+  const piece = $('#f1').value.trim(), perf = $('#f2').value.trim(), more = $('#f3').value.trim();
+  if (!piece) return;
+  const body = 'Please add this piece to the listening room:\n\n' + piece + (perf ? '\nPerformer or recording: ' + perf : '') + (more ? '\n\n' + more : '') + (P ? '\n\n(I was listening to: ' + P.short + ')' : '');
+  mailHref = 'mailto:' + ADDR + '?subject=' + encodeURIComponent('Listening room request: ' + piece) + '&body=' + encodeURIComponent(body);
+  $('#mail2').href = mailHref;
+  $('#addr').textContent = ADDR;
+  $('#body').textContent = body;
+  $('#form').hidden = true; $('#sent').hidden = false;
+  try { window.location.href = mailHref; } catch (err) {}
+});
+$('#copy').addEventListener('click', () => {
+  navigator.clipboard.writeText($('#body').textContent).then(() => { $('#copy').textContent = 'Copied'; }, () => { $('#copy').textContent = 'Select the text above to copy it'; });
+});
+
+fetch('guide.json').then(r => r.json()).then(g => {
+  G = g;
+  renderList();
+  const h = location.hash.slice(1);
+  choose(G.pieces.some(p => p.id === h) ? h : (store.piece && G.pieces.some(p => p.id === store.piece) ? store.piece : G.pieces[0].id), G.pieces.some(p => p.id === h));
+}).catch(() => { $('#msg').textContent = 'The pieces could not be loaded. Reload the page to try again.'; });
+}
+</script>
+</body>
+</html>

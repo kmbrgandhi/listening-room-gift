@@ -1,0 +1,1276 @@
+{
+ "pieces": [
+  {
+   "id": "bwv565",
+   "year": "Date uncertain",
+   "composer": "Johann Sebastian Bach",
+   "title": "Toccata and Fugue in D minor, BWV 565",
+   "part": "Complete work",
+   "short": "Toccata and Fugue in D minor",
+   "marking": "Toccata, fugue and a closing recitativo · D minor · organ",
+   "roll": true,
+   "intro": "Organ music in three parts: a free toccata, a strict fugue in four voices, and a free closing section marked recitativo. It is an example of the north German stylus phantasticus. [W]",
+   "events": [
+    {
+     "t": 0.0,
+     "title": "The opening flourish",
+     "ex": "toccata",
+     "text": "A single line, doubled in octaves, starts with a quick mordent. It falls to a diminished seventh chord that is built one note at a time, then settles on a D major chord. [W] Next come loosely connected passages, one with the pedal moving to A minor, and the toccata closes on a suspended chord in D minor. [W]"
+    },
+    {
+     "t": 123.54,
+     "title": "The fugue begins",
+     "text": "One voice plays the fugue subject alone. It is all sixteenth notes and keeps returning to the note A, an implied pedal point. [W; S] The answer comes in the subdominant, not the usual dominant. [W]",
+     "ex": null
+    },
+    {
+     "t": 268.3,
+     "title": "A long trill",
+     "text": "Listen for a trill that runs through bars 86 to 90. [W]",
+     "ex": null
+    },
+    {
+     "t": 339.9,
+     "title": "The pedals alone",
+     "text": "Only the feet play: the pedals state the fugue subject by themselves. Wikipedia calls this \"a unique feature for a Baroque fugue\". [W; S]",
+     "ex": null
+    },
+    {
+     "t": 394.5,
+     "title": "A surprise chord",
+     "text": "After the last entry of the subject, the fugue stops on a sustained B-flat major chord. [W; S]",
+     "ex": null
+    },
+    {
+     "t": 397.8,
+     "title": "The closing recitativo",
+     "text": "A free closing section, marked recitativo, ends the work on a D minor chord. [W; S]",
+     "ex": null
+    }
+   ],
+   "excerpts": [
+    {
+     "id": "toccata",
+     "title": "The opening of the toccata",
+     "abc": "X:1\nM:4/4\nL:1/16\nQ:\"Adagio\" \n%%score { (11 12) (21 22) 31 }\nK:C\nV:11 clef=treble\n!fermata!!mordent!a2z/ g/4f/4e/4d/4^c/ dz !fermata!z2 !fermata!!mordent!A2z/ E/F/^C/ Dz !fermata!z2 |x12 !arpeggio![_B,^CE]4- |[_B,^CE]4 D4\nV:12 clef=treble\n!fermata!!mordent!A2x/ G/4F/4E/4D/4^C/ Dx3 x8 |x16 |x4 A,4\nV:21 clef=bass\nx8 !fermata!!mordent!A,2z/ E,/F,/^C,/ D,z !fermata!z2 |!fermata!!mordent!A,2z/ G,/4F,/4E,/4D,/4^C,/ D,z !fermata!z2 z4 !arpeggio![C,E,G,]4- |[^C,E,G,]4- G,E,^F,2\nV:22 clef=bass\nx16 |!fermata!!mordent!A,,2x/ G,,/4F,,/4E,,/4D,,/4^C,,/ D,,x3 x8 |x4 D,4\nV:31 clef=bass\nz16 |z8 D,,8- |D,,8\n",
+     "anchor": 1,
+     "src": "W"
+    }
+   ],
+   "facts": [
+    {
+     "k": "Written",
+     "v": "Uncertain. Wikipedia gives \"between 1704 and the 1750s\". The Netherlands Bach Society gives 1703–1707, in Arnstadt. [W; NBS]"
+    },
+    {
+     "k": "Earliest copy",
+     "v": "No manuscript in Bach's hand survives. The oldest copy, by Johannes Ringk, is undated and is in the Berlin State Library. [W]"
+    },
+    {
+     "k": "Published",
+     "v": "1833. Felix Mendelssohn played it to critical acclaim in 1840. [W]"
+    },
+    {
+     "k": "Instrument",
+     "v": "Organ. [W]"
+    }
+   ],
+   "history": [
+    "Leopold Stokowski's 1927 orchestral arrangement opens Walt Disney's film Fantasia (1940). [W]",
+    "Authorship is debated. In 1981 Peter Williams questioned it and suggested that the piece is an organ arrangement of a lost violin work. Christoph Wolff defends Bach's authorship, and the standard catalog of Bach's works keeps it under his name. [W]",
+    "Rolf Dietrich Claus noted that the first measure has a C-sharp, a note that organs of Bach's time rarely had. [W]",
+    "One passage in the fugue is an exact copy of a phrase from one of Johann Pachelbel's D minor fantasias. [W]",
+    "Bach's biographer Forkel called Bach's early style that of a \"clavier hussar\". [NBS]"
+   ],
+   "sources": [
+    {
+     "tag": "W",
+     "text": "Wikipedia, \"Toccata and Fugue in D minor, BWV 565\" (revision 1385908940)",
+     "url": "https://en.wikipedia.org/w/index.php?title=Toccata_and_Fugue_in_D_minor,_BWV_565&oldid=1385908940"
+    },
+    {
+     "tag": "NBS",
+     "text": "Netherlands Bach Society (All of Bach), \"Toccata and fugue in D minor, BWV 565\"",
+     "url": "https://www.bachvereniging.nl/en/bwv/bwv-565/"
+    },
+    {
+     "tag": "M",
+     "text": "Measured from this recording by computer: the times come from matching the score data to the recording, or from finding where parts of the recording repeat. They can be off by a moment.",
+     "url": null
+    },
+    {
+     "tag": "S",
+     "text": "Read from the score data, the MIDI file listed under \"Recording and score\".",
+     "url": null
+    }
+   ],
+   "recording": {
+    "who": "Norbert Schenk, organ of the Evangelische Kirche Solms-Albshausen, Hesse, Germany, 2017",
+    "license": "CC BY 4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Bach,_Toccata_und_Fuge_d-moll_BWV_565,_Norbert_Schenk.mp3"
+   },
+   "score": {
+    "text": "Mutopia Project, \"Toccata and Fugue in D Minor\" (Bach-Gesellschaft edition, 1867), MIDI file, public domain",
+    "page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1780"
+   },
+   "dur": 463.96,
+   "audio": "audio/bwv565.mp3"
+  },
+  {
+   "id": "cello1-prelude",
+   "year": "1717–1723",
+   "composer": "Johann Sebastian Bach",
+   "title": "Cello Suite No. 1 in G major, BWV 1007",
+   "part": "Prelude",
+   "short": "Cello Suite No. 1: Prelude",
+   "marking": "G major · solo cello · no tempo marking in the sources",
+   "roll": true,
+   "intro": "The first of six movements in the suite. It is made mostly of broken chords, played one note at a time by a single cello. It is the best-known movement of all six cello suites. [W]",
+   "events": [
+    {
+     "t": 0.4,
+     "title": "The opening chords",
+     "ex": "prelude",
+     "text": "The first bars ring on the open G, D and A strings of the cello, which gives the sound a great resonance. [NBS]"
+    },
+    {
+     "t": 70.2,
+     "title": "Down to low C",
+     "text": "The line sinks to a low C, the lowest note in the Prelude. [S]",
+     "ex": null
+    },
+    {
+     "t": 137.7,
+     "title": "The climax",
+     "text": "The music climbs to its highest note, a G, in the climax that leads to the end. [NBS; S]",
+     "ex": null
+    },
+    {
+     "t": 148.6,
+     "title": "The last chord",
+     "text": "A G major chord ends the Prelude. [S]",
+     "ex": null
+    }
+   ],
+   "excerpts": [
+    {
+     "id": "prelude",
+     "title": "The first two bars",
+     "abc": "X:1\nM:4/4\nL:1/16\nK:G clef=bass\n(G,,D,)B,A, (B,D,B,D,) (G,,D,)B,A, (B,D,B,D,) |(G,,E,)CB, (CE,C)E, (G,,E,)CB, (CE,C)E, |\n",
+     "anchor": 1,
+     "src": "WF"
+    }
+   ],
+   "facts": [
+    {
+     "k": "Written",
+     "v": "Most likely 1717–1723, when Bach was music director at the court of Köthen. [W; NBS]"
+    },
+    {
+     "k": "Earliest copy",
+     "v": "No manuscript in Bach's hand survives. The main source is a copy by his second wife, Anna Magdalena Bach. [W]"
+    },
+    {
+     "k": "Instrument",
+     "v": "Solo cello. Some recent research suggests Bach may have meant a violoncello da spalla, played on the shoulder. [W]"
+    },
+    {
+     "k": "Markings",
+     "v": "The surviving copies have no tempo marking, bowings or dynamics. [W]"
+    }
+   ],
+   "history": [
+    "In 1889, aged 13, Pablo Casals found an edition of the suites in a thrift shop in Barcelona. He recorded all six between 1936 and 1939; Suites 1 and 6 were recorded in Paris in June 1938. [W]",
+    "In 2019 the Library of Congress added the Casals recording to the National Recording Registry. [W]",
+    "Yo-Yo Ma's Six Unaccompanied Cello Suites won the 1985 Grammy Award for Best Instrumental Soloist Performance. [W]",
+    "Robert Schumann wrote piano accompaniments for all six suites; only the one for Suite No. 3 survives. [W]",
+    "The Netherlands Bach Society: \"Bach's first cello suite became his most famous one.\" [NBS]"
+   ],
+   "sources": [
+    {
+     "tag": "W",
+     "text": "Wikipedia, \"Cello Suites (Bach)\" (revision 1383024308)",
+     "url": "https://en.wikipedia.org/w/index.php?title=Cello_Suites_(Bach)&oldid=1383024308"
+    },
+    {
+     "tag": "NBS",
+     "text": "Netherlands Bach Society (All of Bach), \"Cello Suite no. 1 in G major, BWV 1007\"",
+     "url": "https://www.bachvereniging.nl/en/bwv/bwv-1007/"
+    },
+    {
+     "tag": "WF",
+     "text": "Wikipedia (French), \"Suites pour violoncelle seul de Bach\" (revision 240711753), source of the printed example",
+     "url": "https://fr.wikipedia.org/w/index.php?title=Suites_pour_violoncelle_seul_de_Bach&oldid=240711753"
+    },
+    {
+     "tag": "M",
+     "text": "Measured from this recording by computer: the times come from matching the score data to the recording, or from finding where parts of the recording repeat. They can be off by a moment.",
+     "url": null
+    },
+    {
+     "tag": "S",
+     "text": "Read from the score data, the MIDI file listed under \"Recording and score\".",
+     "url": null
+    }
+   ],
+   "recording": {
+    "who": "\"Chris\" (Wikimedia Commons user Fopseh), 2024",
+    "license": "CC0 (public domain)",
+    "page": "https://commons.wikimedia.org/wiki/File:Bach_Cello_Suite_1_Prelude_(BWV_1007)_Played_by_Chris.ogg"
+   },
+   "score": {
+    "text": "Mutopia Project, \"Suite 1 for Cello Solo\" (Schirmer, 1916), MIDI file, public domain",
+    "page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=517"
+   },
+   "dur": 154.71,
+   "audio": "audio/cello1-prelude.mp3"
+  },
+  {
+   "id": "mozart40-i",
+   "year": "1788",
+   "composer": "Wolfgang Amadeus Mozart",
+   "title": "Symphony No. 40 in G minor, K. 550",
+   "part": "I. Molto allegro",
+   "short": "Symphony No. 40: I",
+   "marking": "Molto allegro · 2/2 · G minor",
+   "roll": false,
+   "instruments": "Flute, 2 oboes, 2 clarinets, 2 bassoons, 2 horns and strings. Mozart made two versions: the original has no clarinets, and a later one adds a pair of them. [W]",
+   "intro": "The movement starts with the accompaniment alone, before the tune: the lower strings and the violas, divided into two parts. [W] Soon the music reaches a second theme in the relative major. [ASP]",
+   "events": [
+    {
+     "t": 0.5,
+     "title": "The first theme",
+     "ex": "m40",
+     "text": "Listen for the accompaniment first, then the first theme over it. [W]"
+    },
+    {
+     "t": 121.6,
+     "title": "Development",
+     "text": "The music swerves into F-sharp minor, far from home. The Los Angeles Philharmonic's program note calls this \"the abrupt lurch into F-sharp minor\". [HB] Here the opening music comes back a half step lower. [M]",
+     "ex": null
+    },
+    {
+     "t": 194.0,
+     "title": "Recapitulation",
+     "text": "The first theme returns in G minor. The violins slip in early: they start its long upbeat in the last two measures of the development. [ASP; M] This time the second theme also returns in the minor, not the major. [ASP]",
+     "ex": null
+    }
+   ],
+   "excerpts": [
+    {
+     "id": "m40",
+     "title": "The first theme",
+     "abc": "X:1\nM:2/2\nL:1/16\nQ:\"Molto allegro\" \nK:Gm\n!p!(e2d2) |d4 (e2d2) d4 (e2d2) |(d4 b4) z4 (b2a2) |g4 (g2f2) e4 (e2d2) |c4 c4\n",
+     "glow": [
+      [
+       0.5,
+       15.4
+      ],
+      [
+       194.0,
+       208.9
+      ]
+     ],
+     "src": "W"
+    }
+   ],
+   "facts": [
+    {
+     "k": "Completed",
+     "v": "25 July 1788, as Mozart recorded in his own catalog. He wrote it within a few weeks of Symphonies No. 39 and No. 41. [W; BSO; HB; ASP]"
+    },
+    {
+     "k": "First performed",
+     "v": "Not known. Sources disagree on whether it was played in Mozart's lifetime. [W; ASP]"
+    },
+    {
+     "k": "Instruments",
+     "v": "Flute, 2 oboes, 2 clarinets, 2 bassoons, 2 horns and strings; the first version has no clarinets. [W]"
+    }
+   ],
+   "history": [
+    "It is called the \"Great G minor symphony\" to tell it apart from Symphony No. 25, the \"Little G minor symphony\". These are Mozart's only two symphonies in a minor key. [W]",
+    "Starting with the accompaniment before the tune was later used in Mozart's last piano concerto (K. 595), and by Mendelssohn in his Violin Concerto and Rachmaninoff in his Third Piano Concerto. [W]",
+    "Robert Schumann heard \"Grecian lightness and grace\" in it; Charles Rosen called it \"a work of passion, violence, and grief\". [W]",
+    "Beethoven copied out 29 bars of this symphony's finale in a sketchbook he used for his Fifth Symphony. [W]",
+    "A letter from 1802 describes a performance at Baron Gottfried van Swieten's home, with Mozart present, played so badly that he left the room. [W]",
+    "Johannes Brahms owned Mozart's manuscripts of both versions and gave them to the Gesellschaft der Musikfreunde in Vienna. [W]"
+   ],
+   "sources": [
+    {
+     "tag": "W",
+     "text": "Wikipedia, \"Symphony No. 40 (Mozart)\" (revision 1389258098)",
+     "url": "https://en.wikipedia.org/w/index.php?title=Symphony_No._40_(Mozart)&oldid=1389258098"
+    },
+    {
+     "tag": "BSO",
+     "text": "Steven Ledbetter, program note, Boston Symphony Orchestra",
+     "url": "https://www.bso.org/works/symphony-no-40"
+    },
+    {
+     "tag": "HB",
+     "text": "John Henken, program note, Los Angeles Philharmonic",
+     "url": "https://www.hollywoodbowl.com/musicdb/pieces/5203/symphony-no-40"
+    },
+    {
+     "tag": "ASP",
+     "text": "Steven Ledbetter, program note, Aspen Music Festival and School",
+     "url": "https://www.aspenmusicfestival.com/program_notes/view/mozart-symphony-no.-40-in-g-minor-k.-550"
+    },
+    {
+     "tag": "M",
+     "text": "Measured from this recording by computer: the times come from matching the score data to the recording, or from finding where parts of the recording repeat. They can be off by a moment.",
+     "url": null
+    },
+    {
+     "tag": "S",
+     "text": "Read from the score data, the MIDI file listed under \"Recording and score\".",
+     "url": null
+    }
+   ],
+   "recording": {
+    "who": "Musopen Symphony, 2012 (musopen.org)",
+    "license": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Mozart_-_Symphony_No._40_in_G_minor,_K550_-_I._Molto_allegro_(Musopen_Symphony).flac",
+    "extra": "https://musopen.org/music/1577-symphony-no-40-in-g-minor-k-550/"
+   },
+   "score": null,
+   "dur": 358.82,
+   "audio": "audio/mozart40-i.mp3"
+  },
+  {
+   "id": "pathetique-ii",
+   "year": "1798",
+   "composer": "Ludwig van Beethoven",
+   "title": "Piano Sonata No. 8 in C minor, Op. 13, \"Pathétique\"",
+   "part": "II. Adagio cantabile",
+   "short": "\"Pathétique\" Sonata: II",
+   "marking": "Adagio cantabile · A-flat major · piano",
+   "roll": true,
+   "intro": "A simple rondo. The singing melody comes three times, always in A-flat major, and two episodes between its returns move to other keys. A brief coda ends the movement. [W] The Los Angeles Philharmonic's note calls A-flat major \"Beethoven's favorite key for lyricism within a C-minor context\". [HBP]",
+   "events": [
+    {
+     "t": 0.3,
+     "title": "The melody",
+     "text": "The cantabile melody, in A-flat major. [W] You hear its eight-bar phrase twice. [M]",
+     "ex": null
+    },
+    {
+     "t": 67.1,
+     "title": "First episode",
+     "text": "The first episode starts in F minor and moves to E-flat major. [W]",
+     "ex": null
+    },
+    {
+     "t": 117.95,
+     "title": "The melody returns",
+     "text": "Back in A-flat major. [W; M]",
+     "ex": null
+    },
+    {
+     "t": 151.8,
+     "title": "Second episode",
+     "text": "This episode begins in A-flat minor and moves to E major. Listen for its triplet rhythm. [W]",
+     "ex": null
+    },
+    {
+     "t": 200.4,
+     "title": "The last return",
+     "text": "The melody comes back once more, and now the accompaniment keeps the triplet rhythm of the second episode. [W; M]",
+     "ex": null
+    },
+    {
+     "t": 261.0,
+     "title": "Coda",
+     "text": "A brief coda ends the movement. [W]",
+     "ex": null
+    }
+   ],
+   "excerpts": [],
+   "facts": [
+    {
+     "k": "Written",
+     "v": "1798, when Beethoven was 27. Published in 1799. [W]"
+    },
+    {
+     "k": "Dedicated",
+     "v": "To his friend Prince Karl von Lichnowsky. [W]"
+    },
+    {
+     "k": "Instrument",
+     "v": "Solo piano. [W]"
+    }
+   ],
+   "history": [
+    "The name Grande sonate pathétique came from the publisher, who was \"impressed by the sonata's tragic sonorities\", and Beethoven liked it. [W]",
+    "The second movement uses a theme \"remarkably similar\" to one in the slow movement of Mozart's Piano Sonata in C minor, K. 457. [W]",
+    "The sonata sold well and helped make Beethoven's name as a composer, not only as a pianist. [W]",
+    "In 1804, aged ten, Ignaz Moscheles found the sonata and copied it out from a library copy, because he could not afford to buy it. [W]",
+    "The first movement opens with a slow introduction marked Grave, which comes back at the start of the development and in the coda. [W]"
+   ],
+   "sources": [
+    {
+     "tag": "W",
+     "text": "Wikipedia, \"Piano Sonata No. 8 (Beethoven)\" (revision 1388955147)",
+     "url": "https://en.wikipedia.org/w/index.php?title=Piano_Sonata_No._8_(Beethoven)&oldid=1388955147"
+    },
+    {
+     "tag": "HBP",
+     "text": "William Kinderman, program note, Los Angeles Philharmonic",
+     "url": "https://www.hollywoodbowl.com/works/piano-sonata-no-8-in-c-minor-op-13-pathetique"
+    },
+    {
+     "tag": "M",
+     "text": "Measured from this recording by computer: the times come from matching the score data to the recording, or from finding where parts of the recording repeat. They can be off by a moment.",
+     "url": null
+    },
+    {
+     "tag": "S",
+     "text": "Read from the score data, the MIDI file listed under \"Recording and score\".",
+     "url": null
+    }
+   ],
+   "recording": {
+    "who": "Paul Pitman, for Musopen",
+    "license": "CC0 (public domain)",
+    "page": "https://commons.wikimedia.org/wiki/File:Beethoven,_Sonata_No._8_in_C_Minor_Pathetique,_Op._13_-_II._Adagio_cantabile.ogg",
+    "extra": "http://www.musopen.org/music/piece/778"
+   },
+   "score": {
+    "text": "Mutopia Project, \"Sonata No. 8 'Pathétique' (2nd Movement)\" (Berners, 1908; Peters, 1910), MIDI file, public domain",
+    "page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=295"
+   },
+   "dur": 298.25,
+   "audio": "audio/pathetique-ii.mp3"
+  },
+  {
+   "id": "moonlight-i",
+   "year": "1801",
+   "composer": "Ludwig van Beethoven",
+   "title": "Piano Sonata No. 14 in C-sharp minor, Op. 27 No. 2, \"Moonlight\"",
+   "part": "I. Adagio sostenuto",
+   "short": "\"Moonlight\" Sonata: I",
+   "marking": "Adagio sostenuto · alla breve · C-sharp minor · piano",
+   "roll": true,
+   "intro": "Three layers: octaves in the left hand, steady triplets in the right hand, and a slow melody above them, which Berlioz called a \"lamentation\". The whole movement stays soft: it is marked pianissimo and never gets louder than piano. [W]",
+   "events": [
+    {
+     "t": 4.5,
+     "title": "Triplets over octaves",
+     "ex": "moon",
+     "text": "Beethoven asks for the whole piece to be played with the utmost delicacy and senza sordino, without dampers, so the sustain pedal stays down. [W]"
+    },
+    {
+     "t": 26.22,
+     "title": "The melody enters",
+     "text": "Follow the line labeled \"Melody, right hand\" above the triplets. [S]",
+     "ex": null
+    },
+    {
+     "t": 198.98,
+     "title": "The melody returns",
+     "text": "The melody comes back at its first pitch, in C-sharp minor. [M] The movement combines ideas of ternary form and sonata form. [PAR]",
+     "ex": null
+    }
+   ],
+   "excerpts": [
+    {
+     "id": "moon",
+     "title": "The first four bars",
+     "abc": "X:1\nM:2/2\nL:1/16\nQ:\"Adagio sostenuto\" \n%%score { 11 21 }\nK:C#m\nV:11 clef=treble\n(3:2:3G,2C2E2 (3:2:3G,2C2E2 (3:2:3G,2C2E2 (3:2:3G,2C2E2 |(3:2:3G,2C2E2 (3:2:3G,2C2E2 (3:2:3G,2C2E2 (3:2:3G,2C2E2 |(3:2:3(A,2C2E2 (3:2:3A,2C2E2) (3:2:3(A,2=D2F2 (3:2:3A,2D2F2) |(3:2:3(G,2^B,2F2 (3:2:3G,2C2E2 (3:2:3G,2C2D2 (3:2:3F,2B,2D2) |\nV:21 clef=bass\n[C,,C,]16 |[B,,,B,,]16 |[A,,,A,,]8 [F,,,F,,]8 |[G,,,G,,]8 [G,,,G,,]8 |\n",
+     "anchor": 1,
+     "src": "W",
+     "note": "Over the first bar Beethoven writes \"Si deve suonare tutto questo pezzo delicatissimamente e senza sordino\", and in the bass \"sempre pp e senza sordino\" (always very soft, without dampers). [W]"
+    }
+   ],
+   "facts": [
+    {
+     "k": "Written",
+     "v": "Completed in 1801. [W; PAR]"
+    },
+    {
+     "k": "Published",
+     "v": "2 August 1802, in Vienna, by Giovanni Cappi. [W]"
+    },
+    {
+     "k": "Dedicated",
+     "v": "To his pupil Countess Julie \"Giulietta\" Guicciardi. [W]"
+    },
+    {
+     "k": "Title",
+     "v": "Beethoven called both Op. 27 sonatas Sonata quasi una fantasia, \"a sonata in the manner of a fantasy\". [W]"
+    }
+   ],
+   "history": [
+    "The nickname is not Beethoven's. It comes from the poet Ludwig Rellstab, who compared the music to moonlight on a lake in his 1824 story Theodor. By the late 1830s, \"Moonlight Sonata\" was in use. [W; PAR]",
+    "The first movement was so popular that it annoyed Beethoven. He told Czerny, \"Surely I've written better things\". [W]",
+    "Carl Czerny called the first movement \"a nocturnal scene, in which a mournful ghostly voice sounds from the distance\". [W]",
+    "On a modern piano, which sustains much longer, keeping the pedal down the whole time \"creates a dissonant sound\". Pianists change the pedal now and then, use half pedal, or use the sostenuto pedal. [W]"
+   ],
+   "sources": [
+    {
+     "tag": "W",
+     "text": "Wikipedia, \"Piano Sonata No. 14 (Beethoven)\" (revision 1383176317)",
+     "url": "https://en.wikipedia.org/w/index.php?title=Piano_Sonata_No._14_(Beethoven)&oldid=1383176317"
+    },
+    {
+     "tag": "PAR",
+     "text": "Jane Vial Jaffe, program note, Parlance Chamber Concerts",
+     "url": "https://www.parlancechamberconcerts.org/individual-program-notes/ludwig-van-beethoven-(1770–1827)/piano-sonata-no.-13-in-e-flat-major%2C-op.-27%2C-no.-1%2C-“quasi-una-fantasia”--piano-sonata-no.-14-in-c-sharp-minor%2C-op.-27%2C-no.-2%2C-“quasi-una-fantasia”-(“moonlight”)"
+    },
+    {
+     "tag": "M",
+     "text": "Measured from this recording by computer: the times come from matching the score data to the recording, or from finding where parts of the recording repeat. They can be off by a moment.",
+     "url": null
+    },
+    {
+     "tag": "S",
+     "text": "Read from the score data, the MIDI file listed under \"Recording and score\".",
+     "url": null
+    }
+   ],
+   "recording": {
+    "who": "Paul Pitman, for Musopen",
+    "license": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Ludwig_van_Beethoven_-_sonata_no._14_in_c_sharp_minor_%27moonlight%27,_op._27_no._2_-_i._adagio_sostenuto.ogg",
+    "extra": "https://musopen.org/music/278/ludwig-van-beethoven/sonata-no-14-in-c-sharp-minor-moonlight-op-27-no-2/"
+   },
+   "score": {
+    "text": "Wikimedia Commons, \"Beethoven - Moonlight Sonata 1st Movement.mid\", from piano-midi.de, CC BY-SA 3.0 de. The moving score is adapted from it under the same license.",
+    "page": "https://commons.wikimedia.org/wiki/File:Beethoven_-_Moonlight_Sonata_1st_Movement.mid"
+   },
+   "dur": 335.79,
+   "audio": "audio/moonlight-i.mp3"
+  },
+  {
+   "id": "beethoven5-i",
+   "year": "1804–1808",
+   "composer": "Ludwig van Beethoven",
+   "title": "Symphony No. 5 in C minor, Op. 67",
+   "part": "I. Allegro con brio",
+   "short": "Symphony No. 5: I",
+   "marking": "Allegro con brio · 2/4 · C minor",
+   "roll": true,
+   "intro": "Sonata form: an exposition, played twice here, then a development, a recapitulation and \"a massive coda\". Most of the themes grow from the four-note opening motif. It is the shortest of all of Beethoven's symphonic first movements. [W]",
+   "events": [
+    {
+     "t": 0.0,
+     "title": "Short-short-short-long",
+     "ex": "motif",
+     "text": "The four-note motif, played twice, each time held under a fermata. [W]"
+    },
+    {
+     "t": 52.0,
+     "title": "The horn call",
+     "ex": "horn",
+     "text": "The horns announce the second theme, in E-flat major. [W]"
+    },
+    {
+     "t": 102.0,
+     "title": "The exposition again",
+     "ex": "motif",
+     "text": "Beethoven asks for the exposition to be repeated, so the opening comes back. [W; M]"
+    },
+    {
+     "t": 153.4,
+     "title": "The horn call again",
+     "ex": "horn",
+     "text": "The horns lead to the second theme a second time. [W]"
+    },
+    {
+     "t": 203.1,
+     "title": "Development",
+     "text": "After a short silence, the clarinets and horns start the development with the motif. [M; S]",
+     "ex": null
+    },
+    {
+     "t": 295.6,
+     "title": "Recapitulation",
+     "text": "The opening motif returns in C minor, the home key. [W; M]",
+     "ex": null
+    },
+    {
+     "t": 315.6,
+     "title": "The oboe alone",
+     "text": "Everyone stops except the first oboe, which plays a short, slow recitative marked adagio. [W; S]",
+     "ex": null
+    },
+    {
+     "t": 349.7,
+     "title": "The call in the bassoons",
+     "text": "The second theme returns, now in C major. [W] Beethoven's score gives the call to the bassoons this time, not the horns. Wikipedia discusses the practice of giving these notes to the horns. [W; S]",
+     "ex": null
+    }
+   ],
+   "excerpts": [
+    {
+     "id": "motif",
+     "title": "The opening motif",
+     "abc": "X:1\nM:2/4\nL:1/16\nQ:\"Allegro con brio\" 1/2=108\nK:Cm\nz2 !ff!G2 G2G2 |!fermata!E8 |z2 F2 F2F2 |D8- |!fermata!D8 |\n",
+     "anchor": 1,
+     "src": "W"
+    },
+    {
+     "id": "horn",
+     "title": "The horn call",
+     "abc": "X:1\nM:2/4\nL:1/16\nK:Cm\nz2 \"^a 2\"!ff!B2 B2B2 |\"_sf\"E8 |\"_sf\"F8 |\"_sf\"B,8 |\n",
+     "anchor": 59,
+     "src": "W"
+    }
+   ],
+   "facts": [
+    {
+     "k": "Written",
+     "v": "1804–1808. Beethoven sketched it in 1804 and returned to it in 1807. [W; BSO]"
+    },
+    {
+     "k": "First performed",
+     "v": "22 December 1808, Theater an der Wien, Vienna, in a concert of Beethoven premieres that lasted more than four hours. [W]"
+    },
+    {
+     "k": "Dedicated",
+     "v": "To Prince Joseph Franz von Lobkowitz and Count Razumovsky. [W]"
+    },
+    {
+     "k": "Instruments",
+     "v": "2 flutes, 2 oboes, 2 clarinets, 2 bassoons, 2 horns, 2 trumpets, timpani and strings. The piccolo, contrabassoon and trombones wait until the last movement. [W]"
+    },
+    {
+     "k": "Tempo",
+     "v": "Allegro con brio; the Eastman School of Music gives the metronome mark as 108. [ESM]"
+    }
+   ],
+   "history": [
+    "\"Fate knocking at the door\" comes from Anton Schindler, who said Beethoven told him, \"Thus Fate knocks at the door!\". Many experts doubt Schindler. [W; BSO]",
+    "Carl Czerny said the motif came from a yellowhammer's song that Beethoven heard in the Prater park in Vienna. [W]",
+    "E. T. A. Hoffmann reviewed it in 1810 and called it \"one of the most important works of the time\". [W]",
+    "In the Second World War, the BBC began broadcasts with the opening motif, which resembles the Morse code for \"V\". [W]",
+    "The premiere had one rehearsal and a very cold hall. [W]",
+    "The first recording was made in 1910 by the Odeon Orchestra under Friedrich Kark. [W]"
+   ],
+   "sources": [
+    {
+     "tag": "W",
+     "text": "Wikipedia, \"Symphony No. 5 (Beethoven)\" (revision 1383986536)",
+     "url": "https://en.wikipedia.org/w/index.php?title=Symphony_No._5_(Beethoven)&oldid=1383986536"
+    },
+    {
+     "tag": "BSO",
+     "text": "Jan Swafford, program note, Boston Symphony Orchestra",
+     "url": "https://www.bso.org/works/beethoven-symphony-no-5"
+    },
+    {
+     "tag": "ESM",
+     "text": "Eastman School of Music, \"Symphony No. 5 in C minor, Op. 67 (1808)\"",
+     "url": "https://www.esm.rochester.edu/beethoven/?p=24"
+    },
+    {
+     "tag": "M",
+     "text": "Measured from this recording by computer: the times come from matching the score data to the recording, or from finding where parts of the recording repeat. They can be off by a moment.",
+     "url": null
+    },
+    {
+     "tag": "S",
+     "text": "Read from the score data, the MIDI file listed under \"Recording and score\".",
+     "url": null
+    }
+   ],
+   "recording": {
+    "who": "Skidmore College orchestra, through Musopen (conductor and year not given)",
+    "license": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Ludwig_van_Beethoven_-_symphony_no._5_in_c_minor,_op._67_-_i._allegro_con_brio.ogg",
+    "extra": "https://musopen.org/music/113/ludwig-van-beethoven/symphony-no-5-in-cm-op-67/"
+   },
+   "score": {
+    "text": "Mutopia Project, \"Symphony No. 5 - Opus 67 (1st Movement)\" (Breitkopf and Härtel, 1862–1865), MIDI file, public domain",
+    "page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=941"
+   },
+   "dur": 500.13,
+   "audio": "audio/beethoven5-i.mp3"
+  },
+  {
+   "id": "beethoven9-iv",
+   "year": "1822–1824",
+   "composer": "Ludwig van Beethoven",
+   "title": "Symphony No. 9 in D minor, Op. 125",
+   "part": "IV. Finale (\"Ode to Joy\")",
+   "short": "Symphony No. 9: IV",
+   "marking": "Theme and variations · D minor to D major · orchestra, four soloists and chorus",
+   "roll": true,
+   "intro": "A theme and variations on the \"Ode to Joy\" tune, with a long introduction. Voices join partway through: the Ninth was the first time a major composer wrote vocal parts in a symphony. [W] Charles Rosen hears the finale as \"a symphony within a symphony\", with its own march, slow section and fugal finale. [W] The guide below follows Nicholas Cook's table of the form, as given in Wikipedia. [W]",
+   "events": [
+    {
+     "t": 1.4,
+     "title": "Introduction",
+     "text": "The movement opens Presto, in D minor. Then the cellos and double basses answer in recitatives without words, which turn away quotations from the first three movements. [W]",
+     "ex": null
+    },
+    {
+     "t": 149.0,
+     "title": "The Joy theme",
+     "text": "The cellos and double basses introduce the theme, quietly. [W]",
+     "ex": "joy"
+    },
+    {
+     "t": 203.0,
+     "title": "Variation 1",
+     "text": "The first variation on the theme. [W]",
+     "ex": null
+    },
+    {
+     "t": 257.2,
+     "title": "Variation 2",
+     "text": "The second variation. [W]",
+     "ex": null
+    },
+    {
+     "t": 308.0,
+     "title": "Variation 3",
+     "text": "The third variation, with an extension. [W]",
+     "ex": null
+    },
+    {
+     "t": 381.8,
+     "title": "The opening returns",
+     "text": "The introduction returns, now leading to a sung recitative. [W]",
+     "ex": null
+    },
+    {
+     "t": 387.6,
+     "title": "\"O Freunde, nicht diese Töne!\"",
+     "text": "The baritone sings Beethoven's own words: \"O friends, not these sounds!\" [W]",
+     "ex": "freunde"
+    },
+    {
+     "t": 431.4,
+     "title": "Variation 4: \"Freude, schöner Götterfunken\"",
+     "text": "The theme with Schiller's words, back in D major. [W]",
+     "ex": null
+    },
+    {
+     "t": 475.0,
+     "title": "Variation 5",
+     "text": "The alto and tenor soloists enter, then the soprano. [W; S]",
+     "ex": null
+    },
+    {
+     "t": 518.8,
+     "title": "Variation 6",
+     "text": "The sixth variation, with an extension that leads to the march. [W]",
+     "ex": null
+    },
+    {
+     "t": 579.4,
+     "title": "Alla marcia",
+     "text": "A new key, B-flat major, and a new meter, 6/8. The Boston Symphony's note calls the march \"grunting, lurching\". [W; BSO]",
+     "ex": null
+    },
+    {
+     "t": 592.6,
+     "title": "Variation 7: the \"Turkish march\"",
+     "text": "The theme as a military march. [W]",
+     "ex": null
+    },
+    {
+     "t": 628.8,
+     "title": "Variation 8: the tenor solo",
+     "text": "The tenor sings \"Froh, wie seine Sonnen\". [W; S]",
+     "ex": null
+    },
+    {
+     "t": 689.8,
+     "title": "Fugato",
+     "text": "An orchestral fugato built on the Joy theme. [W]",
+     "ex": null
+    },
+    {
+     "t": 798.0,
+     "title": "Variation 9",
+     "text": "The ninth variation, back in D major. [W]",
+     "ex": null
+    },
+    {
+     "t": 850.0,
+     "title": "\"Seid umschlungen, Millionen!\"",
+     "text": "A new theme in G major, marked Andante maestoso. [W]",
+     "ex": null
+    },
+    {
+     "t": 936.2,
+     "title": "\"Ihr stürzt nieder, Millionen?\"",
+     "text": "Adagio ma non troppo, ma divoto, in G minor. [W]",
+     "ex": null
+    },
+    {
+     "t": 1032.2,
+     "title": "Double fugue",
+     "text": "The Joy theme and the \"Seid umschlungen\" theme sound together, marked Allegro energico. [W]",
+     "ex": null
+    },
+    {
+     "t": 1149.6,
+     "title": "\"Ihr stürzt nieder\" again",
+     "text": "The episode returns. [W]",
+     "ex": null
+    },
+    {
+     "t": 1200.0,
+     "title": "Coda",
+     "text": "Allegro ma non tanto: \"Freude, Tochter aus Elysium!\" [W]",
+     "ex": null
+    },
+    {
+     "t": 1279.2,
+     "title": "Cadenza",
+     "text": "A cadenza within the coda. [W]",
+     "ex": null
+    },
+    {
+     "t": 1321.0,
+     "title": "Coda, second part",
+     "text": "The second part of the coda, in D major. [W]",
+     "ex": null
+    },
+    {
+     "t": 1383.4,
+     "title": "Coda, third part",
+     "text": "The last part of the coda, built on the Joy theme. [W]",
+     "ex": null
+    }
+   ],
+   "excerpts": [
+    {
+     "id": "joy",
+     "title": "The Joy theme, as the cellos first play it",
+     "abc": "X:1\nM:4/4\nL:1/16\nQ:\"Allegro assai\" \nK:D clef=bass\n!p!(F,8 G,4 A,4) |(A,4 G,4 F,4 E,4) |(D,8 E,4 F,4) |(F,6 E,2) E,8 |(F,8 G,4 A,4) |(A,4 G,4 F,4 E,4) |(D,8 E,4 F,4) |(E,6 D,2) D,8 |(E,8 F,4 D,4) |(E,4 F,2G,2 F,4 D,4) |(E,4 F,2G,2 F,4 E,4) |(D,4 E,4 A,,4) F,4- |F,4 (F,4 G,4 A,4) |(A,4 G,4 F,4 E,4) |(D,8 E,4 F,4) |(E,6 D,2) D,8 |\n",
+     "anchor": 92,
+     "src": "W"
+    },
+    {
+     "id": "freunde",
+     "title": "The baritone's recitative",
+     "abc": "X:1\nM:3/4\nL:1/16\nK:Dm clef=bass\n\"^Recitativo\"z4 z4 A,4 |{A,}(E12- |E4 D2^C2 D2E2-) |E4 G,4 z2 G,2 |(B,8 A,2)E,2 |F,4 F,4 z4 |\nw: O Freun-de, nicht die-se Tö-ne!\n",
+     "anchor": 216,
+     "src": "W"
+    }
+   ],
+   "facts": [
+    {
+     "k": "Written",
+     "v": "1822–1824. The Philharmonic Society of London commissioned it in 1817. [W; BSO]"
+    },
+    {
+     "k": "First performed",
+     "v": "7 May 1824, Theater am Kärntnertor, Vienna. Michael Umlauf conducted, with Beethoven on stage giving the tempos. [W]"
+    },
+    {
+     "k": "Dedicated",
+     "v": "To King Frederick William III of Prussia. [W]"
+    },
+    {
+     "k": "Words",
+     "v": "Friedrich Schiller's poem \"An die Freude\" (1785, revised 1803), with lines added by Beethoven. [W]"
+    },
+    {
+     "k": "Instruments",
+     "v": "Piccolo, flutes, oboes, clarinets, bassoons, contrabassoon, 4 horns, 2 trumpets, 3 trombones, timpani, bass drum, triangle, cymbals, strings, four soloists and chorus. [W]"
+    }
+   ],
+   "history": [
+    "At the premiere Beethoven \"was several bars off and still conducting\", and the contralto Caroline Unger turned him around to face the applause. Accounts differ on whether this happened after the scherzo or at the end. [W]",
+    "The finale's theme is the Anthem of Europe: of the Council of Europe since 1972 and of the European Union since 1985. [W-Ode]",
+    "Leonard Bernstein conducted the symphony in Berlin on Christmas Day 1989, after the fall of the Berlin Wall, with musicians from East and West. [W-Ode]",
+    "In 2001 UNESCO added Beethoven's manuscript score to its Memory of the World Register, the first musical score to be listed. [W]",
+    "The Boston Symphony's note calls Schiller's poem \"a kind of exalted drinking song\". [BSO]"
+   ],
+   "sources": [
+    {
+     "tag": "W",
+     "text": "Wikipedia, \"Symphony No. 9 (Beethoven)\" (revision 1390526763)",
+     "url": "https://en.wikipedia.org/w/index.php?title=Symphony_No._9_(Beethoven)&oldid=1390526763"
+    },
+    {
+     "tag": "W-Ode",
+     "text": "Wikipedia, \"Ode to Joy\" (revision 1389599486)",
+     "url": "https://en.wikipedia.org/w/index.php?title=Ode_to_Joy&oldid=1389599486"
+    },
+    {
+     "tag": "BSO",
+     "text": "Jan Swafford, program note, Boston Symphony Orchestra",
+     "url": "https://www.bso.org/works/symphony-no-9-in-d-minor-op-125-cho"
+    },
+    {
+     "tag": "M",
+     "text": "Measured from this recording by computer: the times come from matching the score data to the recording, or from finding where parts of the recording repeat. They can be off by a moment.",
+     "url": null
+    },
+    {
+     "tag": "S",
+     "text": "Read from the score data, the MIDI file listed under \"Recording and score\".",
+     "url": null
+    }
+   ],
+   "recording": {
+    "who": "Neues Symphonie-Orchester, conducted by Bruno Seidler-Winkler, with Ethel Hansa (soprano), Eleanor Schlosshauer (contralto), Eugen Transky (tenor), Albert Fischer (bass) and the Chorus of the Berlin Staatskapelle. Recorded about 1922–23 by Deutsche Grammophon in Berlin and issued in December 1923. It was recorded before electric microphones, so the sound is old and thin.",
+    "license": "Public domain in the United States (published 1923)",
+    "page": "https://archive.org/details/69607-13-beethoven-9-s-w-iv"
+   },
+   "score": {
+    "text": "Wikimedia Commons, \"Sym 9 Fourth Movement.mid\", tagged public domain (PD-old)",
+    "page": "https://commons.wikimedia.org/wiki/File:Sym_9_Fourth_Movement.mid"
+   },
+   "dur": 1413.17,
+   "audio": "audio/beethoven9-iv.mp3"
+  },
+  {
+   "id": "mahler1-iii",
+   "year": "1887–1888",
+   "composer": "Gustav Mahler",
+   "title": "Symphony No. 1 in D major",
+   "part": "III. Feierlich und gemessen, ohne zu schleppen",
+   "short": "Symphony No. 1: III",
+   "marking": "\"Solemnly and measured, without dragging\" · D minor",
+   "roll": false,
+   "instruments": "Full orchestra, with solos for double bass, bassoon, tuba, E-flat clarinet, bass clarinet and violin in this movement. The bass drum player also strikes a cymbal attached to the drum. [W; MFO]",
+   "intro": "A funeral march in A–B–A form, built on the round \"Frère Jacques\", which Mahler calls \"Bruder Martin\", in a minor key. [W]",
+   "events": [
+    {
+     "t": 1.9,
+     "title": "Timpani, then a solo double bass",
+     "ex": "round",
+     "text": "The timpani play the falling fourths from the first movement. Then a solo double bass begins the round, and other instruments join one by one. Sources list the order of the entries differently. [W; BSO; MF3] An oboe adds a counter-melody over the round. [W]"
+    },
+    {
+     "t": 428.4,
+     "title": "The round in E-flat minor",
+     "text": "After the B section, the round returns a half step higher, in E-flat minor, followed by the second subject. [W; M]",
+     "ex": null
+    },
+    {
+     "t": 594.8,
+     "title": "Home to D minor",
+     "text": "The music returns to D minor and combines all three themes. The movement ends with alternating fourths in the low strings. [W; M]",
+     "ex": null
+    }
+   ],
+   "excerpts": [
+    {
+     "id": "round",
+     "title": "\"Bruder Martin\" in a minor key",
+     "abc": "X:1\nM:4/4\nL:1/16\nK:Dm clef=bass\n!p!(D,4 E,4 F,2E,2 D,4) |(D,4 E,4 F,2E,2 D,4) |(F,4 G,4 A,8) |(F,4 G,4 A,8) |(A,3B, A,2G,2 F,2E,2 D,4) |(A,3B, A,2G,2 F,2E,2 D,4) |(A,4 A,,4 D,8) |(A,4 A,,4 D,8) |\n",
+     "glow": [
+      [
+       1.9,
+       16.7
+      ],
+      [
+       428.4,
+       438.6
+      ],
+      [
+       439.8,
+       449.1
+      ],
+      [
+       466.9,
+       476.6
+      ]
+     ],
+     "src": "W",
+     "note": "In E-flat minor, the music sounds a half step higher than printed here. [M]"
+    },
+    {
+     "id": "folk",
+     "title": "The second subject: a small folk band",
+     "abc": "X:1\nM:4/4\nL:1/16\nK:Dm\n!pp!([^FD]2 [GE]2[AF]2) |\"_subito\"!p!([BG]3[A^F] [BG]3[AF] [BG]3[AF] [BG][^cA][dB][BG] |[AF]3[^GE] [AF]3[GE] [AF]3[GE] [AF][^cG][dA][AF]) |([GE]4 [eG]4)\n",
+     "src": "W",
+     "note": "Cymbal, bass drum, oboes, clarinets and two trumpets sound like a village band. It is often linked to klezmer; Wikipedia says it is \"actually inspired by Czech folk music\". [W]"
+    },
+    {
+     "id": "blue",
+     "title": "The B section, in G major",
+     "abc": "X:1\nM:4/4\nL:1/16\nQ:1/4=72\nK:D\n!pp!(D2G2) |G6 G2 !tenuto!G4 (A2B2) |(B2d2) !tenuto!d4 !tenuto!d4 \"^gliss.\"(d2g2) |!tenuto!(g4 .g2.g2) (g2ag f2g2) |d6 B2 !tenuto!d4\n",
+     "src": "W",
+     "note": "Music from \"Die zwei blauen Augen von meinem Schatz\", the last of Mahler's Songs of a Wayfarer. [W]"
+    }
+   ],
+   "facts": [
+    {
+     "k": "Written",
+     "v": "Mainly from late 1887 to March 1888, in Leipzig, where Mahler was second conductor at the opera. [W; BSO]"
+    },
+    {
+     "k": "First performed",
+     "v": "20 November 1889, Budapest, conducted by Mahler. It was not well received. Mahler revised it for Hamburg in 1893. [W; BSO]"
+    },
+    {
+     "k": "Published",
+     "v": "Josef Weinberger, Vienna, 1898 or 1899 (Wikipedia gives both); Universal Edition, 1906. [W; BSO]"
+    }
+   ],
+   "history": [
+    "The minor-key \"Frère Jacques\" is not Mahler's invention: Wikipedia says it is how the round was sung in Austria in the 19th and early 20th centuries. [W]",
+    "The idea behind the movement is a hunter's funeral, with the animals in procession. Moritz von Schwind's 1850 woodcut The Hunter's Funeral was possibly the inspiration. [W; MF3]",
+    "Early programs called it \"a funeral march in the manner of Callot\". Mahler dropped the program notes from 1896 on. [W; BSO]",
+    "The name Titan, after Jean Paul's novel, was used only for the 1893 Hamburg and 1894 Weimar performances. [W]",
+    "A movement called Blumine was played between the first and second movements in the first three performances. Mahler removed it after 1894. [W]"
+   ],
+   "sources": [
+    {
+     "tag": "W",
+     "text": "Wikipedia, \"Symphony No. 1 (Mahler)\" (revision 1384396377)",
+     "url": "https://en.wikipedia.org/w/index.php?title=Symphony_No._1_(Mahler)&oldid=1384396377"
+    },
+    {
+     "tag": "BSO",
+     "text": "Karen Painter, program note, Boston Symphony Orchestra",
+     "url": "https://www.bso.org/works/symphony-no-1-in-d"
+    },
+    {
+     "tag": "MF3",
+     "text": "Mahler Foundation, \"Movement 3: Feierlich und gemessen, ohne zu schleppen\"",
+     "url": "https://mahlerfoundation.org/?p=605"
+    },
+    {
+     "tag": "MFO",
+     "text": "Mahler Foundation, \"Orchestration Symphony No. 1\"",
+     "url": "https://www.mahlerfoundation.org/?p=620"
+    },
+    {
+     "tag": "M",
+     "text": "Measured from this recording by computer: the times come from matching the score data to the recording, or from finding where parts of the recording repeat. They can be off by a moment.",
+     "url": null
+    },
+    {
+     "tag": "S",
+     "text": "Read from the score data, the MIDI file listed under \"Recording and score\".",
+     "url": null
+    }
+   ],
+   "recording": {
+    "who": "Barbara Schubert and the DuPage Symphony Orchestra, Wentz Concert Hall, Naperville, Illinois, 12 May 2012",
+    "license": "CC BY-NC 3.0 US",
+    "page": "https://archive.org/details/dso20120512"
+   },
+   "score": null,
+   "dur": 623.47,
+   "audio": "audio/mahler1-iii.mp3"
+  },
+  {
+   "id": "dvorak9-ii",
+   "year": "1893",
+   "composer": "Antonín Dvořák",
+   "title": "Symphony No. 9 in E minor, Op. 95, \"From the New World\"",
+   "part": "II. Largo",
+   "short": "\"New World\" Symphony: II",
+   "marking": "Largo · common time · D-flat major",
+   "roll": true,
+   "intro": "Ternary form: A–B–A. A solo English horn sings the main theme over muted strings. [W]",
+   "events": [
+    {
+     "t": 0.0,
+     "title": "Chords in the winds",
+     "text": "A slow series of chords in the wind instruments opens the movement. The scholar Beckerman hears them as a musical \"Once upon a time\". [W]",
+     "ex": null
+    },
+    {
+     "t": 35.3,
+     "title": "The English horn theme",
+     "ex": "largo",
+     "text": "The solo English horn plays the main theme in D-flat major, over muted strings. [W]"
+    },
+    {
+     "t": 270.5,
+     "title": "The middle section",
+     "text": "The music turns to C-sharp minor. It leads to a funeral march over plucked double basses, then a scherzo-like passage that brings back this theme and themes from the first movement. [W; S]",
+     "ex": null
+    },
+    {
+     "t": 517.9,
+     "title": "The theme returns",
+     "text": "Back in D-flat major, the main theme returns softly, and the opening chords close the movement. [W; S]",
+     "ex": null
+    }
+   ],
+   "excerpts": [
+    {
+     "id": "largo",
+     "title": "The English horn theme",
+     "abc": "X:1\nM:4/4\nL:1/16\nQ:\"Largo\" \nK:Ab\n\"^Solo.\"!p!(c3e e4 c3B A4) |(B3c e3c B8) |(c3e e4 c3B A4) |(B2c2 B3A A8) |!p!(f3a a4) (g2e2 f4) |(f2a2 g2e2 f8) |(f3a a4) (g2e2 f4) |(f2a2 g2e2 f8) |!pp!(c3e e4 c3B A4) |(B3c e3c B8) |(c3e e4 a3b c'4) |!f!(b3a b2f2 a8) |\n",
+     "anchor": 7,
+     "src": "WF",
+     "note": "Printed as the English horn player reads it. The instrument sounds a fifth lower, in D-flat major. [WF; S]"
+    }
+   ],
+   "facts": [
+    {
+     "k": "Written",
+     "v": "1893, in New York, where Dvořák directed the National Conservatory of Music of America. The finished score is dated May 24, 1893. [W; BSO]"
+    },
+    {
+     "k": "First performed",
+     "v": "16 December 1893, Carnegie Hall, New York Philharmonic, conducted by Anton Seidl. [W; BSO]"
+    },
+    {
+     "k": "Length",
+     "v": "127 measures. [W]"
+    },
+    {
+     "k": "Instruments",
+     "v": "Flutes, oboes and English horn, clarinets, bassoons, horns, trumpets, trombones, tuba (this movement only), timpani and strings. [W]"
+    }
+   ],
+   "history": [
+    "Dvořák \"was said to have changed the theme from clarinet to cor anglais as it reminded him of the voice of Harry Burleigh\", his African-American student, who sang spirituals to him. [W]",
+    "In the New York Herald (15 December 1893), Dvořák called this movement a sketch for a later work based on Longfellow's Hiawatha. He never wrote it. [W; BSO]",
+    "His pupil William Arms Fisher made the theme into the song \"Goin' Home\" and wrote its words in 1922. [W; BSO]",
+    "At the premiere, the audience applauded after every movement, and Dvořák stood up to bow. [W; BSO]",
+    "In the UK, the Largo became widely known through a 1973 Hovis bread advertisement directed by Ridley Scott. [W]"
+   ],
+   "sources": [
+    {
+     "tag": "W",
+     "text": "Wikipedia, \"Symphony No. 9 (Dvořák)\" (revision 1385791996)",
+     "url": "https://en.wikipedia.org/w/index.php?title=Symphony_No._9_(Dvo%C5%99%C3%A1k)&oldid=1385791996"
+    },
+    {
+     "tag": "BSO",
+     "text": "Douglas Shadle and Robert Kirzinger, program note, Boston Symphony Orchestra",
+     "url": "https://www.bso.org/works/symphony-no-9-from-the-new-world"
+    },
+    {
+     "tag": "WF",
+     "text": "Wikipedia (French), \"Symphonie no 9 de Dvořák\" (revision 240870358), source of the printed example",
+     "url": "https://fr.wikipedia.org/w/index.php?title=Symphonie_no_9_de_Dvo%C5%99%C3%A1k&oldid=240870358"
+    },
+    {
+     "tag": "M",
+     "text": "Measured from this recording by computer: the times come from matching the score data to the recording, or from finding where parts of the recording repeat. They can be off by a moment.",
+     "url": null
+    },
+    {
+     "tag": "S",
+     "text": "Read from the score data, the MIDI file listed under \"Recording and score\".",
+     "url": null
+    }
+   ],
+   "recording": {
+    "who": "Musopen (the orchestra is not named)",
+    "license": "Public domain",
+    "page": "https://commons.wikimedia.org/wiki/File:Antonin_Dvorak_-_symphony_no._9_in_e_minor_%27from_the_new_world%27,_op._95_-_ii._largo.ogg"
+   },
+   "score": {
+    "text": "Mutopia Project, \"Symphony No. 9 in E minor\" (N. Simrock, 1894), MIDI file, CC BY-SA 3.0. The moving score is adapted from it under the same license.",
+    "page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1793"
+   },
+   "dur": 694.5,
+   "audio": "audio/dvorak9-ii.mp3"
+  },
+  {
+   "id": "mahler5-iv",
+   "year": "1901–1902",
+   "composer": "Gustav Mahler",
+   "title": "Symphony No. 5",
+   "part": "IV. Adagietto",
+   "short": "Symphony No. 5: Adagietto",
+   "marking": "Sehr langsam (\"very slow\") · F major · strings and harp",
+   "roll": false,
+   "instruments": "Only the strings and a solo harp. [W] The harp works like a continuo; it is silent in the middle part and returns after the climax. [MFA]",
+   "intro": "\"Adagietto\" means \"little Adagio\". [HB] The Mahler Foundation describes it in three parts. [MFA] This performance takes about 10 minutes; Mahler and Mengelberg played it in about 7. [M; W]",
+   "events": [
+    {
+     "t": 6.9,
+     "title": "Harp and strings",
+     "ex": "ad1",
+     "text": "The first theme, shown here. [W] Other markings in the score ask for the music to be \"soulful\" and played \"with the most heartfelt sentiment\". [HB]"
+    },
+    {
+     "t": 422.1,
+     "title": "The opening returns",
+     "text": "The opening music comes back. [M] Listen for the harp again. [MFA]",
+     "ex": null
+    }
+   ],
+   "excerpts": [
+    {
+     "id": "ad1",
+     "title": "The first theme",
+     "abc": "X:1\nM:4/4\nL:1/16\nK:F\n!pp!!tenuto!(C2 !tenuto!D2!tenuto!E2) |!pp!(E4 F6) (F2 B2A2) |(A4 G6)\n",
+     "glow": [
+      [
+       6.9,
+       21.7
+      ],
+      [
+       69.8,
+       82.7
+      ],
+      [
+       422.1,
+       436.6
+      ]
+     ],
+     "src": "W"
+    },
+    {
+     "id": "ad2",
+     "title": "The second theme",
+     "abc": "X:1\nM:4/4\nL:1/16\nK:F\n!f!(C2 |D2F2) (F8 _E2)D2 |{/_A,}(D4 F8 {GF}_E2D2) |{/G}(F4 _E4)\n",
+     "src": "W"
+    }
+   ],
+   "facts": [
+    {
+     "k": "Written",
+     "v": "In the summers of 1901 and 1902, mostly at Mahler's holiday cottage at Maiernigg. [W; HB]"
+    },
+    {
+     "k": "First performed",
+     "v": "18 October 1904, Gürzenich Hall, Cologne, conducted by Mahler. The Los Angeles Philharmonic's note calls it \"a complete failure\". [W; HB]"
+    },
+    {
+     "k": "Published",
+     "v": "Edition Peters, 1904. [W]"
+    }
+   ],
+   "history": [
+    "It is said to be Mahler's love song to his wife Alma. According to Alma, he left a short poem with it that begins \"Wie ich Dich liebe, Du meine Sonne\". [W; MFA]",
+    "Leonard Bernstein conducted it at the funeral Mass for Robert F. Kennedy in St. Patrick's Cathedral, New York, on 8 June 1968. [W]",
+    "Luchino Visconti's 1971 film Death in Venice made it widely known. [W; MFA]",
+    "Wikipedia says it may be Mahler's most famous composition and his most often performed work. [W]",
+    "Willem Mengelberg's 1926 recording with the Concertgebouw lasts 7 minutes 4 seconds; some conductors take nearly 12 minutes or longer. [W; MFA]",
+    "Mahler did not want the whole symphony given one key, because it starts in C-sharp minor and ends in D major. [W]"
+   ],
+   "sources": [
+    {
+     "tag": "W",
+     "text": "Wikipedia, \"Symphony No. 5 (Mahler)\" (revision 1384422173)",
+     "url": "https://en.wikipedia.org/w/index.php?title=Symphony_No._5_(Mahler)&oldid=1384422173"
+    },
+    {
+     "tag": "HB",
+     "text": "Eric Bromberger, program note, Los Angeles Philharmonic",
+     "url": "https://www.hollywoodbowl.com/musicdb/pieces/925/adagietto-from-symphony-no-5"
+    },
+    {
+     "tag": "MFA",
+     "text": "Mahler Foundation, \"Movement 4: Adagietto. Sehr langsam\"",
+     "url": "https://www.mahlerfoundation.org/?p=410"
+    },
+    {
+     "tag": "M",
+     "text": "Measured from this recording by computer: the times come from matching the score data to the recording, or from finding where parts of the recording repeat. They can be off by a moment.",
+     "url": null
+    }
+   ],
+   "recording": {
+    "who": "Peabody Symphony Orchestra (the conductor is not named on the file page)",
+    "license": "CC0 (public domain)",
+    "page": "https://commons.wikimedia.org/wiki/File:Mahler_Symphony_No._5,_IV._Adagietto.ogg"
+   },
+   "score": null,
+   "dur": 621.29,
+   "audio": "audio/mahler5-iv.mp3"
+  }
+ ]
+}
