@@ -13,39 +13,129 @@
    "events": [
     {
      "t": 0.0,
-     "title": "The opening flourish",
+     "kind": "section",
      "ex": "toccata",
-     "text": "A single line, doubled in octaves, starts with a quick mordent. It falls to a diminished seventh chord that is built one note at a time, then settles on a D major chord. [W] Next come loosely connected passages, one with the pedal moving to A minor, and the toccata closes on a suspended chord in D minor. [W]"
+     "title": "The opening flourish",
+     "text": "A single line, doubled in octaves, starts with a quick mordent and falls to a diminished seventh chord that is built one note at a time, then settles on a D major chord. [W] The Netherlands Bach Society describes \"the striking first note, accented with a mordent, followed by that brief, tense moment of silence and the overpowering descending series of notes\". [NBS] The flourish comes three times, each an octave lower, and the silences between them make you wait for the next outburst. [S] The edition marks this opening Adagio, slow. [BG]"
     },
     {
-     "t": 123.54,
+     "t": 24.0,
+     "kind": "lesson",
+     "ex": "presto",
+     "title": "Prestissimo",
+     "text": "Suddenly the edition marks Prestissimo, as fast as possible. [BG] \"Three short passages follow, each reiterating a short motif and doubled at the octave\": the motif climbs from D to F to A, then repeats an octave higher, and from bar 8 a chain of chords falls step by step. [W; S] Each repeat starts higher, so the energy builds before it pours down again."
+    },
+    {
+     "t": 47.2,
+     "kind": "section",
+     "title": "Second section",
+     "text": "The first section ends on D minor, with a fermata. The second section is \"a number of loosely connected figurations and flourishes\". [BG; W] In bars 12 to 15, one hand keeps coming back to the note A while the other falls in quick figures, so the free music still has a fixed point. [S] Leopold Stokowski's 1927 orchestral arrangement of this work opens Walt Disney's film Fantasia (1940). [W]",
+     "ex": null
+    },
+    {
+     "t": 67.71,
+     "kind": "lesson",
+     "title": "The pedals walk down",
+     "text": "Under the fast figures, the pedals walk down by step: D, C, B-flat, A, and later by half steps through G-sharp to G. [S] A bass that falls step by step gives the free figures a direction, so you can hear where the harmony goes. The Netherlands Bach Society dates the work to 1703–1707, in Arnstadt; Wikipedia gives a wider range, \"between 1704 and the 1750s\". [NBS; W]",
+     "ex": null
+    },
+    {
+     "t": 94.2,
+     "kind": "section",
+     "title": "Third section",
+     "text": "The edition marks Prestissimo again. [BG] The third section \"consists almost entirely of a passage doubled at the sixth\": the hands run together, a sixth apart, over a low G in the pedals and around the diminished seventh chord C-sharp, E, G, B-flat. [W; S] Because the chord stays unresolved, the running sounds restless. \"After a brief pedal flourish\", the toccata ends on a suspended D minor chord, which holds over a note from the chord before, \"which eventually resolves\". [W]",
+     "ex": null
+    },
+    {
+     "t": 132.8,
+     "kind": "section",
+     "ex": "subj",
      "title": "The fugue begins",
-     "text": "One voice plays the fugue subject alone. It is all sixteenth notes and keeps returning to the note A, an implied pedal point. [W; S] The answer comes in the subdominant, not the usual dominant. [W]",
+     "text": "One voice plays the fugue subject alone. It is all sixteenth notes and keeps returning to the note A, an implied pedal point, against a line \"that first falls, then rises\". [W; S] A fugue is built on one melody, the subject, which enters in each voice in turn; here the second entry, the answer, comes in the subdominant, G minor, not the usual dominant. [W; S] Wikipedia calls such figures \"violinistic\", and the Netherlands Bach Society notes: \"This work may be a transcription of a lost violin piece.\" [W; NBS]"
+    },
+    {
+     "t": 154.9,
+     "kind": "lesson",
+     "title": "The subject on top",
+     "text": "Now the subject sounds in the top voice, in D minor, while a middle voice repeats A in eighth notes. [S] Between entries come episodes, passages without the full subject; in bars 42 to 44 the chord roots fall by fifths, G, C, F, B-flat, E, A, D. [S] The episodes give your ear a rest from the subject, so each new entry stands out.",
      "ex": null
     },
     {
-     "t": 268.3,
-     "title": "A long trill",
-     "text": "Listen for a trill that runs through bars 86 to 90. [W]",
+     "t": 185.26,
+     "kind": "section",
+     "title": "The pedals enter",
+     "text": "The pedals enter with the subject, in G minor; they have been silent since the fugue began. [S] Wikipedia notes that the fugue is \"technically a four-part fugue\", but \"most of the time there are only three voices\". [W] Saving the deep pedals for this moment gives their entry great weight.",
      "ex": null
     },
     {
-     "t": 339.9,
+     "t": 209.6,
+     "kind": "lesson",
+     "title": "A brighter key",
+     "text": "The fugue is now in F major, the relative major of D minor, which uses the same key signature; the subject entered in that key in bar 57. [S] From bar 62 the top line circles F and then E, while the harmony swings between F major and C major, one chord per bar. [S] The major key and the steady swing make this passage sound lighter than the opening. Wikipedia notes that the first half of the subject is based on a phrase from one of Johann Pachelbel's D minor fantasias. [W]",
+     "ex": null
+    },
+    {
+     "t": 237.75,
+     "kind": "section",
+     "ex": "interlude",
+     "title": "Interlude in one line",
+     "text": "Now only one line plays, broken chords with no pedals. Wikipedia notes that some interludes are in \"one voice (notated as two)\". [S; W] The chords alternate between a C-sharp diminished seventh and D minor, tension and release, again and again. [S] One line that leaps between low and high notes like this sounds like a violinist playing chords across the strings."
+    },
+    {
+     "t": 269.71,
+     "kind": "section",
+     "ex": "cminor",
+     "title": "An unexpected C minor",
+     "text": "The pedals bring \"an unexpected C minor subject entry\", and two bars later the left hand takes the subject up in C minor too. [W; S] C minor is a step below the home key, so the entry sounds like a sudden change of color. Above it, a long trill begins on a high G. [BG]"
+    },
+    {
+     "t": 285.65,
+     "kind": "lesson",
+     "title": "A real pedal point",
+     "text": "Under the next entry, in G minor, the pedals hold a long low D for more than two bars. [S] The subject only implies a pedal point; here you hear a real one, a bass note held while the harmony moves above it. [W; S] The held note builds tension, because the chords above keep pulling away from it. In 1981 Peter Williams questioned whether Bach wrote the work, while Christoph Wolff defends his authorship. [W] Roger Bullivant's list of reasons to doubt it includes the \"Trill in bars 86 to 90\"; in this edition the trill runs from the middle of bar 88 to the middle of bar 90. [W; BG]",
+     "ex": null
+    },
+    {
+     "t": 326.2,
+     "kind": "section",
+     "ex": "pedal-solo",
      "title": "The pedals alone",
-     "text": "Only the feet play: the pedals state the fugue subject by themselves. Wikipedia calls this \"a unique feature for a Baroque fugue\". [W; S]",
+     "text": "Only the feet play: the pedals state the fugue subject by themselves. Wikipedia calls this \"a unique feature for a Baroque fugue\". [W; S] The organist plays the fast sixteenth notes with the feet, and the low, bare sound lets you hear the subject on its own."
+    },
+    {
+     "t": 339.5,
+     "kind": "lesson",
+     "title": "Falling fifths in the pedals",
+     "text": "In bars 115 to 119 the pedals repeat a low D. Then they play the head of the subject, its first notes, starting on D, G, C and F, a chain of falling fifths. [S; M] A pattern repeated at new pitches like this is called a sequence, and each step pulls toward the next, so the music drives toward the end. Bach's biographer Forkel called his early style that of a \"clavier hussar\", a keyboard cavalryman. [NBS]",
      "ex": null
     },
     {
-     "t": 394.5,
-     "title": "A surprise chord",
-     "text": "After the last entry of the subject, the fugue stops on a sustained B-flat major chord. [W; S]",
+     "t": 369.0,
+     "kind": "section",
+     "title": "Surprise chord and recitativo",
+     "text": "\"Immediately after the final subject entry, the fugue resolves to a sustained B♭ major chord.\" [W; S] The bass steps up from A, the dominant note, to B-flat instead of falling to D, so you hear a surprise, called a deceptive cadence; the edition holds the chord under a fermata. [S; BG] Then the free closing section begins, marked Recitativo, a style that imitates speech. [BG]",
      "ex": null
     },
     {
-     "t": 397.8,
-     "title": "The closing recitativo",
-     "text": "A free closing section, marked recitativo, ends the work on a D minor chord. [W; S]",
+     "t": 381.5,
+     "kind": "lesson",
+     "title": "Adagissimo",
+     "text": "\"Although only 17 bars long, it progresses through five tempo changes\", Wikipedia says of this closing section. [W] The edition marks Adagissimo, extremely slow, on a C-sharp diminished seventh chord. [BG; S] Another diminished seventh follows, on G-sharp, then an E seventh chord, A minor and a C major chord under a fermata, before the edition marks Presto and fast runs return. [S; BG] The sudden changes of speed make the music sound improvised, like an organist trying out ideas.",
      "ex": null
+    },
+    {
+     "t": 413.2,
+     "kind": "lesson",
+     "title": "The last descent",
+     "text": "From bar 137 the pedals step down, G, F, E, D, C-sharp, C, in repeated eighth notes, while the chord roots above fall by fifths. [S] Each chord leads into the next, which builds momentum toward the end. Spitta found a rhythmic figure in this closing part (Wikipedia gives bar 137) that reappears, much expanded, in Bach's Prelude in A minor, BWV 922. [W]",
+     "ex": null
+    },
+    {
+     "t": 427.5,
+     "kind": "lesson",
+     "ex": "final",
+     "title": "The minor plagal cadence",
+     "text": "\"The last bars are played Molto adagio, and the piece ends with a minor plagal cadence.\" [W; BG] The top line falls A, G, F, E, D, and a G minor chord, built on the fourth note of the scale, moves to the home chord, D minor. [S] A plagal cadence is the \"amen\" ending of many hymns, so it closes the work with calm weight after all the drama."
     }
    ],
    "excerpts": [
@@ -53,8 +143,62 @@
      "id": "toccata",
      "title": "The opening of the toccata",
      "abc": "X:1\nM:4/4\nL:1/16\nQ:\"Adagio\" \n%%score { (11 12) (21 22) 31 }\nK:C\nV:11 clef=treble\n!fermata!!mordent!a2z/ g/4f/4e/4d/4^c/ dz !fermata!z2 !fermata!!mordent!A2z/ E/F/^C/ Dz !fermata!z2 |x12 !arpeggio![_B,^CE]4- |[_B,^CE]4 D4\nV:12 clef=treble\n!fermata!!mordent!A2x/ G/4F/4E/4D/4^C/ Dx3 x8 |x16 |x4 A,4\nV:21 clef=bass\nx8 !fermata!!mordent!A,2z/ E,/F,/^C,/ D,z !fermata!z2 |!fermata!!mordent!A,2z/ G,/4F,/4E,/4D,/4^C,/ D,z !fermata!z2 z4 !arpeggio![C,E,G,]4- |[^C,E,G,]4- G,E,^F,2\nV:22 clef=bass\nx16 |!fermata!!mordent!A,,2x/ G,,/4F,,/4E,,/4D,,/4^C,,/ D,,x3 x8 |x4 D,4\nV:31 clef=bass\nz16 |z8 D,,8- |D,,8\n",
-     "anchor": 1,
-     "src": "W"
+     "glow": [
+      [
+       0.5,
+       24.0
+      ]
+     ],
+     "src": "W",
+     "note": "The single line, doubled in octaves, with its mordent; the descent; the diminished seventh chord built one note at a time; and the D major chord. [W]"
+    },
+    {
+     "id": "presto",
+     "title": "Bars 4–5: Prestissimo",
+     "abc": "X:1\nM:4/4\nL:1/16\n%%score {1 2}\nK:Dm\nV:1 clef=treble\n\"^Prestissimo\"(3DE^C(3DEC (3DECDE (3FGE(3FGE (3FGEFG | (3ABG(3ABG (3ABGA!fermata!z z4 z2z^c |\nV:2 clef=bass\n(3D,E,^C,(3D,E,C, (3D,E,C,D,E, (3F,G,E,(3F,G,E, (3F,G,E,F,G, | (3A,B,G,(3A,B,G, (3A,B,G,A,z z4 z2z^C |",
+     "anchor": 4,
+     "src": "BG",
+     "note": "The small 3 marks triplets: three notes in the time of two. The two hands play the same notes an octave apart, and bars 6 and 7 repeat these bars an octave higher. [S] Copied from the edition and checked against the score data. [BG]"
+    },
+    {
+     "id": "subj",
+     "title": "Bars 30–34: subject and answer",
+     "abc": "X:1\nM:4/4\nL:1/32\n%%score {1 2}\nK:Dm\nV:1 clef=treble\nz32  | z32  | z16 z2d2c2d2 B2d2A2d2  |\nV:2 clef=treble\nz16 z2A2G2A2 F2A2E2A2  | D2A2^C2A2 D2A2E2A2 F2A2A,2A2 =B,2A2C2A2  | D2A2^C2A2 D2A2E2A2 F4^F4 G4=C4  |\nV:1\n G2d2^F2d2 G2d2A2d2 B2d2D2d2 E2d2F2d2  | G2d2^F2d2 G2d2A2d2 B4d4 B4d4  |\nV:2\n B,4A,4 B,4C4 D4^F,4 G,4A,4  | B,4A,4 B,4^F,4 G,2G2G,2G2 D2G2D2G2  |",
+     "anchor": 30,
+     "src": "S",
+     "note": "Lower staff: the subject, alone, in D minor; every other note is A. Upper staff, from bar 32: the answer, starting on D, in G minor (look for the F-sharp), while the first voice goes on below. [S] The last chord of the toccata, at the start of bar 30, is left out. Made by computer from the score data, so it is a study copy, not a printed edition."
+    },
+    {
+     "id": "interlude",
+     "title": "Bars 74–75: one line",
+     "abc": "X:1\nM:4/4\nL:1/32\nK:Dm\nV:1 clef=bass\n^C,2A,,2C,2E,2 G,2B,2G,2E,2 D,2A,,2D,2F,2 A,2D2A,2F,2 | D,2A,,2D,2F,2 A,2D2A,2F,2 ^C,2A,,2C,2E,2 G,2B,2G,2E,2 |",
+     "anchor": 74,
+     "src": "S",
+     "note": "Only one line plays: a C-sharp diminished seventh chord (C-sharp, E, G, B-flat) over A, then D minor, broken into single notes. [S]"
+    },
+    {
+     "id": "cminor",
+     "title": "Bars 86–88: the C minor entry",
+     "abc": "X:1\nM:4/4\nL:1/32\nK:Dm\nV:1 clef=bass\nz16 z2G,2F,2G,2 _E,2G,2D,2G,2 | C,2G,2=B,,2G,2 C,2G,2D,2G,2 _E,2G,2G,,2G,2 A,,2G,2B,,2G,2 | C,2G,2=B,,2G,2 C,2G,2D,2G,2 _E,4D,4 C,4B,,4 |",
+     "anchor": 86,
+     "src": "S",
+     "note": "The pedal part only. The subject starts in the second half of bar 86, with G as its repeated note, in C minor. [S]"
+    },
+    {
+     "id": "pedal-solo",
+     "title": "Bars 109–111: the pedals alone",
+     "abc": "X:1\nM:4/4\nL:1/32\nK:Dm\nV:1 clef=bass\nz16 z2A,2G,2A,2 F,2A,2E,2A,2 | D,2A,2^C,2A,2 D,2A,2E,2A,2 F,2A,2A,,2A,2 =B,,2A,2C,2A,2 | D,2A,2^C,2A,2 D,2A,2E,2A,2 F,8 z4F,4 |",
+     "anchor": 109,
+     "src": "S",
+     "note": "The pedal part only. The pedals play the subject in D minor with no other part, from the second half of bar 109 until the hands return in the middle of bar 111. [S; M]"
+    },
+    {
+     "id": "final",
+     "title": "Bars 141–143: the ending",
+     "abc": "X:1\nM:4/4\nL:1/4\n%%score {(1 2) 3} 4\nK:Dm\nV:1 clef=treble stem=up\n\"^Molto Adagio\"A G2 F | E2 D2- | !fermata!D4 |]\nV:2 clef=treble stem=down\n[B,D]2 [^CE] D- | D C- C B, | A,4 |]\nV:3 clef=bass\nG,2 B, A, | A,2 F, G, | !fermata!F,4 |]\nV:4 clef=bass\nG,, B,, E,, F,, | A,,2 B,, G,, | !fermata![D,,D,]4 |]",
+     "anchor": 141,
+     "src": "BG",
+     "note": "Upper staff: the right hand. Middle: the left hand. Lower: the pedals. The last beat of bar 142 is a G minor chord, and bar 143 is D minor, with fermatas. [S; BG]"
     }
    ],
    "facts": [
@@ -94,13 +238,18 @@
      "url": "https://www.bachvereniging.nl/en/bwv/bwv-565/"
     },
     {
+     "tag": "BG",
+     "text": "Mutopia Project, \"Toccata and Fugue in D Minor\", BWV 565, typeset from the Bach-Gesellschaft Ausgabe (1867); LilyPond source, CC0 (public domain). The markings quoted here (Adagio, Prestissimo, Recitativo, the fermatas and so on) come from this edition.",
+     "url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1780"
+    },
+    {
      "tag": "M",
      "text": "Measured from this recording by computer: the times come from matching the score data to the recording, or from finding where parts of the recording repeat. They can be off by a moment.",
      "url": null
     },
     {
      "tag": "S",
-     "text": "Read from the score data, the MIDI file listed under \"Recording and score\".",
+     "text": "Read from the score data: the MIDI file under \"Score data for the moving score\" below.",
      "url": null
     }
    ],
@@ -113,6 +262,78 @@
     "text": "Mutopia Project, \"Toccata and Fugue in D Minor\" (Bach-Gesellschaft edition, 1867), MIDI file, public domain",
     "page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1780"
    },
+   "theory": [
+    {
+     "k": "Form",
+     "v": "Three parts: a free toccata, a strict fugue in four voices, and a free closing section (coda) marked Recitativo. [W] The toccata has three sections of its own, and the fugue alternates entries of its subject with episodes, passages without the full subject. [W; S]"
+    },
+    {
+     "k": "Key",
+     "v": "D minor. The fugue's entries visit G minor, F major and C minor, and the fugue stops on a B-flat major chord before the coda returns to D minor. [W; S] The copyist Johannes Ringk wrote the key as \"ex. d. #.\" and put no flat in the key signature. [W]"
+    },
+    {
+     "k": "Meter and tempo",
+     "v": "Four beats in a bar. The edition marks Adagio at the start, Prestissimo at bars 4 and 22, and, in the coda, Recitativo, Adagissimo, Presto and Molto Adagio. [BG] Wikipedia calls the work an example of the stylus phantasticus, the free, dramatic style of the north German organ school. [W]"
+    },
+    {
+     "k": "Texture",
+     "v": "The toccata often doubles one line at the octave or the sixth, so it sounds like one powerful voice. [W] The fugue is counterpoint, independent lines played together; it is \"technically a four-part fugue\", but most of the time only three voices play. [W]"
+    },
+    {
+     "k": "Harmony to listen for",
+     "v": "Diminished seventh chords, tense chords made of stacked minor thirds, at the opening, in the third section and in the coda; the subject's implied pedal point on A; the surprise B-flat major chord at the end of the fugue; and the minor plagal cadence, G minor to D minor, at the very end. [W; S]"
+    },
+    {
+     "k": "Instrument",
+     "v": "Organ. The hands play the manuals (keyboards) and the feet play the pedals, which have the lowest notes. In Johannes Ringk's copy, the oldest that survives, the pedal part has no staff of its own. [W]"
+    }
+   ],
+   "form": [
+    {
+     "label": "Toccata",
+     "t": 0.0
+    },
+    {
+     "label": "Prestissimo",
+     "t": 24.0
+    },
+    {
+     "label": "Second section",
+     "t": 47.2
+    },
+    {
+     "label": "Third section",
+     "t": 94.2
+    },
+    {
+     "label": "Fugue",
+     "t": 132.8
+    },
+    {
+     "label": "Pedal entry",
+     "t": 185.26
+    },
+    {
+     "label": "One-line interlude",
+     "t": 237.75
+    },
+    {
+     "label": "C minor entry",
+     "t": 269.71
+    },
+    {
+     "label": "Pedal solo",
+     "t": 326.2
+    },
+    {
+     "label": "Recitativo",
+     "t": 371.2
+    },
+    {
+     "label": "Molto adagio",
+     "t": 427.5
+    }
+   ],
    "dur": 463.96,
    "audio": "audio/bwv565.mp3"
   },
@@ -129,27 +350,52 @@
    "events": [
     {
      "t": 0.4,
-     "title": "The opening chords",
+     "kind": "section",
      "ex": "prelude",
-     "text": "The first bars ring on the open G, D and A strings of the cello, which gives the sound a great resonance. [NBS]"
+     "title": "The opening chords",
+     "text": "The first bars ring on the open G, D and A strings of the cello, which gives the sound a great resonance. [NBS] In bars 1 to 4, each bar is one chord, broken into single notes over a low G: G major, C major, a dominant chord with F-sharp and C, then G major again. [S] A held or repeated bass note like this G is called a pedal point. It keeps you anchored at home while the chords above it change."
+    },
+    {
+     "t": 20.8,
+     "kind": "lesson",
+     "ex": "cello-d",
+     "title": "A first new key",
+     "text": "At the end of bar 5 a C-sharp appears, bar 6 is built around it, and in bar 7 the music settles in D major, the dominant, the key a fifth above home. [S] A move to a new key is called a modulation. D major differs from G major by only one note, C-sharp instead of C, so the move sounds smooth rather than sudden. No copy in Bach's hand survives; the main source is a copy by his second wife, Anna Magdalena Bach. [W]"
+    },
+    {
+     "t": 48.4,
+     "kind": "lesson",
+     "title": "Falling fifths lead home",
+     "text": "From bar 15 the chord roots fall by fifths, D to G to C. [S] Then bars 17 to 19 bring back the opening chords over a low G, and bar 18 repeats bar 3 note for note. [S] Each falling fifth pulls toward the next chord, and the familiar chords tell you that you are home. In 1889, aged 13, Pablo Casals found an edition of the suites in a thrift shop in Barcelona; he later recorded all six, from 1936 to 1939. [W]",
+     "ex": null
     },
     {
      "t": 70.2,
+     "kind": "section",
+     "ex": "cello-lowc",
      "title": "Down to low C",
-     "text": "The line sinks to a low C, the lowest note in the Prelude. [S]",
-     "ex": null
+     "text": "The bass walks down by half steps, D, C-sharp, C, and in bar 21 reaches a low C, the lowest note in the Prelude and the lowest open string of the cello. [S] In bar 22 the line rises and stops on a D under a fermata, a pause sign. [S; SCH] The pause falls near the middle of the piece, bar 22 of 42, so it works like a breath before the music builds again."
     },
     {
-     "t": 137.7,
-     "title": "The climax",
-     "text": "The music climbs to its highest note, a G, in the climax that leads to the end. [NBS; S]",
-     "ex": null
+     "t": 102.4,
+     "kind": "lesson",
+     "ex": "cello-scales",
+     "title": "Scales and a repeated A",
+     "text": "In bars 29 and 30 the cello plays one falling scale after another. [S] From bar 31, every other note is A, while the notes between move. [S] The repeated A acts as a pedal point in the middle of the line: it holds the harmony still, so you sense that something is about to happen. The Prelude is \"regularly heard on television and in films\". [W]"
+    },
+    {
+     "t": 130.5,
+     "kind": "lesson",
+     "ex": "cello-climb",
+     "title": "The climb to the climax",
+     "text": "Now every other note is D, and the notes between climb by half steps for more than an octave, to G in bar 39, the highest note of the Prelude. [S] A line that rises by half steps is called a chromatic line, and each step raises the tension. In bar 39, G and B sound over D, a cadential six-four chord that delays the close for a moment. [S]"
     },
     {
      "t": 148.6,
+     "kind": "lesson",
+     "ex": "cello-end",
      "title": "The last chord",
-     "text": "A G major chord ends the Prelude. [S]",
-     "ex": null
+     "text": "A D seventh chord, the dominant, leads to the final G major chord, which the edition holds under a fermata. [S; SCH] This step from the dominant to the tonic (the home chord) is called a perfect (full) cadence; after the long climb, it sounds like a final arrival."
     }
    ],
    "excerpts": [
@@ -158,7 +404,48 @@
      "title": "The first two bars",
      "abc": "X:1\nM:4/4\nL:1/16\nK:G clef=bass\n(G,,D,)B,A, (B,D,B,D,) (G,,D,)B,A, (B,D,B,D,) |(G,,E,)CB, (CE,C)E, (G,,E,)CB, (CE,C)E, |\n",
      "anchor": 1,
-     "src": "WF"
+     "src": "WF",
+     "note": "Each bar is one chord, broken into single notes: G major in bar 1, then C major over the same low G in bar 2. [S] Example from French Wikipedia. [WF]"
+    },
+    {
+     "id": "cello-d",
+     "title": "Bars 5–7: toward D major",
+     "abc": "X:1\nM:4/4\nL:1/32\nK:G\nV:1 clef=bass\nG,,2E,2B,2A,2 B,2G,2F,2G,2 E,2G,2F,2G,2 B,,2D,2^C,2B,,2 | ^C,2G,2A,2G,2 A,2G,2A,2G,2 C,2G,2A,2G,2 A,2G,2A,2G,2 | F,2A,2D2^C2 D2A,2G,2A,2 F,2A,2G,2A,2 D,2F,2E,2D,2 |",
+     "anchor": 5,
+     "src": "S",
+     "note": "The end of bar 5 adds C-sharp, bar 6 repeats it (look for the sharp signs), and bar 7 settles on D major. [S] Made by computer from the score data, so it is a study copy, not a printed edition."
+    },
+    {
+     "id": "cello-lowc",
+     "title": "Bars 19–22: down to low C",
+     "abc": "X:1\nM:4/4\nL:1/32\nK:G\nV:1 clef=bass\nG,,2D,2B,2A,2 B,2G,2F,2E,2 D,2C,2B,,2A,,2 G,,2F,,2E,,2D,,2 | ^C,,2A,,2E,2F,2 G,2E,2F,2G,2 C,,2A,,2E,2F,2 G,2E,2F,2G,2 | C,,2A,,2D,2E,2 F,2D,2E,2F,2 C,,2A,,2D,2E,2 F,2D,2E,2F,2 | C,,2A,,2D,2F,2 A,2^C2!fermata!D4- D2A,,2B,,2C,2 D,2E,2F,2G,2 |",
+     "anchor": 19,
+     "src": "S",
+     "note": "The bass walks down: D in bar 19, C-sharp in bar 20 and low C in bar 21, the lowest note of the Prelude. [S] The fermata in bar 22 comes from the edition. [SCH]"
+    },
+    {
+     "id": "cello-scales",
+     "title": "Bars 29–31: scales, then a repeated A",
+     "abc": "X:1\nM:4/4\nL:1/32\nK:G\nV:1 clef=bass\nD,,4C2B,2 A,2G,2F,2E,2 D,2C2B,2A,2 G,2F,2E,2D,2 | C,2B,2A,2G,2 F,2E,2D,2C,2 B,,2A,2G,2F,2 E,2D,2C,2B,,2 | A,,2G,2F,2E,2 F,2A,2D,2A,2 E,2A,2F,2A,2 G,2A,2E,2A,2 |",
+     "anchor": 29,
+     "src": "S",
+     "note": "Bars 29 and 30: one falling scale after another. From the second beat of bar 31, every other note is A. [S]"
+    },
+    {
+     "id": "cello-climb",
+     "title": "Bars 37–39: the climb to G",
+     "abc": "X:1\nM:4/4\nL:1/32\nK:G\nV:1 clef=bass\nF,2A,2D,2E,2 =F,2D,2^F,2D,2 G,2D,2^G,2D,2 A,2D,2^A,2D,2 | B,2D,2C2D,2 ^C2D,2D2D,2 ^D2D,2E2D,2 =F2D,2^F2D,2 | G2B,2D,2B,2 G2B,2G2B,2 G2B,2D,2B,2 G2B,2G2B,2 |",
+     "anchor": 37,
+     "src": "S",
+     "note": "Every other note is D. The notes between climb by half steps, from F in bar 37 to G in bar 39, the highest note of the Prelude. [S]"
+    },
+    {
+     "id": "cello-end",
+     "title": "Bars 40–42: the last cadence",
+     "abc": "X:1\nM:4/4\nL:1/32\nK:G\nV:1 clef=bass\nG2A,2D,2A,2 G2A,2G2A,2 G2A,2D,2A,2 G2A,2G2A,2 | F2C2D,2C2 F2C2F2C2 F2C2D,2C2 F2C2F2C2 | !fermata![G,,B,G]32 |",
+     "anchor": 40,
+     "src": "S",
+     "note": "Bar 41 is a D seventh chord (D, F-sharp, C); bar 42 is the final G chord, with a fermata in the edition. [S; SCH]"
     }
    ],
    "facts": [
@@ -203,13 +490,13 @@
      "url": "https://fr.wikipedia.org/w/index.php?title=Suites_pour_violoncelle_seul_de_Bach&oldid=240711753"
     },
     {
-     "tag": "M",
-     "text": "Measured from this recording by computer: the times come from matching the score data to the recording, or from finding where parts of the recording repeat. They can be off by a moment.",
-     "url": null
+     "tag": "SCH",
+     "text": "Mutopia Project, \"Suite 1 for Cello Solo\", from the Schirmer edition of 1916; LilyPond source, public domain. The markings quoted here (the fermatas in bars 22 and 42) come from this edition.",
+     "url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=517"
     },
     {
      "tag": "S",
-     "text": "Read from the score data, the MIDI file listed under \"Recording and score\".",
+     "text": "Read from the score data: the MIDI file under \"Score data for the moving score\" below.",
      "url": null
     }
    ],
@@ -222,6 +509,58 @@
     "text": "Mutopia Project, \"Suite 1 for Cello Solo\" (Schirmer, 1916), MIDI file, public domain",
     "page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=517"
    },
+   "theory": [
+    {
+     "k": "Form",
+     "v": "One continuous movement with no repeats. The first part moves away from G major and comes home in bar 19; the line then sinks to a low C and stops on a fermata in bar 22. [S; SCH] The second part uses scales and repeated notes and builds to a climax in bar 39. [S; NBS]"
+    },
+    {
+     "k": "Key",
+     "v": "G major, with one sharp (F-sharp). On the way, the music visits D major, A minor and E minor before it returns home. [S]"
+    },
+    {
+     "k": "Meter and tempo",
+     "v": "Four beats in a bar, with sixteen sixteenth notes in almost every bar, so the motion never stops. [S] The surviving copies have no tempo marking, bowings or dynamics, so each cellist chooses the pace. [W]"
+    },
+    {
+     "k": "Texture",
+     "v": "One line on one instrument. The Prelude consists mainly of broken chords (arpeggios), played one note at a time. [W] The lowest notes act as a bass and the highest as a melody, so your ear hears harmony even though only one note sounds at a time. [S]"
+    },
+    {
+     "k": "Harmony to listen for",
+     "v": "The low G under the first four bars; the C-sharp at the end of bar 5 that leads to D major; the walk down to low C in bars 19 to 21; the repeated A in bars 31 to 36 and the repeated D in bars 37 to 41, before the final G. [S]"
+    },
+    {
+     "k": "Instrument",
+     "v": "The cello's four strings are tuned C, G, D and A, from low to high. The opening bars use the open G, D and A strings, which gives the sound a great resonance. [NBS] Some recent research suggests that Bach may have meant a violoncello da spalla, played on the shoulder. [W]"
+    }
+   ],
+   "form": [
+    {
+     "label": "Opening",
+     "t": 0.4
+    },
+    {
+     "label": "New keys",
+     "t": 14.0
+    },
+    {
+     "label": "Descent",
+     "t": 62.8
+    },
+    {
+     "label": "Scales",
+     "t": 79.4
+    },
+    {
+     "label": "Repeated notes",
+     "t": 110.0
+    },
+    {
+     "label": "Climax",
+     "t": 137.7
+    }
+   ],
    "dur": 154.71,
    "audio": "audio/cello1-prelude.mp3"
   },
@@ -233,26 +572,99 @@
    "part": "I. Molto allegro",
    "short": "Symphony No. 40: I",
    "marking": "Molto allegro · 2/2 · G minor",
-   "roll": false,
+   "roll": true,
    "instruments": "Flute, 2 oboes, 2 clarinets, 2 bassoons, 2 horns and strings. Mozart made two versions: the original has no clarinets, and a later one adds a pair of them. [W]",
    "intro": "The movement starts with the accompaniment alone, before the tune: the lower strings and the violas, divided into two parts. [W] Soon the music reaches a second theme in the relative major. [ASP]",
    "events": [
     {
      "t": 0.5,
-     "title": "The first theme",
+     "kind": "section",
      "ex": "m40",
-     "text": "Listen for the accompaniment first, then the first theme over it. [W]"
+     "title": "Accompaniment, then the theme",
+     "text": "The movement begins with the accompaniment alone, in the divided violas and the low strings, and at 0:01 the violins enter with the theme, marked p (soft). [W; S] Its falling half step, E-flat to D, is what Aspen's note calls \"an age-old expression of yearning\". [ASP] At 0:17 the full orchestra lands forte on D major, the dominant (the chord on the fifth note of G minor), and stays there: a half cadence, which leaves a question in the air. [S; M]"
     },
     {
-     "t": 121.6,
-     "title": "Development",
-     "text": "The music swerves into F-sharp minor, far from home. The Los Angeles Philharmonic's program note calls this \"the abrupt lurch into F-sharp minor\". [HB] Here the opening music comes back a half step lower. [M]",
+     "t": 23.4,
+     "kind": "lesson",
+     "ex": "m40",
+     "title": "The theme again, then away",
+     "text": "The theme starts again, softly, but at 0:28 its harmony turns to F7, the dominant seventh chord of B-flat major. [S] At 0:31 the orchestra plays forte in B-flat while the bass walks down the scale; Aspen's note sums it up: \"Modulation begins already after the first emphatic cadence, and we soon reach the second theme in the relative major\". [S; M; ASP] The passage ends on an F major chord, the dominant of B-flat, and a full bar of silence at 0:48. [S]"
+    },
+    {
+     "t": 50.0,
+     "kind": "section",
+     "ex": "m40-second",
+     "title": "The second theme",
+     "text": "The second theme arrives softly in B-flat major, the relative major of G minor: the major key with the same two flats. [ASP; ISO; S] The strings begin it, F, E, E-flat, and the clarinets and bassoons answer; Aspen's note praises \"the grace of the new theme, with its passing chromatic tones\", notes from outside the key that fill a gap by half step, like this E natural. [S; ASP] From 1:06 the violins and clarinets sigh from D-flat to C over a held E-flat in the bass; D-flat belongs to B-flat minor, and this borrowing from the minor, called mixture, casts a shadow over the bright key. [S] Still, after the agitated first theme, this \"flowing lyrical second theme\" feels like a moment of relief. [ISO]"
+    },
+    {
+     "t": 83.2,
+     "kind": "lesson",
+     "title": "The motif in conversation",
+     "text": "From 1:23 the clarinets and bassoons pass the theme's short-short-long figure back and forth, a bar at a time. [S] Mozart's first version had no clarinets; for performances in April 1791 he added a pair, \"working them into his existing oboe parts\". [W; HB] From 1:38 the orchestra stays forte, and F7 and B-flat chords, the dominant and the tonic, alternate to make the new key clear, so you remember it when the music leaves it. [S; M] The score data repeats the exposition, as Classical composers often asked, but this recording goes straight on to the development. [S; M]",
      "ex": null
     },
     {
-     "t": 194.0,
+     "t": 118.0,
+     "kind": "section",
+     "ex": "m40-dev",
+     "title": "Development",
+     "text": "The development takes the themes through new keys. At 1:59 the woodwinds alone step down toward C-sharp, and at 2:01 the violins start the theme in F-sharp minor, a half step below G minor. [S] The Los Angeles Philharmonic's note calls this \"the abrupt lurch into F-sharp minor\": you recognize the theme but lose your sense of where home is. [HB]"
+    },
+    {
+     "t": 139.4,
+     "kind": "lesson",
+     "ex": "m40-cpt",
+     "title": "A chain of keys",
+     "text": "At 2:14 the low strings played the theme in E minor under running violins; now the two groups trade places, and the violins take the theme in D minor. [S] Under them the harmony falls by fifths about every two bars, E minor, A minor, D minor, G minor, C, F: a sequence, a pattern repeated at different pitch levels. [S] You sense each next step coming, which drives the music forward. The Indianapolis Symphony's note praises the development's \"harmonic digressions, orchestral power, and fugal counterpoint\". [ISO]"
+    },
+    {
+     "t": 163.2,
+     "kind": "lesson",
+     "title": "Quiet, then the dominant",
+     "text": "At 2:43 the music suddenly drops to a whisper. [M] The first violins and the woodwinds trade the theme's opening figure a bar at a time, and the violins start it a half step higher each time: A, B-flat, B, C. [S] At 3:00 the orchestra plays forte over a held D in the bass, the dominant of G minor; a bass note held under changing chords is called a pedal point. [S; M] Holding the dominant builds tension, because your ear expects G minor to follow; a passage that leads back home like this is called a retransition.",
+     "ex": null
+    },
+    {
+     "t": 193.5,
+     "kind": "section",
+     "ex": "m40-retrans",
      "title": "Recapitulation",
-     "text": "The first theme returns in G minor. The violins slip in early: they start its long upbeat in the last two measures of the development. [ASP; M] This time the second theme also returns in the minor, not the major. [ASP]",
+     "text": "The first theme returns in G minor, and the first violins repeat their first 21 bars note for note. [S] Aspen's note points out that the violins \"are already playing the long upbeat to the opening phrase during the last two measures of the development, while the winds are winding down to the cadence\". [ASP] The low strings arrive on G only at 3:15, so the return slips in rather than being announced. [S]"
+    },
+    {
+     "t": 217.4,
+     "kind": "lesson",
+     "ex": "m40",
+     "title": "A new path",
+     "text": "The theme starts again softly, as it did at 0:23. [S] This time, at 3:40, the harmony turns toward E-flat major, and at 3:45 the orchestra bursts in forte in that key, with the low strings running in eighth notes under long notes in the violins. [S; M] Composers rewrite the bridge in a recapitulation so that it can end in the home key, and the familiar music suddenly goes somewhere new."
+    },
+    {
+     "t": 239.6,
+     "kind": "lesson",
+     "title": "A longer bridge",
+     "text": "At 3:53 the violins and the low strings traded places, the violins now running; lines written so that either one can be on top are called invertible counterpoint. [S] Now the bass falls by fifths, F, B-flat, E-flat, A-flat, D, G, C, to reach G minor at 4:09, then the dominant, D major, at 4:20, and a bar of silence at 4:26. [S] This loud passage lasts about 41 seconds, against about 17 in the exposition, and the extra length and force raise the tension before the second theme. [S; M]",
+     "ex": null
+    },
+    {
+     "t": 268.1,
+     "kind": "section",
+     "ex": "m40-minor",
+     "title": "The second theme in minor",
+     "text": "After the silence, the second theme returns softly, and this time the flute, oboes and bassoons answer. [S; M] In the exposition it was in B-flat major; now, Aspen's note says, it \"arrives in the minor\". [ASP] The tune that brought relief before now sounds sad, so the movement gives you no bright moment to rest in. Mozart wrote only two symphonies in a minor key, both in G minor, so this one is called the \"Great G minor symphony\" and No. 25 the \"Little G minor symphony\". [W]"
+    },
+    {
+     "t": 296.8,
+     "kind": "lesson",
+     "title": "The loudest passage",
+     "text": "Since 4:50 the bass has climbed by half steps, B, C, D-flat, D, E-flat, E, under diminished seventh chords, stacks of minor thirds that sound unstable; this is the loudest point of the recording, and the tension resolves to G minor at 5:00. [S; M] Even here there are no trumpets or drums: the Boston Symphony's note says Mozart \"preferred the sharper “bite” of the oboes but completely omitted trumpets and timpani, since their heroic gestures could play no role in so dark a work\". [S; BSO] Charles Rosen called this symphony \"a work of passion, violence, and grief\", while Robert Schumann heard \"Grecian lightness and grace\". [W]",
+     "ex": null
+    },
+    {
+     "t": 332.7,
+     "kind": "section",
+     "title": "Coda",
+     "text": "The coda brings new music: the violins and the bass climb by half steps together, and then the theme's opening figure passes from the violins to the violas and the woodwinds. [S] The Los Angeles Philharmonic's note hears \"a coda of deepest, darkest feeling\". [HB] From 5:47 forte cadences hammer home G minor; the whole symphony stays in the minor, \"without even so much as a major-key coda at the very end\". [S; M; BSO] Mozart finished this symphony on 25 July 1788, within a few weeks of his Symphonies No. 39 and No. 41. [W; BSO; HB; ASP]",
      "ex": null
     }
    ],
@@ -261,17 +673,54 @@
      "id": "m40",
      "title": "The first theme",
      "abc": "X:1\nM:2/2\nL:1/16\nQ:\"Molto allegro\" \nK:Gm\n!p!(e2d2) |d4 (e2d2) d4 (e2d2) |(d4 b4) z4 (b2a2) |g4 (g2f2) e4 (e2d2) |c4 c4\n",
-     "glow": [
-      [
-       0.5,
-       15.4
-      ],
-      [
-       194.0,
-       208.9
-      ]
+     "src": "W",
+     "anchor": [
+      1,
+      20,
+      164,
+      183
      ],
-     "src": "W"
+     "note": "The first theme in the violins, over the accompaniment. [W] It starts again at 0:23, 3:14 and 3:37; in the development it comes a half step lower, in F-sharp minor. [S]"
+    },
+    {
+     "id": "m40-second",
+     "title": "Bars 44–49: the second theme",
+     "abc": "X:1\nM:C|\nL:1/32\n%%score {1 2}\nK:Bb\nV:1 clef=treble name=\"Violin I\"\nf24 =e8 | e8 z24 | z8 B4 z4 B8 c8 | d12 e4 c8 z8 | g24 _g8 | f8 =e8 _e8 d8 |\nV:2 clef=treble name=\"Clarinet\"\nz32 | e24 f2e2d2c2 | B8 z24 | z32 | z32 | z32 |",
+     "anchor": 44,
+     "src": "S",
+     "note": "Top: the first violins begin the tune, F, E, E-flat. Bottom: the clarinets, with the bassoons, answer in bars 45–46 (shown at sounding pitch). In bars 48–49 the violins slide down by half steps. [S] Made by computer from the score data, so it is a study copy, not a printed edition."
+    },
+    {
+     "id": "m40-dev",
+     "title": "Bars 102–105: into F-sharp minor",
+     "abc": "X:1\nM:C|\nL:1/32\n%%score {1 2 3}\nK:Gm\nV:1 clef=treble name=\"Flute, oboe\"\nd'32 | ^c'16 =b16 | a16 ^g16 | ^f8 z24 |\nV:2 clef=treble name=\"Violin I\"\nz32 | z24 d4^c4 | ^c8 d4c4 c8 d4c4 | ^c8 a8 z8 a4^g4 |\nV:3 clef=bass name=\"Bassoons\"\n[=B,D]32 | [A,^C]16 [^G,=B,]16 | [^F,A,]16 [^E,^G,]16 | z32 |",
+     "anchor": 102,
+     "src": "S",
+     "note": "The woodwinds play alone. The flute and oboe step down from D while the bassoons follow in thirds, and at the end of bar 103 the violins start the theme in F-sharp minor. [S] Made by computer from the score data, so it is a study copy, not a printed edition."
+    },
+    {
+     "id": "m40-cpt",
+     "title": "Bars 118–122: lines trade places",
+     "abc": "X:1\nM:C|\nL:1/32\n%%score {1 2}\nK:Gm\nV:1 clef=treble name=\"Violin I\"\nc'8 A8 z8 b4a4 | a8 b4a4 a8 b4a4 | a8 f'8 z8 f'4=e'4 | d'8 d'4c'4 b8 b4a4 | g4d4B4c4 d4=B4d4F4 |\nV:2 clef=bass name=\"Cellos\"\nA,4=B,4C4B,4 A,4_B,4G,4A,4 | F,4A,4D4F,4 =E,4G,4^C4E,4 | D,4A,,4=B,,4^C,4 D,4A,,4D,4=E,4 | F,4D,4=E,4^F,4 G,4D,4G,4A,4 | B,8 G,,8 z8 A,4G,4 |",
+     "anchor": 118,
+     "src": "S",
+     "note": "From the end of bar 118 the first violins play the theme in D minor while the cellos run in eighth notes; just before, in bars 115–117, the cellos had the theme and the violins ran. In bar 122 they swap again. [S] Short, detached eighth notes are shown as plain eighth notes. Made by computer from the score data, so it is a study copy, not a printed edition."
+    },
+    {
+     "id": "m40-retrans",
+     "title": "Bars 162–166: the way back",
+     "abc": "X:1\nM:C|\nL:1/32\n%%score {1 2 3}\nK:Gm\nV:1 clef=treble name=\"Flute\"\nc'8 c'4=b4 _b16- | b8 b4a4 a16- | a8 a4_a4 g16- | g16 ^f16 | g8 z24 |\nV:2 clef=treble name=\"Violin I\"\nz32 | z32 | z24 e4d4 | d8 e4d4 d8 e4d4 | d8 b8 z8 b4a4 |\nV:3 clef=bass name=\"Bassoons\"\n[D,D]32 | [D,D]32- | [D,D]16 [B,G-]16 | [A,-G]16 [A,^F]16 | [G,G]8 z24 |",
+     "anchor": 162,
+     "src": "S",
+     "note": "Top: the flute steps down by half steps, C, B, B-flat, A, A-flat, G, F-sharp, G. Middle: the first violins start the theme at the end of bar 164, before the harmony reaches G minor. Bottom: the bassoons hold D, then step down to G in bar 166, where the low strings return. [S] Made by computer from the score data, so it is a study copy, not a printed edition."
+    },
+    {
+     "id": "m40-minor",
+     "title": "Bars 227–232: the second theme in minor",
+     "abc": "X:1\nM:C|\nL:1/32\n%%score {1 2}\nK:Gm\nV:1 clef=treble name=\"Violin I\"\nd24 ^c8 | c8 z24 | z8 G4 z4 G8 A8 | B12 c4 A8 z8 | e24 d8 | ^c8 =c8 =B8 _B8 |\nV:2 clef=treble name=\"Flute, oboes\"\nz32 | c'24 d'2c'2b2a2 | g8 z24 | z32 | z32 | z32 |",
+     "anchor": 227,
+     "src": "S",
+     "note": "Compare bars 44–49: the same tune, now in G minor, starting D, C-sharp, C. The answer in bar 228 comes from the flute and oboes. [S] Made by computer from the score data, so it is a study copy, not a printed edition."
     }
    ],
    "facts": [
@@ -318,13 +767,18 @@
      "url": "https://www.aspenmusicfestival.com/program_notes/view/mozart-symphony-no.-40-in-g-minor-k.-550"
     },
     {
+     "tag": "ISO",
+     "text": "Marianne Williams Tobias, program note, Indianapolis Symphony Orchestra (2015)",
+     "url": "https://www.indianapolissymphony.org/backstage/program-notes/mozart-symphony-no-40/"
+    },
+    {
      "tag": "M",
      "text": "Measured from this recording by computer: the times come from matching the score data to the recording, or from finding where parts of the recording repeat. They can be off by a moment.",
      "url": null
     },
     {
      "tag": "S",
-     "text": "Read from the score data, the MIDI file listed under \"Recording and score\".",
+     "text": "Read from the score data: the MIDI file under \"Score data for the moving score\" below.",
      "url": null
     }
    ],
@@ -334,7 +788,70 @@
     "page": "https://commons.wikimedia.org/wiki/File:Mozart_-_Symphony_No._40_in_G_minor,_K550_-_I._Molto_allegro_(Musopen_Symphony).flac",
     "extra": "https://musopen.org/music/1577-symphony-no-40-in-g-minor-k-550/"
    },
-   "score": null,
+   "score": {
+    "text": "PDMX dataset (Zenodo record 15571083, CC BY 4.0): \"Mozart: Symphony No. 40 in G Minor K. 550: I. Molto Allegro\", a MuseScore community score marked CC0 (PDMX file mid/6/42/QmNsmhXwgGBZiCRTBFVa4VdAbiwuHQcY6SZxUT3WZaBnq3.mid). The file writes out the exposition repeat; this recording leaves the repeat out, so the moving score skips those bars.",
+    "page": "https://zenodo.org/records/15571083"
+   },
+   "theory": [
+    {
+     "k": "Form",
+     "v": "The movement has the three parts of sonata form. The exposition presents a first theme in G minor and a second theme in another key. The development moves through other keys. The recapitulation brings both themes back in G minor. [ASP; HB] There is no slow introduction: the Indianapolis Symphony's note says Mozart plunges \"directly into the body proper of the symphony\". [ISO] In this recording the development starts at 1:58 and the recapitulation at 3:13, the exposition is not repeated, and a coda (a closing section) with new music starts at 5:32. [S; M]"
+    },
+    {
+     "k": "Keys",
+     "v": "G minor, with two flats in the key signature. B-flat major, its relative major, uses the same two flats; the second theme is in B-flat major in the exposition and in the minor in the recapitulation. [ASP; ISO] The development moves abruptly into F-sharp minor, a half step below G minor, and later passes through E minor, A minor, D minor and G minor, each a fifth below the one before. [HB; S]"
+    },
+    {
+     "k": "Meter and tempo",
+     "v": "Molto allegro, very fast, in 2/2 (alla breve): two half-note beats in each bar. [W] The first theme's short-short-long rhythm, two eighth notes and a quarter note, returns throughout: at the end of the exposition, all through the development and in the coda. [W; S] The Indianapolis Symphony's note says: \"Its incessant rhythmic pattern, filled with gasping spaces, adds urgency to the music.\" [ISO]"
+    },
+    {
+     "k": "Texture",
+     "v": "Melody and accompaniment: the movement starts with the accompaniment alone, in the divided violas and the lower strings, and the violins play the theme over it. [W] The Los Angeles Philharmonic's note calls it a \"soft, murmurous accompaniment waiting on its melody\", and later composers borrowed the idea: Mendelssohn's Violin Concerto and Rachmaninoff's Third Piano Concerto also start with the accompaniment. [HB; W] The second theme is shared by divided strings and woodwinds. [ISO] In the development and the recapitulation, Mozart writes pairs of lines that can trade places, top and bottom; this is called invertible counterpoint. [S]"
+    },
+    {
+     "k": "Dynamics",
+     "v": "Mozart sets soft and loud passages side by side. In this recording the music often jumps from soft to loud within a second, for example at 0:17 and 0:31, and drops suddenly to a whisper at 2:43. [M]"
+    },
+    {
+     "k": "Orchestration",
+     "v": "Flute, two oboes, two clarinets, two bassoons, two horns and strings. Mozart's first version has no clarinets; he added them later. [W] The score data writes one horn in B-flat and one in G, the keys of the second theme and of the movement. [S] There are no trumpets or timpani. [BSO]"
+    },
+    {
+     "k": "Harmony to listen for",
+     "v": "The half cadence on D major at 0:17, prepared by a bass that slides down E, E-flat, D; the move from G minor to B-flat major in the exposition; in the development, a chain of keys a fifth apart (E minor, A minor, D minor, G minor); and a long stretch over D, the dominant, just before the recapitulation. [S; ASP]"
+    }
+   ],
+   "form": [
+    {
+     "label": "First theme",
+     "t": 0.5
+    },
+    {
+     "label": "Bridge",
+     "t": 23.4
+    },
+    {
+     "label": "Second theme",
+     "t": 50.0
+    },
+    {
+     "label": "Development",
+     "t": 118.0
+    },
+    {
+     "label": "Recapitulation",
+     "t": 193.5
+    },
+    {
+     "label": "Second theme, minor",
+     "t": 268.1
+    },
+    {
+     "label": "Coda",
+     "t": 332.7
+    }
+   ],
    "dur": 358.82,
    "audio": "audio/mozart40-i.mp3"
   },
@@ -347,46 +864,142 @@
    "short": "\"Pathétique\" Sonata: II",
    "marking": "Adagio cantabile · A-flat major · piano",
    "roll": true,
-   "intro": "A simple rondo. The singing melody comes three times, always in A-flat major, and two episodes between its returns move to other keys. A brief coda ends the movement. [W] The Los Angeles Philharmonic's note calls A-flat major \"Beethoven's favorite key for lyricism within a C-minor context\". [HBP]",
+   "intro": "A simple rondo: a form in which the main melody keeps returning, with contrasting episodes in between. The singing melody comes three times, always in A-flat major, and two episodes between its returns move to other keys. A brief coda, a closing section, ends the movement. [W] The Los Angeles Philharmonic's note calls A-flat major \"Beethoven's favorite key for lyricism within a C-minor context\". [HBP]",
    "events": [
     {
      "t": 0.3,
+     "kind": "section",
+     "ex": "path-theme",
      "title": "The melody",
-     "text": "The cantabile melody, in A-flat major. [W] You hear its eight-bar phrase twice. [M]",
+     "text": "The cantabile melody, in A-flat major: you hear its eight-bar phrase twice. [W; M] The marking Adagio cantabile means slow and singing, and one pianist plays three layers: the melody, soft sixteenth notes in the middle, and a bass line. [W; S] The steady middle notes keep the slow music moving, so the melody can sing over them. The edition marks p. [MU]"
+    },
+    {
+     "t": 16.75,
+     "kind": "lesson",
+     "ex": "path-cad",
+     "title": "Question and answer",
+     "text": "Bar 4 stops on an E-flat major chord, the dominant, which leaves the phrase open; this is called a half cadence. [S] Bars 5 to 8 answer it: an A natural in bar 6 points toward B-flat minor, and bar 8 closes on A-flat, the tonic or home chord. [S] An open ending followed by a closed one works like a question and an answer, so the phrase sounds complete."
+    },
+    {
+     "t": 33.7,
+     "kind": "lesson",
+     "title": "An octave higher",
+     "text": "The melody starts again an octave higher, and the left hand now takes over the middle sixteenth notes while the right hand adds a second layer above them. [S; M] The higher, fuller sound makes the repeat brighter than the first statement. Wikipedia notes that this theme is \"remarkably similar\" to one in the slow movement of Mozart's Piano Sonata in C minor, K. 457. [W]",
      "ex": null
     },
     {
      "t": 67.1,
+     "kind": "section",
+     "ex": "path-ep1",
      "title": "First episode",
-     "text": "The first episode starts in F minor and moves to E-flat major. [W]",
+     "text": "The first episode starts in F minor and moves to E-flat major. [W] F minor is the relative minor of A-flat major: it uses the same four flats. The left hand repeats notes and chords, and the melody leaps up and falls back, which sounds more anxious than the calm opening. [S] William Kinderman writes that the theme's \"varied appearances\" are \"set into relief by two episodes touching on minor keys\". [HBP]"
+    },
+    {
+     "t": 91.9,
+     "kind": "lesson",
+     "title": "Sighing pairs",
+     "text": "The episode reaches E-flat major in bar 23. [S] Over a low B-flat, bars 24 and 26 fall in slurred pairs of notes: E-flat to D, D to C, C to C-flat, C-flat to B-flat, and the edition marks cresc. [S; MU] Falling pairs like these sound like sighs. Then a long E-flat chord, marked p and then pp, holds while an inner voice creeps by half steps; when it reaches D-flat, the chord becomes a dominant seventh, and you expect the melody to return. [MU; S]",
      "ex": null
     },
     {
      "t": 117.95,
+     "kind": "section",
      "title": "The melody returns",
-     "text": "Back in A-flat major. [W; M]",
+     "text": "Back in A-flat major, the melody returns at its first pitch. [W; M] A rondo is a form in which the main melody returns again and again, with contrasting episodes in between, so each return sounds like coming home. [W] The name Grande sonate pathétique came from the publisher, who was \"impressed by the sonata's tragic sonorities\", and Beethoven liked it. [W]",
      "ex": null
     },
     {
      "t": 151.8,
+     "kind": "section",
+     "ex": "path-ep2",
      "title": "Second episode",
-     "text": "This episode begins in A-flat minor and moves to E major. Listen for its triplet rhythm. [W]",
+     "text": "This episode begins in A-flat minor and moves to E major. Listen for its triplet rhythm. [W] A-flat minor has the same keynote as the home key, but its darker scale includes C-flat; a switch like this is called a change of mode. [S] The middle voice now repeats chords in triplets, three to a beat, and the edition marks pp, so the music sounds hushed and uneasy. [S; MU]"
+    },
+    {
+     "t": 168.4,
+     "kind": "lesson",
+     "ex": "path-emaj",
+     "title": "A sudden E major",
+     "text": "In bar 42 the music arrives in E major, which is F-flat major respelled: F-flat is the sixth note of A-flat minor. [W; S] The edition writes these bars with sharps, though the key signature keeps its four flats; this respelling is called an enharmonic change. [S; MU] The edition marks sf, a sudden strong accent, on three high octaves in a row. [MU] After the hushed minor key, the bright chords and accents bring a moment of drama."
+    },
+    {
+     "t": 188.5,
+     "kind": "lesson",
+     "title": "Sinking back home",
+     "text": "A diminished seventh chord, a tense chord built from stacked minor thirds, holds for two bars while the melody repeats D. [S] Then the melody sinks by half steps, D-flat in bar 50 and C in bar 51, the first note of the theme, and the edition marks cresc. [S; MU] Moving by the smallest steps makes the way back sound smooth and natural.",
      "ex": null
     },
     {
      "t": 200.4,
+     "kind": "section",
      "title": "The last return",
-     "text": "The melody comes back once more, and now the accompaniment keeps the triplet rhythm of the second episode. [W; M]",
+     "text": "The melody comes back once more, and now the accompaniment keeps the triplet rhythm of the second episode. [W; M] With three notes to a beat instead of four, the same melody sounds more flowing. Bringing the episode's rhythm under the main melody ties the different parts of the movement together. The edition marks p. [MU]",
+     "ex": null
+    },
+    {
+     "t": 230.3,
+     "kind": "lesson",
+     "title": "Higher once more",
+     "text": "As in the first statement, the phrase now repeats an octave higher. [S; M] In bar 65 the melody decorates its line with quick triplets, as it did in bar 57. [S] The higher repeat makes the form easy to follow, and the decoration keeps it fresh. In 1804, aged ten, Ignaz Moscheles copied out this sonata from a library copy because he could not afford to buy it. [W]",
      "ex": null
     },
     {
      "t": 261.0,
+     "kind": "section",
      "title": "Coda",
-     "text": "A brief coda ends the movement. [W]",
+     "text": "A brief coda ends the movement. [W] A coda is a closing section. Over a low E-flat repeated in triplets, the melody falls from F, then climbs and falls again from a higher F in bar 69, the highest note of the movement. [S] The E-flat is the dominant, so holding it keeps the music in suspense before the final arrival on A-flat.",
+     "ex": null
+    },
+    {
+     "t": 277.73,
+     "kind": "lesson",
+     "title": "Accents and a soft end",
+     "text": "Three times a short turning figure is marked rf (rinforzando, a sudden reinforcement), each time over the dominant seventh chord, and the last time an octave lower. [MU; S] The final A-flat chord is marked pp and held under a fermata, a pause. [MU] The accents give each figure a small push, and the soft last chord lets the movement fade calmly instead of ending with force. The sonata sold well and helped make Beethoven's name as a composer, not only as a pianist. [W]",
      "ex": null
     }
    ],
-   "excerpts": [],
+   "excerpts": [
+    {
+     "id": "path-theme",
+     "title": "Bars 1–4: three layers",
+     "abc": "X:1\nM:2/4\nL:1/16\n%%score {(1 2) 3}\nK:Ab\nV:1 clef=bass stem=up\nC4 B,4 | E6 D2 | C2E2 A2B2 | E6 =E2 |\nV:2 clef=bass stem=down\n!p!A,E,A,E, G,E,G,E, | A,E,A,E, B,E,B,E, | A,E,B,E, CA,=DA, | G,B,G,B, G,B,G,B, |\nV:3 clef=bass\nA,,4 D,4 | C,4 G,,4 | A,,2G,,2 F,,2F,2 | E,4 E,,4 |",
+     "anchor": 1,
+     "src": "MU",
+     "note": "Upper staff: the melody (stems up) and the middle voice (stems down), both in the right hand; the edition prints them in the bass clef here. Lower staff: the bass. Bar 4 ends on the dominant chord, E-flat major. [S; MU] Copied by hand from the edition and checked against the score data."
+    },
+    {
+     "id": "path-cad",
+     "title": "Bars 5–8: the answer",
+     "abc": "X:1\nM:2/4\nL:1/16\n%%score {(1 2) 3}\nK:Ab\nV:1 clef=bass stem=up\nF4 B,3C/D/ | E4 =A,4 | D4 .C.B,._A,.G, | [G,B,]4 A,2 z2 |\nV:2 clef=bass stem=down\nG,B,G,B, G,E,G,E, | A,E,A,E, E,C,E,C, | F,D,F,D, D,D,D,D, | D,E,D,E, (3C,E,A, (3CEA |\nV:3 clef=bass\nD,,4 D,4 | C,4 F,,4 | B,,,4 E,,4 | A,,,2A,,2 A,,,2z2 |",
+     "anchor": 5,
+     "src": "MU",
+     "note": "Look for the natural sign on A in bar 6, which leads to B-flat minor in bar 7. Bar 8 arrives on A-flat, and a quick rising arpeggio leads into the repeat. [S]"
+    },
+    {
+     "id": "path-ep1",
+     "title": "Bars 17–18: the first episode",
+     "abc": "X:1\nM:2/4\nL:1/32\n%%score {1 2}\nK:Ab\nV:1 clef=treble\nc8- c2a2g2f2 | c'8- c'2a2g2f2 |\nV:2 clef=bass\nz2C2C2C2 C2C2C2C2 | [=E,G,C]2[E,G,C]2[E,G,C]2[E,G,C]2 [F,A,C]2[F,A,C]2[F,A,C]2[F,A,C]2 |",
+     "anchor": 17,
+     "src": "S",
+     "note": "Top: the melody, a held C, then A-flat, G and F; bar 18 is an octave higher. Bottom: the left hand repeats C, then the chords C major (with E natural) and F minor. [S] Made by computer from the score data, so it is a study copy, not a printed edition."
+    },
+    {
+     "id": "path-ep2",
+     "title": "Bars 37–38: the second episode",
+     "abc": "X:1\nM:2/4\nL:1/16\n%%score {(1 2) 3}\nK:Ab\nV:1 clef=treble stem=up\n!pp!A2_c2 B2A2 | G2d2 z4 |\nV:2 clef=treble stem=down\n(3[_CE][CE][CE] (3[CE][CE][CE] (3[CE][CE][CE] (3[CE][CE][CE] | (3[DE][DE][DE] (3[DE][DE][DE] (3[DE][DE][DE] (3[DE][DE][DE] |\nV:3 clef=bass\n[A,,A,]4 z4 | B,2- (3B,B,=A, (3B,B,_A, (3G,F,E, |",
+     "anchor": 37,
+     "src": "MU",
+     "note": "The C-flat in the melody makes the key A-flat minor. The middle voice repeats two-note chords in triplets, three to a beat (the small 3). The edition marks pp. [S; MU]"
+    },
+    {
+     "id": "path-emaj",
+     "title": "Bars 42–43: E major",
+     "abc": "X:1\nM:2/4\nL:1/16\n%%score {1 2}\nK:Ab\nV:1 clef=treble\n\"^sf\"[^F^f]2- (3f.^d.=B \"^sf\"[=B=b]2- (3b.^g.=e | \"^sf\"[=e=e']2- (3e'.^c'.^a. .[=B=b]2 .[^F,=A,=B,^D]2 |\nV:2 clef=bass\n(3[=A,,=B,,^D,^F,][A,,B,,D,F,][A,,B,,D,F,] (3[A,,B,,D,F,][A,,B,,D,F,][A,,B,,D,F,] (3[^G,,B,,=E,^G,][G,,B,,E,G,][G,,B,,E,G,] (3[G,,B,,E,G,][G,,B,,E,G,][G,,B,,E,G,] | (3[^C,=E,^F,^A,][C,E,F,A,][C,E,F,A,] (3[C,E,F,A,][C,E,F,A,][C,E,F,A,] (3[=B,,=E,^G,=B,][B,,E,G,B,][B,,E,G,B,] (3[=B,,,=B,,][B,,,B,,][B,,,B,,] |",
+     "anchor": 42,
+     "src": "MU",
+     "note": "The edition now writes sharps. Octaves in the right hand, each marked sf; under them, the B seventh chord leads to E major. Bar 43 passes through F-sharp seventh and B seventh, which lead to E major again in bar 44 (not shown), marked fp and decresc. [S; MU]"
+    }
+   ],
    "facts": [
     {
      "k": "Written",
@@ -420,26 +1033,82 @@
      "url": "https://www.hollywoodbowl.com/works/piano-sonata-no-8-in-c-minor-op-13-pathetique"
     },
     {
+     "tag": "MU",
+     "text": "Mutopia Project, \"Sonata No. 8 'Pathétique' (2nd Movement: Adagio cantabile)\", from the Berners edition of 1908, edited by A. Winterberger, and the Peters edition of 1910; LilyPond source, public domain. The markings quoted here (p, pp, cresc., sf, fp, rf and so on) come from this edition.",
+     "url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=295"
+    },
+    {
      "tag": "M",
      "text": "Measured from this recording by computer: the times come from matching the score data to the recording, or from finding where parts of the recording repeat. They can be off by a moment.",
      "url": null
     },
     {
      "tag": "S",
-     "text": "Read from the score data, the MIDI file listed under \"Recording and score\".",
+     "text": "Read from the score data: the MIDI file under \"Score data for the moving score\" below.",
      "url": null
     }
    ],
    "recording": {
     "who": "Paul Pitman, for Musopen",
     "license": "CC0 (public domain)",
-    "page": "https://commons.wikimedia.org/wiki/File:Beethoven,_Sonata_No._8_in_C_Minor_Pathetique,_Op._13_-_II._Adagio_cantabile.ogg",
-    "extra": "http://www.musopen.org/music/piece/778"
+    "page": "https://commons.wikimedia.org/wiki/File:Beethoven,_Sonata_No._8_in_C_Minor_Pathetique,_Op._13_-_II._Adagio_cantabile.ogg"
    },
    "score": {
     "text": "Mutopia Project, \"Sonata No. 8 'Pathétique' (2nd Movement)\" (Berners, 1908; Peters, 1910), MIDI file, public domain",
     "page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=295"
    },
+   "theory": [
+    {
+     "k": "Form",
+     "v": "A simple rondo: the main melody comes three times, always in A-flat major, with two episodes between, and a brief coda ends the movement. [W] In bars: melody 1–16, first episode 17–28, melody 29–36, second episode 37–50, melody 51–66, coda 67–73. [S]"
+    },
+    {
+     "k": "Key",
+     "v": "A-flat major, with four flats. The episodes visit F minor, E-flat major, A-flat minor and E major. [W; S] William Kinderman calls A-flat major \"Beethoven's favorite key for lyricism within a C-minor context\"; the sonata as a whole is in C minor. [HBP; W]"
+    },
+    {
+     "k": "Meter and tempo",
+     "v": "Adagio cantabile: slow and singing. [W] Two beats in a bar (2/4). The middle voice moves in sixteenth notes, four to a beat, until the second episode brings triplets, three to a beat, which stay to the end. [S]"
+    },
+    {
+     "k": "Texture",
+     "v": "One pianist plays three layers at once: a singing melody on top, a soft middle voice of repeated notes, and a bass line. [S] The middle voice keeps the slow music moving, while the melody and the bass give it shape."
+    },
+    {
+     "k": "Harmony to listen for",
+     "v": "The half cadence in bar 4 and the perfect (full) cadence in bar 8; the switch from A-flat minor to E major in bar 42, where the edition starts writing sharps; the diminished seventh chord in bars 48 and 49; the long E-flat in the bass in the coda. [S; MU]"
+    },
+    {
+     "k": "Dynamics",
+     "v": "Mostly soft: the edition marks p at the start and pp at bars 28, 37 and 45. [MU] The strongest accents are the sf marks in bars 42 and 43 and the rf marks in bars 70 to 72. [MU]"
+    }
+   ],
+   "form": [
+    {
+     "label": "Melody",
+     "t": 0.3
+    },
+    {
+     "label": "First episode",
+     "t": 67.1
+    },
+    {
+     "label": "Melody returns",
+     "t": 117.95
+    },
+    {
+     "label": "Second episode",
+     "t": 151.8
+    },
+    {
+     "label": "Last return",
+     "t": 200.4
+    },
+    {
+     "label": "Coda",
+     "t": 261.0
+    }
+   ],
    "dur": 298.25,
    "audio": "audio/pathetique-ii.mp3"
   },
@@ -456,31 +1125,192 @@
    "events": [
     {
      "t": 4.5,
-     "title": "Triplets over octaves",
+     "kind": "section",
      "ex": "moon",
-     "text": "Beethoven asks for the whole piece to be played with the utmost delicacy and senza sordino, without dampers, so the sustain pedal stays down. [W]"
+     "title": "Three layers",
+     "text": "Deep octaves in the left hand, a steady stream of triplets in the right hand, and, from bar 5, a slow melody on top. [S] The triplets never stop, so the music feels calm and fixed in place, a background for the melody to sing over."
+    },
+    {
+     "t": 13.4,
+     "kind": "lesson",
+     "ex": "moon",
+     "title": "A falling bass, a borrowed chord",
+     "text": "The bass sinks from C-sharp through B and A, drops to F-sharp, then rises to G-sharp in bar 4. [S] Over that F-sharp the chord turns to D major, a chord borrowed from outside the key, called a Neapolitan chord: look for the natural sign before the D. [S] The sinking bass and the strange chord cast a sudden darker shadow just before the music settles."
     },
     {
      "t": 26.22,
+     "kind": "section",
+     "ex": "moon-mel",
      "title": "The melody enters",
-     "text": "Follow the line labeled \"Melody, right hand\" above the triplets. [S]",
+     "text": "The melody starts very softly, marked pp, on one repeated note, G-sharp, in a long-short rhythm. [S; MU] Repeating one note makes it sound like a quiet voice speaking rather than singing. Berlioz called this melody a \"lamentation\", and Beethoven's pupil Czerny heard \"a mournful ghostly voice\" sounding from the distance. [W]"
+    },
+    {
+     "t": 41.8,
+     "kind": "section",
+     "ex": "moon-mode",
+     "title": "E major, then E minor",
+     "text": "In bar 9 the music reaches E major, the bright relative major of C-sharp minor. [S] One bar later, G-sharp drops to G natural and the chord turns minor. [S] The music brightens for a moment and then darkens again, so the relief does not last. Then it drifts by one chord per bar to C major, far from home, which makes it feel like it is wandering. [S]"
+    },
+    {
+     "t": 74.0,
+     "kind": "lesson",
+     "ex": "moon-neigh",
+     "title": "Notes that lean",
+     "text": "Over a low B in the bass, the melody leans on C, a note that clashes with the chord, then circles down through A-sharp to B. Bars 18 and 19 do it again. [S] A clash that resolves by step is called an appoggiatura, from the Italian for \"to lean\". Each one creates a small ache and then a release, which is why these notes often sound like sighs."
+    },
+    {
+     "t": 92.6,
+     "kind": "lesson",
+     "title": "A visit to F-sharp minor",
+     "text": "The harmony now heads to F-sharp minor, and bar 21 brings back the borrowed Neapolitan color from bar 3, now in the new key. [S] Passing through several keys keeps the music restless and puts off the return home, so that the return, when it comes, means more. Beethoven asks for the whole piece to be played senza sordino, with the dampers off, so each note keeps ringing into the next; on a modern piano that would blur, so pianists change the pedal now and then. [W]",
      "ex": null
     },
     {
+     "t": 117.1,
+     "kind": "lesson",
+     "title": "Back toward home",
+     "text": "The score marks a small swell: cresc. in bar 25, decresc. in bar 27. [MU] Under it, the chords find their way back to C-sharp minor. [S] The swell is the only rise in this part of the piece, and it marks the moment of arrival.",
+     "ex": null
+    },
+    {
+     "t": 131.1,
+     "kind": "section",
+     "ex": "moon-ped",
+     "title": "The middle: a long G-sharp",
+     "text": "The melody stops, and from bar 28 to bar 40 the bass stays on G-sharp, the dominant. [S] A long held bass note is called a pedal point. Because the dominant wants to move home to C-sharp, holding it for 13 bars builds suspense: you wait for a resolution that does not come."
+    },
+    {
+     "t": 158.7,
+     "kind": "lesson",
+     "ex": "moon-climb",
+     "title": "Climbing",
+     "text": "The triplets climb, and in bar 34 the chord becomes a diminished seventh, a tense, unstable sound. In bar 35 they reach D-sharp, the highest note of the movement. [S] This is the peak of the suspense: the music is as high and as tense as it gets."
+    },
+    {
+     "t": 176.3,
+     "kind": "lesson",
+     "ex": "moon-climb",
+     "title": "Sinking, then ready to return",
+     "text": "Now the triplets sink low, below middle C, and the score marks decresc. [S; MU] The tension drains away. In bar 41 a D-sharp half-diminished seventh chord, with F-sharp in the bass, moves to G-sharp seventh, the dominant, which prepares the return home. [S]"
+    },
+    {
      "t": 198.98,
+     "kind": "section",
+     "ex": "moon-mel",
      "title": "The melody returns",
-     "text": "The melody comes back at its first pitch, in C-sharp minor. [M] The movement combines ideas of ternary form and sonata form. [PAR]",
+     "text": "The opening melody comes back, pp, at its first pitch: bars 42 to 46 follow bars 5 to 9, and the example lights up again. [M; S; MU] After the long wait on G-sharp, the return feels like coming home. The nickname \"Moonlight\" is not Beethoven's: the poet Ludwig Rellstab compared the music to moonlight on a lake in 1824. [W; PAR]"
+    },
+    {
+     "t": 219.8,
+     "kind": "lesson",
+     "title": "A different path",
+     "text": "Where the first part turned to E minor and wandered away, the music now turns back toward C-sharp minor. [S] The edition marks cresc. in bar 48. [MU] Staying near the home key in the return gives the ending a sense of closure: the journey is over.",
+     "ex": null
+    },
+    {
+     "t": 238.7,
+     "kind": "lesson",
+     "ex": "moon-nea",
+     "title": "The Neapolitan over C-sharp",
+     "text": "The borrowed D major chord from bar 3 returns, now over C-sharp in the bass, a half step below it, so the two notes rub. [S] The melody circles the keynote: C-sharp, D, B-sharp, C-sharp. [S] The rub makes this last statement of the melody the most intense, just before the end."
+    },
+    {
+     "t": 266.4,
+     "kind": "lesson",
+     "ex": "moon-cad",
+     "title": "The final cadence",
+     "text": "The bass walks down toward G-sharp, and in bar 59 a C-sharp minor chord sits over it before it moves to G-sharp seventh and lands on C-sharp minor in bar 60. [S] This formula, a cadential six-four, holds back the resolution for a moment, so the arrival sounds final. The score marks cresc., then p. [MU]"
+    },
+    {
+     "t": 281.5,
+     "kind": "section",
+     "ex": "moon-coda",
+     "title": "Coda",
+     "text": "The melody is over, but its long-short rhythm sinks to a low G-sharp, under chords that alternate tonic and dominant, one per bar. [S] A coda, Italian for \"tail\", is a closing section. Repeating the home chord again and again confirms that the piece has arrived."
+    },
+    {
+     "t": 311.3,
+     "kind": "lesson",
+     "title": "Fading out",
+     "text": "The music fades and ends with two soft C-sharp minor chords, the last under a fermata, a pause. [MU; S] The edition says to go straight on to the next, faster movement. [MU] This movement became so popular that it annoyed Beethoven: \"Surely I've written better things,\" he told Czerny. [W]",
      "ex": null
     }
    ],
    "excerpts": [
     {
      "id": "moon",
-     "title": "The first four bars",
+     "title": "Bars 1–4, as printed",
      "abc": "X:1\nM:2/2\nL:1/16\nQ:\"Adagio sostenuto\" \n%%score { 11 21 }\nK:C#m\nV:11 clef=treble\n(3:2:3G,2C2E2 (3:2:3G,2C2E2 (3:2:3G,2C2E2 (3:2:3G,2C2E2 |(3:2:3G,2C2E2 (3:2:3G,2C2E2 (3:2:3G,2C2E2 (3:2:3G,2C2E2 |(3:2:3(A,2C2E2 (3:2:3A,2C2E2) (3:2:3(A,2=D2F2 (3:2:3A,2D2F2) |(3:2:3(G,2^B,2F2 (3:2:3G,2C2E2 (3:2:3G,2C2D2 (3:2:3F,2B,2D2) |\nV:21 clef=bass\n[C,,C,]16 |[B,,,B,,]16 |[A,,,A,,]8 [F,,,F,,]8 |[G,,,G,,]8 [G,,,G,,]8 |\n",
      "anchor": 1,
      "src": "W",
      "note": "Over the first bar Beethoven writes \"Si deve suonare tutto questo pezzo delicatissimamente e senza sordino\", and in the bass \"sempre pp e senza sordino\" (always very soft, without dampers). [W]"
+    },
+    {
+     "id": "moon-mel",
+     "title": "Bars 5–9: the melody enters",
+     "abc": "X:1\nM:C|\nL:1/32\n%%score {1 2 3}\nK:C#m\nV:1 clef=treble\nz24 !pp!G6 G2 | G24 G6 G2 | G16 A16 | G16 F8 B8 | E8 z24 |\nV:2 clef=treble\n(3:2:3E,4G,4C4 (3:2:3G,4C4E4 (3:2:3G,4C4E4 (3:2:3G,4C4E4 | (3:2:3G,4D4F4 (3:2:3G,4D4F4 (3:2:3G,4D4F4 (3:2:3G,4D4F4 | (3:2:3G,4C4E4 (3:2:3G,4C4E4 (3:2:3A,4C4F4 (3:2:3A,4C4F4 | (3:2:3G,4B,4E4 (3:2:3G,4B,4E4 (3:2:3A,4B,4D4 (3:2:3A,4B,4D4 | (3:2:3G,4B,4E4 (3:2:3G,4B,4E4 (3:2:3G,4B,4E4 (3:2:3G,4B,4E4 |\nV:3 clef=bass\n[C,,G,,C,]32 | [^B,,,G,,^B,,]32 | [C,,C,]16 [F,,,F,,]16 | [B,,,B,,]16 [B,,,B,,]16 | [E,,E,]32 |",
+     "anchor": [
+      5,
+      42
+     ],
+     "src": "S",
+     "note": "Top staff: the melody. Middle: the triplets. Bottom: the bass. The melody returns the same way in bars 42–46, and these bars light up again then. [S] Made by computer from the score data, so it is a study copy, not a printed edition. The pp comes from the edition. [MU]"
+    },
+    {
+     "id": "moon-mode",
+     "title": "Bars 9–12: E major turns to E minor",
+     "abc": "X:1\nM:C|\nL:1/32\n%%score {1 2 3}\nK:C#m\nV:1 clef=treble\nE8 z24 | z24 =G6 G2 | =G24 G6 G2 | =G24 F8 |\nV:2 clef=treble\n(3:2:3G,4B,4E4 (3:2:3G,4B,4E4 (3:2:3G,4B,4E4 (3:2:3G,4B,4E4 | (3:2:3=G,4B,4E4 (3:2:3G,4B,4E4 (3:2:3G,4B,4E4 (3:2:3G,4B,4E4 | (3:2:3=G,4B,4=F4 (3:2:3G,4B,4F4 (3:2:3G,4B,4F4 (3:2:3G,4B,4F4 | (3:2:3=G,4=C4E4 (3:2:3G,4B,4E4 (3:2:3G,4^C4E4 (3:2:3F,4C4E4 |\nV:3 clef=bass\n[E,,E,]32 | [E,,E,]32 | [=D,,=D,]32 | [=C,,=C,]8 [B,,,B,,]8 [^A,,,^A,,]16 |",
+     "anchor": 9,
+     "src": "S",
+     "note": "Bar 9 has G-sharp; bar 10 has G natural (look for the natural signs). Bar 12 reaches C major. [S]"
+    },
+    {
+     "id": "moon-neigh",
+     "title": "Bars 15–19: notes on either side of B",
+     "abc": "X:1\nM:C|\nL:1/32\n%%score {1 2 3}\nK:C#m\nV:1 clef=treble\nz24 B8 | =c24 ^A8 | B24 B8 | =c24 ^A8 | B16 B16 |\nV:2 clef=treble\n(3:2:3B,4=D4F4 (3:2:3B,4D4F4 (3:2:3B,4^D4F4 (3:2:3B,4D4F4 | (3:2:3B,4E4=G4 (3:2:3B,4E4G4 (3:2:3B,4E4G4 (3:2:3B,4E4G4 | (3:2:3B,4D4F4 (3:2:3B,4D4F4 (3:2:3B,4D4F4 (3:2:3B,4D4F4 | (3:2:3B,4E4=G4 (3:2:3B,4E4G4 (3:2:3B,4E4G4 (3:2:3B,4E4G4 | (3:2:3B,4D4F4 (3:2:3B,4D4F4 (3:2:3B,4=D4=F4 (3:2:3B,4D4F4 |\nV:3 clef=bass\n[B,,,B,,]32- | [B,,,B,,]8 [E,,E,]8 [=G,,=G,]8 [E,,E,]8 | [B,,,B,,]32- | [B,,,B,,]8 [E,,E,]8 [=G,,=G,]8 [E,,E,]8 | [B,,,B,,]16 [G,,,G,,]16 |",
+     "anchor": 15,
+     "src": "S",
+     "note": "In the melody, C (a half step above B) and A-sharp (a half step below) circle the note B. [S]"
+    },
+    {
+     "id": "moon-ped",
+     "title": "Bars 28–31: G-sharp held in the bass",
+     "abc": "X:1\nM:C|\nL:1/32\n%%score {1 2}\nK:C#m\nV:1 clef=treble\n(3:2:3^B4^B,4D4 (3:2:3G4B,4D4 (3:2:3A4B,4D4 (3:2:3F4B,4D4 | (3:2:3z4^B,4D4 (3:2:3G,4B,4D4 (3:2:3A,4B,4D4 (3:2:3F,4B,4D4 | (3:2:3E,4E4G4 (3:2:3c4E4G4 (3:2:3e4E4G4 (3:2:3c4E4G4 | (3:2:3z4E,4G,4 (3:2:3C4E,4G,4 (3:2:3E4E,4G,4 (3:2:3C4E,4G,4 |\nV:2 clef=bass\n[G,,,G,,]32 | [G,,,G,,]32 | [G,,,G,,]32 | [G,,,G,,]32 |",
+     "anchor": 28,
+     "src": "S",
+     "note": "No melody here: only the triplets and the bass, which stays on G-sharp from bar 28 to bar 40. [S] The edition marks p at bar 28. [MU]"
+    },
+    {
+     "id": "moon-climb",
+     "title": "Bars 33–37: the climb to the highest note",
+     "abc": "X:1\nM:C|\nL:1/32\n%%score {1 2}\nK:C#m\nV:1 clef=treble\n(3:2:3E,4C4G,4 (3:2:3E4C4G4 (3:2:3E4c4G4 (3:2:3e4c4G4 | (3:2:3C4=G4E4 (3:2:3^A4G4c4 (3:2:3A4e4c4 (3:2:3=g4e4^a4 | (3:2:3F4^B4A4 (3:2:3d4B4f4 (3:2:3d4a4f4 (3:2:3^b4a4d'4 | (3:2:3^b4f4a4 (3:2:3d4f4^B4 (3:2:3d4A4B4 (3:2:3F4A4D4 | (3:2:3F4^B,4D4 (3:2:3A,4B,4F,4 (3:2:3A,4D,4F,4 (3:2:3C,4F,4A,4 |\nV:2 clef=bass\n[G,,,G,,]32 | [G,,,G,,]32 | [G,,,G,,]32- | [G,,,G,,]32- | [G,,,G,,]32 |",
+     "anchor": 33,
+     "src": "S",
+     "note": "The triplets rise to D-sharp in bar 35, the highest note of the movement, then turn back down. [S]"
+    },
+    {
+     "id": "moon-nea",
+     "title": "Bars 51–54: the Neapolitan over C-sharp",
+     "abc": "X:1\nM:C|\nL:1/32\n%%score {1 2 3}\nK:C#m\nV:1 clef=treble\nc24 c8 | =d24 ^B8 | c24 c8 | =d24 ^B8 |\nV:2 clef=treble\n(3:2:3C4E4G4 (3:2:3C4E4G4 (3:2:3C4^E4G4 (3:2:3C4E4G4 | (3:2:3C4F4A4 (3:2:3C4F4A4 (3:2:3C4F4A4 (3:2:3C4F4A4 | (3:2:3C4^E4G4 (3:2:3C4E4G4 (3:2:3C4E4G4 (3:2:3C4E4G4 | (3:2:3C4F4A4 (3:2:3C4F4A4 (3:2:3C4F4A4 (3:2:3C4F4A4 |\nV:3 clef=bass\n[C,,C,]32- | [C,,C,]8 [F,,F,]8 [A,,A,]8 [F,,F,]8 | [C,,C,]32- | [C,,C,]8 [F,,F,]8 [A,,A,]8 [F,,F,]8 |",
+     "anchor": 51,
+     "src": "S",
+     "note": "Bars 51 and 53: C-sharp major. Bars 52 and 54: D major over C-sharp in the bass. [S]"
+    },
+    {
+     "id": "moon-cad",
+     "title": "Bars 57–60: the final cadence",
+     "abc": "X:1\nM:C|\nL:1/32\n%%score {1 2 3}\nK:C#m\nV:1 clef=treble\nA8 A8 G8 G8 | F16 G8 A8 | G16 G16 | C8 z16 G,,6 G,,2 |\nV:2 clef=treble\n(3:2:3A,4E4G4 (3:2:3A,4D4F4 (3:2:3G,4D4F4 (3:2:3G,4C4E4 | (3:2:3F,4C4D4 (3:2:3F,4C4D4 (3:2:3G,4C4D4 (3:2:3A,4C4D4 | (3:2:3G,4C4E4 (3:2:3G,4C4E4 (3:2:3F,4^B,4D4 (3:2:3F,4B,4D4 | (3:2:3E,4G,4C4 (3:2:3G,4C4E4 (3:2:3G,4C4E4 (3:2:3G,4C4E4 |\nV:3 clef=bass\n[C,,C,]8 [D,,D,]8 [^B,,,^B,,]8 [C,,C,]8 | [A,,,A,,]16 [G,,,G,,]8 [F,,,F,,]8 | [G,,,G,,]16 [G,,,G,,]16 | C,,32 |",
+     "anchor": 57,
+     "src": "S",
+     "note": "Bar 59: C-sharp minor over G-sharp in the bass, then G-sharp seventh; bar 60: C-sharp minor. The edition marks cresc. in bar 58 and p in bar 59. [S; MU]"
+    },
+    {
+     "id": "moon-coda",
+     "title": "Bars 60–63: the dotted rhythm in the bass",
+     "abc": "X:1\nM:C|\nL:1/32\n%%score {1 2 3}\nK:C#m\nV:1 clef=bass\nC8 z16 G,,6 G,,2 | G,,24 G,,6 G,,2 | G,,24 G,,6 G,,2 | G,,24 G,,6 G,,2 |\nV:2 clef=treble\n(3:2:3E,4G,4C4 (3:2:3G,4C4E4 (3:2:3G,4C4E4 (3:2:3G,4C4E4 | (3:2:3G,4D4F4 (3:2:3G,4D4F4 (3:2:3G,4D4F4 (3:2:3G,4D4F4 | (3:2:3G,4E4C4 (3:2:3G4E4c4 (3:2:3G4e4c4 (3:2:3g4e4c4 | (3:2:3^B4d4A4 (3:2:3B4F4A4 (3:2:3D4F4A,4 (3:2:3^B,4G,4F,4 |\nV:3 clef=bass\nC,,32 | ^B,,,32 | C,,32 | G,,,32 |",
+     "anchor": 60,
+     "src": "S",
+     "note": "The top staff (bass clef) is the low G-sharp that repeats the melody's dotted rhythm. [S]"
     }
    ],
    "facts": [
@@ -519,13 +1349,18 @@
      "url": "https://www.parlancechamberconcerts.org/individual-program-notes/ludwig-van-beethoven-(1770–1827)/piano-sonata-no.-13-in-e-flat-major%2C-op.-27%2C-no.-1%2C-“quasi-una-fantasia”--piano-sonata-no.-14-in-c-sharp-minor%2C-op.-27%2C-no.-2%2C-“quasi-una-fantasia”-(“moonlight”)"
     },
     {
+     "tag": "MU",
+     "text": "Mutopia Project, \"Sonata No. 14 'Moonlight'\" (1st movement), from the Berners edition of 1908, edited by A. Winterberger; LilyPond source, CC BY-SA 2.5. The markings quoted here (pp, cresc. and so on) come from this edition.",
+     "url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=276"
+    },
+    {
      "tag": "M",
      "text": "Measured from this recording by computer: the times come from matching the score data to the recording, or from finding where parts of the recording repeat. They can be off by a moment.",
      "url": null
     },
     {
      "tag": "S",
-     "text": "Read from the score data, the MIDI file listed under \"Recording and score\".",
+     "text": "Read from the score data: the MIDI file under \"Score data for the moving score\" below.",
      "url": null
     }
    ],
@@ -539,6 +1374,58 @@
     "text": "Wikimedia Commons, \"Beethoven - Moonlight Sonata 1st Movement.mid\", from piano-midi.de, CC BY-SA 3.0 de. The moving score is adapted from it under the same license.",
     "page": "https://commons.wikimedia.org/wiki/File:Beethoven_-_Moonlight_Sonata_1st_Movement.mid"
    },
+   "theory": [
+    {
+     "k": "Form",
+     "v": "Three main parts and a coda. Part 1 (bars 1–27): a four-bar introduction, then the melody, which travels through E major, E minor, B minor and F-sharp minor before it comes home. Part 2 (bars 28–41): no melody; the bass holds G-sharp. Part 3 (bars 42–59): the melody returns. Coda (bars 60–69). [S] The movement combines ideas of ternary form (A–B–A) and sonata form. [PAR]"
+    },
+    {
+     "k": "Key",
+     "v": "C-sharp minor, with four sharps. E major, its relative major, has the same key signature, and it is the first new key the melody reaches. [S]"
+    },
+    {
+     "k": "Meter and tempo",
+     "v": "Adagio sostenuto, \"slow and sustained\", in alla breve (cut time): two beats in a bar. [W] The triplets split each beat into six notes, so you hear twelve notes in every bar. [S]"
+    },
+    {
+     "k": "Texture",
+     "v": "Three layers: bass octaves, a steady triplet accompaniment, and a slow melody that often repeats one note with a dotted rhythm. [W; S]"
+    },
+    {
+     "k": "Harmony to listen for",
+     "v": "The Neapolitan chord (D major inside C-sharp minor) in bars 3, 52 and 54; the same kind of chord in F-sharp minor in bar 21; the long G-sharp in the bass in bars 28–40; and the cadential six-four in bar 59. [S]"
+    },
+    {
+     "k": "Dynamics",
+     "v": "Soft from start to finish: pianissimo at the start, with only gentle swells marked cresc. and decresc. [MU] Wikipedia notes that it never gets louder than piano. [W]"
+    }
+   ],
+   "form": [
+    {
+     "label": "Introduction",
+     "t": 4.5
+    },
+    {
+     "label": "Melody",
+     "t": 22.75
+    },
+    {
+     "label": "New keys",
+     "t": 41.8
+    },
+    {
+     "label": "Pedal on G-sharp",
+     "t": 131.1
+    },
+    {
+     "label": "Return",
+     "t": 195.5
+    },
+    {
+     "label": "Coda",
+     "t": 281.5
+    }
+   ],
    "dur": 335.79,
    "audio": "audio/moonlight-i.mp3"
   },
@@ -554,51 +1441,150 @@
    "intro": "Sonata form: an exposition, played twice here, then a development, a recapitulation and \"a massive coda\". Most of the themes grow from the four-note opening motif. It is the shortest of all of Beethoven's symphonic first movements. [W]",
    "events": [
     {
-     "t": 0.0,
-     "title": "Short-short-short-long",
+     "t": 0.41,
+     "kind": "section",
      "ex": "motif",
-     "text": "The four-note motif, played twice, each time held under a fermata. [W]"
+     "title": "Short-short-short-long",
+     "text": "The four-note motif, played twice, each time held under a fermata. [W] A fermata is a pause sign: the note lasts as long as the conductor chooses. Stopping twice in the first seconds makes you tense: you know something big has started, but not where it is going."
+    },
+    {
+     "t": 9.4,
+     "kind": "lesson",
+     "ex": "imit",
+     "title": "Passing the motif around",
+     "text": "The motif now moves softly from one string section to the next: second violins, then violas, then first violins, each marked p. [M; S; MU] One part copying another while the first keeps playing is called imitation. The quick hand-offs keep the motif moving all the time, so the music sounds nervous and breathless. Carl Czerny said Beethoven took the motif from the song of a yellowhammer, a small bird, in a Vienna park. [W]"
+    },
+    {
+     "t": 32.9,
+     "kind": "lesson",
+     "title": "A long C in the bass",
+     "text": "The cellos keep a low C, bar after bar, while the chords above them change. A held or repeated bass note like this is called a pedal point. [S] From bar 38 the first violins climb one step higher in each bar, with an sf, a sudden accent, at the start of each bar. [S; MU] The fixed bass and the rising line pull against each other, so the pressure builds until the loud arrival.",
+     "ex": null
     },
     {
      "t": 52.0,
-     "title": "The horn call",
+     "kind": "section",
      "ex": "horn",
-     "text": "The horns announce the second theme, in E-flat major. [W]"
+     "title": "The horn call",
+     "text": "After a short silence and a loud B-flat chord, the horns play alone, ff, to announce the second theme, in E-flat major. [S; MU; W] E-flat major is the relative major of C minor: it uses the same three flats, so it sounds brighter but still close to home. The call starts with the motif's three short notes, so even the new theme grows out of the opening. [S; W]"
     },
     {
-     "t": 102.0,
-     "title": "The exposition again",
+     "t": 71.3,
+     "kind": "lesson",
+     "title": "A bass that creeps up",
+     "text": "While the violins and cellos repeat a two-note figure, the double basses climb by half steps from A up to C, and the edition marks cresc. [S; MU] The climb ends on a ff B-flat seventh chord in bar 94. [S; MU] That chord is the dominant of E-flat major: the chord on its fifth note, which pulls toward E-flat. A slow rise in the bass makes you feel the music pushing upward before you know where it will land.",
+     "ex": null
+    },
+    {
+     "t": 101.7,
+     "kind": "section",
      "ex": "motif",
-     "text": "Beethoven asks for the exposition to be repeated, so the opening comes back. [W; M]"
+     "title": "The exposition again",
+     "text": "Beethoven asks for the exposition to be repeated, so the opening comes back. [W; M] Hearing it twice helps you remember the themes before the development takes them apart. Anton Schindler, Beethoven's secretary, wrote that Beethoven said of this motif, \"Thus Fate knocks at the door!\". [W; BSO] Many experts doubt him: Schindler is believed to have forged entries in Beethoven's conversation books, and he gave a highly romanticized view of the composer. [W]"
+    },
+    {
+     "t": 119.6,
+     "kind": "lesson",
+     "title": "The full orchestra arrives",
+     "text": "Listen to the sound grow: flutes, oboes, horns, trumpets and timpani join in at bar 18, as they did the first time through. [S] They are silent for the first 17 bars, so their entry sounds much more powerful. The first audience heard this on 22 December 1808 in Vienna, in a concert of Beethoven premieres that lasted more than four hours. [W] The orchestra had only one rehearsal, and the hall was very cold. [W]",
+     "ex": null
     },
     {
      "t": 153.4,
+     "kind": "lesson",
+     "ex": "second",
      "title": "The horn call again",
-     "ex": "horn",
-     "text": "The horns lead to the second theme a second time. [W]"
+     "text": "The horns lead to the second theme a second time. [W] This time, follow the theme itself: the first violins play it softly, marked p and dolce (sweetly). [S; MU] Under it, the cellos and basses keep tapping the motif's short-short-short-long rhythm. [S] The gentle tune and the restless bass play at the same time, so even the calm theme never fully relaxes."
     },
     {
-     "t": 203.1,
+     "t": 180.0,
+     "kind": "lesson",
+     "title": "Closing in E-flat major",
+     "text": "This is the closing part of the exposition. From bar 110 the woodwinds play the motif on the notes of the E-flat major chord, and the last bars swing between B-flat and E-flat chords. [S] A move from the dominant chord to the tonic chord (the chord on the keynote) is called a cadence. Ending on repeated cadences works like a firm period at the end of a sentence: it tells you that the new key is settled.",
+     "ex": null
+    },
+    {
+     "t": 203.0,
+     "kind": "section",
      "title": "Development",
-     "text": "After a short silence, the clarinets and horns start the development with the motif. [M; S]",
+     "text": "After a short silence, the clarinets and horns start the development with the motif. [M; S] In a development the composer takes the themes apart and moves them through new keys; Wikipedia says this one \"recuts and redeploys the musical material in various ways\". [W] The strings answer ff on D-flat, a note outside E-flat major, and stop on a fermata. [S; MU] That one unexpected note tells you at once that the music has moved far from E-flat major.",
+     "ex": null
+    },
+    {
+     "t": 220.6,
+     "kind": "lesson",
+     "title": "Climbing through keys",
+     "text": "The motif passes between instruments again, as in bar 6, but the key keeps changing: F minor from bar 129, C minor here, and G minor from bar 153. [S] A change of key is called a modulation. Each new key here is a fifth higher than the last, so every step raises the tension a little more.",
+     "ex": null
+    },
+    {
+     "t": 245.2,
+     "kind": "lesson",
+     "ex": "devcall",
+     "title": "The call returns, changed",
+     "text": "Now the first violins play the shape of the horn call, ff: a leap down, a step up and a leap down. [S; MU] The lower strings answer, and the call is passed back and forth. [S] In the exposition this call introduced a gentle theme; here, repeated loudly, it becomes part of the struggle. E. T. A. Hoffmann, reviewing the symphony in 1810, called it \"one of the most important works of the time\". [W]"
+    },
+    {
+     "t": 267.5,
+     "kind": "lesson",
+     "title": "Breaking the call apart",
+     "text": "From bar 196 the winds and the strings trade two-chord pieces of the call; from here they trade single chords. [S] The edition marks dimin. and then \"sempre più p\" (softer and softer), down to pp. [MU] Breaking the call into smaller and quieter pieces makes the music sound stuck and searching, so the loud return of the full motif soon after sounds even stronger.",
      "ex": null
     },
     {
      "t": 295.6,
+     "kind": "section",
      "title": "Recapitulation",
-     "text": "The opening motif returns in C minor, the home key. [W; M]",
+     "text": "The opening motif returns in C minor, the home key. [W; M] This is the recapitulation: the themes of the exposition come back, now largely in the home key. [W] Listen for something new: an oboe holds a slow, rising line above the busy strings. [S] The return feels like coming home after a struggle, but the new voice tells you that something has changed.",
      "ex": null
     },
     {
-     "t": 315.6,
+     "t": 317.15,
+     "kind": "lesson",
+     "ex": "oboe",
      "title": "The oboe alone",
-     "text": "Everyone stops except the first oboe, which plays a short, slow recitative marked adagio. [W; S]",
-     "ex": null
+     "text": "Everyone stops except the first oboe, which plays a short, slow recitative marked adagio. [W; S] A recitative is a free, speech-like solo, like a singer's lines between the songs of an opera. Wikipedia calls it \"brief and mournful\". [W] After so much loud, driven music, one quiet voice on its own makes the moment feel very personal."
     },
     {
      "t": 349.7,
+     "kind": "section",
+     "ex": "bassoon",
      "title": "The call in the bassoons",
-     "text": "The second theme returns, now in C major. [W] Beethoven's score gives the call to the bassoons this time, not the horns. Wikipedia discusses the practice of giving these notes to the horns. [W; S]",
+     "text": "The second theme returns, now in C major. [W] Beethoven's score gives the call to the bassoons this time, not the horns. [S] Antony Hopkins, quoted by Wikipedia, explains that horns without valves could not play the phrase in C major, and that modern performances usually give it to the horns, though some conductors keep the bassoons. [W] C major uses the same keynote as C minor, so the home key itself turns bright for a while."
+    },
+    {
+     "t": 381.9,
+     "kind": "lesson",
+     "title": "Same music, new key",
+     "text": "This ff G seventh chord starts the same closing music that followed the ff B-flat seventh chord in the exposition, now a third lower. [S; MU] There it led to E-flat major; here it leads to C major, on the home keynote. [S] This is the purpose of a recapitulation: music that first ended away from home now ends at home, so the pull between the two keys is resolved.",
+     "ex": null
+    },
+    {
+     "t": 402.2,
+     "kind": "section",
+     "title": "Coda",
+     "text": "The coda, a closing section after the recapitulation, begins. Wikipedia calls this one \"massive\", and the Eastman School of Music notes that it is about as long as each of the other three parts. [W; ESM] The first violins hold a high C while the chords change below it, with an sf on each change. [S; MU] Because the coda is so long, it does more than end the piece: it keeps the drama going.",
+     "ex": null
+    },
+    {
+     "t": 419.9,
+     "kind": "lesson",
+     "title": "Motif under running notes",
+     "text": "The bassoons, violas and cellos play a version of the motif (G, G, G, E-flat, then F and D), while the violins run in quick eighth notes above them. [S] Two independent lines heard at the same time are called counterpoint. The running notes keep the energy high, while the low voices remind you of the opening bars.",
+     "ex": null
+    },
+    {
+     "t": 448.1,
+     "kind": "lesson",
+     "ex": "coda",
+     "title": "Winds and strings take turns",
+     "text": "A few seconds ago the strings, in octaves, began a tune in steady quarter notes that climbs step by step. [S] Now the winds and the strings take turns with it, two bars at a time. [S] Passing the tune back and forth this late gives the coda a new burst of energy instead of a slow ending."
+    },
+    {
+     "t": 481.4,
+     "kind": "lesson",
+     "title": "The motif, one last time",
+     "text": "The full orchestra plays the opening motif again, ff, with both of its fermatas. [S; MU] Then the music drops to pp before the loud final chords. [MU; S] Ending with the idea that began the movement ties the whole movement together. In the Second World War the BBC opened broadcasts with this motif, because it resembles the Morse code for \"V\". [W]",
      "ex": null
     }
    ],
@@ -608,7 +1594,8 @@
      "title": "The opening motif",
      "abc": "X:1\nM:2/4\nL:1/16\nQ:\"Allegro con brio\" 1/2=108\nK:Cm\nz2 !ff!G2 G2G2 |!fermata!E8 |z2 F2 F2F2 |D8- |!fermata!D8 |\n",
      "anchor": 1,
-     "src": "W"
+     "src": "W",
+     "note": "The strings and clarinets play the motif in bare octaves, ff, with no chords. [S; MU]"
     },
     {
      "id": "horn",
@@ -616,6 +1603,54 @@
      "abc": "X:1\nM:2/4\nL:1/16\nK:Cm\nz2 \"^a 2\"!ff!B2 B2B2 |\"_sf\"E8 |\"_sf\"F8 |\"_sf\"B,8 |\n",
      "anchor": 59,
      "src": "W"
+    },
+    {
+     "id": "imit",
+     "title": "Bars 6–10: the motif passed around",
+     "abc": "X:1\nM:2/4\nL:1/32\n%%score {1 2 3}\nK:Cm\nV:1 clef=treble name=\"Violin I\"\nz16 | z16 | z4 !p!e4 e4 e4 | c16- | c8 z8 |\nV:2 clef=treble name=\"Violin II\"\nz4 !p!G4 G4 G4 | E16- | E16- | E16- | E4 G4 G4 G4 |\nV:3 clef=alto name=\"Viola\"\nz16 | z4 !p!A4 A4 A4 | G16- | G16- | G8 z8 |",
+     "anchor": 6,
+     "src": "S",
+     "note": "Second violins, then violas, then first violins enter one after another, each marked p in the edition. [S; MU] Made by computer from the score data, so it is a study copy, not a printed edition."
+    },
+    {
+     "id": "second",
+     "title": "Bars 63–66: the second theme",
+     "abc": "X:1\nM:2/4\nL:1/32\n%%score {1 2}\nK:Eb\nV:1 clef=treble name=\"Violin I\"\n!p!B8 e8 | d8 e8 | f8 c8 | c8 B8 |\nV:2 clef=bass name=\"Cellos\"\nz16 | z16 | z4 B,,4 B,,4 B,,4 | E,8 z8 |",
+     "anchor": 63,
+     "src": "S",
+     "note": "Top: the first violins, marked p and dolce in the edition. Bottom: the cellos tap the motif's rhythm in bar 65. [S; MU]"
+    },
+    {
+     "id": "devcall",
+     "title": "Bars 179–184: the call in the development",
+     "abc": "X:1\nM:2/4\nL:1/32\n%%score {1 2}\nK:Cm\nV:1 clef=treble name=\"Violin I\"\nd'4 !ff!d'4 d'4 d'4 | \"_sf\"g16 | \"_sf\"=a16 | \"_sf\"d16- | d16- | d16 |\nV:2 clef=bass name=\"Cellos\"\n^F,8 z8 | z16 | z16 | z8 C8- | C8 =A,8 | ^F,8 D,8 |",
+     "anchor": 179,
+     "src": "S",
+     "note": "The violins play the shape of the horn call: a leap down, a step up, a leap down (D, G, A, D). The cellos answer from bar 182. [S] The edition marks ff. [MU]"
+    },
+    {
+     "id": "oboe",
+     "title": "The oboe cadenza",
+     "abc": "X:1\nM:2/4\nL:1/32\nK:Cm\nV:1 clef=treble name=\"Oboe\"\n!fermata!g16 | \"^Adagio\"f8 e8 | d16 | e2 d2 c2 d2 f8 | e8 !fermata!d8 |",
+     "anchor": 268,
+     "src": "S",
+     "note": "The edition prints the solo after the held G without bar lines and marks it Adagio, with a fermata at the end. [MU] Here it is split into 2/4 bars, as in the score data. [S]"
+    },
+    {
+     "id": "bassoon",
+     "title": "The call in the bassoons",
+     "abc": "X:1\nM:2/4\nL:1/32\nK:Cm\nV:1 clef=bass name=\"Bassoon\"\nD8 z8 | z4 !ff!G4 G4 G4 | \"_sf\"C16 | \"_sf\"D16 | \"_sf\"G,16 |",
+     "anchor": 307,
+     "src": "S",
+     "note": "The same call as the horns played in the exposition, now in C major: G, G, G, C, D, G. [S] The edition marks it ff, with sf on the three long notes. [MU]"
+    },
+    {
+     "id": "coda",
+     "title": "Winds and strings take turns",
+     "abc": "X:1\nM:2/4\nL:1/32\n%%score {1 2}\nK:Cm\nV:1 clef=treble name=\"Winds\"\nc'16 | d'8 e'8 | f'8 d'8 | z16 | z16 | f'8 g'8 |\nV:2 clef=treble name=\"Strings\"\nc8 z8 | z16 | z16 | E8 F8 | G8 E8 | z16 |",
+     "anchor": 444,
+     "src": "S",
+     "note": "Top: the flute line, doubled by other winds. Bottom: the first violins, doubled by the lower strings. The two groups pass the tune back and forth. [S]"
     }
    ],
    "facts": [
@@ -665,13 +1700,18 @@
      "url": "https://www.esm.rochester.edu/beethoven/?p=24"
     },
     {
+     "tag": "MU",
+     "text": "Mutopia Project, \"Symphony No. 5 - Opus 67 (1st Movement)\", from the Breitkopf and Härtel edition (1862–1865); LilyPond source by Stelios Samelis, adapted by Johannes Heinecke, public domain. The markings quoted here (ff, p, cresc., dolce, sf and so on) come from this edition.",
+     "url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=941"
+    },
+    {
      "tag": "M",
      "text": "Measured from this recording by computer: the times come from matching the score data to the recording, or from finding where parts of the recording repeat. They can be off by a moment.",
      "url": null
     },
     {
      "tag": "S",
-     "text": "Read from the score data, the MIDI file listed under \"Recording and score\".",
+     "text": "Read from the score data: the MIDI file under \"Score data for the moving score\" below.",
      "url": null
     }
    ],
@@ -685,6 +1725,66 @@
     "text": "Mutopia Project, \"Symphony No. 5 - Opus 67 (1st Movement)\" (Breitkopf and Härtel, 1862–1865), MIDI file, public domain",
     "page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=941"
    },
+   "theory": [
+    {
+     "k": "Form",
+     "v": "Sonata form in four parts: the exposition, which presents the themes and is heard twice here; the development; the recapitulation; and \"a massive coda\". [W] The Eastman School of Music notes that the four parts are nearly equal, each 123 to 129 bars long. [ESM]"
+    },
+    {
+     "k": "Keys",
+     "v": "The home key is C minor. The second theme comes in E-flat major, the relative major, in the exposition, and in C major in the recapitulation. [W] The development passes through F minor, C minor and G minor, among other keys. [S]"
+    },
+    {
+     "k": "Meter and tempo",
+     "v": "Allegro con brio (fast, with vigor), in 2/4: two beats in a bar, with the half note at 108 beats a minute. [W; ESM] The motif starts after a rest, so its first notes fall off the beat, and you only feel the pulse once the music gets going. [W; S]"
+    },
+    {
+     "k": "The motif",
+     "v": "Short-short-short-long. Most of the themes grow out of it. [W] Listen for its rhythm in the horn call, in the bass under the second theme, through the development and in the coda. [S]"
+    },
+    {
+     "k": "Orchestration",
+     "v": "Pairs of flutes, oboes, clarinets, bassoons, horns and trumpets, with timpani and strings. The timpani are tuned to C and G only: the tonic (the keynote) and the dominant (the fifth note) of C minor. [W] The piccolo, the contrabassoon and the trombones play only in the last movement. [W]"
+    },
+    {
+     "k": "Dynamics",
+     "v": "The edition marks sudden contrasts: ff for the motif, p for what follows, and long crescendos that build back to ff. [MU] Fermatas stop the music in the opening bars, at the start of the development, before the oboe solo and near the end, so the music never feels fully predictable. [MU; S]"
+    }
+   ],
+   "form": [
+    {
+     "label": "Exposition",
+     "t": 0.41
+    },
+    {
+     "label": "Second theme",
+     "t": 52.0
+    },
+    {
+     "label": "Exposition repeat",
+     "t": 101.7
+    },
+    {
+     "label": "Second theme",
+     "t": 153.4
+    },
+    {
+     "label": "Development",
+     "t": 203.0
+    },
+    {
+     "label": "Recapitulation",
+     "t": 295.6
+    },
+    {
+     "label": "Second theme",
+     "t": 349.7
+    },
+    {
+     "label": "Coda",
+     "t": 402.2
+    }
+   ],
    "dur": 500.13,
    "audio": "audio/beethoven5-i.mp3"
   },
@@ -701,157 +1801,443 @@
    "events": [
     {
      "t": 1.4,
-     "title": "Introduction",
-     "text": "The movement opens Presto, in D minor. Then the cellos and double basses answer in recitatives without words, which turn away quotations from the first three movements. [W]",
+     "kind": "section",
+     "ex": "recit",
+     "title": "The terror fanfare",
+     "text": "The finale opens Presto with a loud chord for winds, brass and timpani alone, in which B-flat in the woodwinds clashes with A in the trumpets and timpani. [W; S] The Boston Symphony's note says that Wagner called this \"dissonant shriek\" the \"terror fanfare\". [BSO] The cellos and double basses answer with a recitative, a line shaped like speech, \"as if from an oratorio but wordless\". [BSO] The sharp contrast between noise and speech sets up the drama of the whole movement."
+    },
+    {
+     "t": 22.4,
+     "kind": "lesson",
+     "title": "A tenser fanfare",
+     "text": "The winds, brass and timpani enter again, now on a diminished seventh chord (F-sharp, A, C, E-flat), a chord built from stacked minor thirds that has no clear home. [S] Again the low strings reply. [S] Each outburst is more unstable than the last, so the music still has no place to rest.",
      "ex": null
     },
     {
+     "t": 41.6,
+     "kind": "lesson",
+     "title": "A memory of the first movement",
+     "text": "The meter changes to 2/4, the meter of the first movement, and the music turns soft: the second violins and cellos play a tremolo (fast repeated notes) on A and E, while the winds hold a quiet A major chord over a low C-sharp. [S; W] The Boston Symphony's note hears recollections of the earlier movements here, \"each rebuffed in turn by the basses\": \"opening of the first movement…no, not that despair\". [BSO] The quiet, shimmering sound is a strong contrast to the shouting fanfare, and a loud chord soon cuts it off. [S]",
+     "ex": null
+    },
+    {
+     "t": 73.0,
+     "kind": "lesson",
+     "ex": "scherzo",
+     "title": "A memory of the scherzo",
+     "text": "The score marks Vivace, and the flutes play the opening of the second movement's scherzo; two bars later the clarinets imitate them. [S; W] After eight bars, the basses interrupt again. [S] The note goes on: \"second movement…no, too frivolous.\" [BSO] The quick dance appears only as a reminder; it is not allowed to continue."
+    },
+    {
+     "t": 97.0,
+     "kind": "lesson",
+     "title": "A memory of the slow movement",
+     "text": "The key signature changes to two flats, and soft woodwinds and horns play three calm bars in B-flat major. [S] Wikipedia describes the third movement as \"a lyrical, slow movement in B♭ major\". [W] The note: \"third movement…nice, the basses sigh, but no, too sweet.\" [BSO] The warm, gentle sound makes the basses' refusal sound almost regretful.",
+     "ex": null
+    },
+    {
+     "t": 126.4,
+     "kind": "lesson",
+     "ex": "preview",
+     "title": "A new tune in the oboes",
+     "text": "The score marks Allegro assai, and the oboes play a new tune over a held A in the horns. [S] Its first two bars move by the same steps as the opening of the Joy theme, starting on C-sharp instead of F-sharp. [S] The Boston Symphony's note says the theme is \"prefigured in bits and pieces from the beginning\". [BSO] This time the basses answer in D major, and the winds confirm it with a D major chord, so the search seems to be over. [S]"
+    },
+    {
      "t": 149.0,
+     "kind": "section",
+     "ex": "joy",
      "title": "The Joy theme",
-     "text": "The cellos and double basses introduce the theme, quietly. [W]",
-     "ex": "joy"
+     "text": "The cellos and double basses introduce the theme quietly, marked Allegro assai, with no other instruments. [W; S] The Boston Symphony's note says it sounds \"rather like somebody (say, the composer) quietly humming to himself\". [BSO] Starting so low and so plain leaves room for the theme to grow: each variation that follows adds more instruments. [S]"
+    },
+    {
+     "t": 173.8,
+     "kind": "lesson",
+     "ex": "joy",
+     "title": "How the tune is built",
+     "text": "The theme has four phrases of four bars, and then the last two phrases repeat, so it lasts 24 bars. [W; S] The first phrase stops on E, which sounds unfinished, like a question; the second ends on D, the home note, like an answer. [S] Right here the tune drops to a low A and then comes back to F-sharp a beat early, tied across the bar line. [W; S] Because almost every other note moves by step, this leap and the early note, a syncopation, give a small jolt of energy."
     },
     {
      "t": 203.0,
+     "kind": "section",
      "title": "Variation 1",
-     "text": "The first variation on the theme. [W]",
+     "text": "The first variation: the violas and cellos play the theme together, the double basses add a bass line, and a bassoon plays a countermelody, a second tune set against the first. [W; S] The Boston Symphony's note says the theme \"picks up lovely flowing accompaniments, begins to vary.\" [BSO] Each new line makes the same tune sound fuller, so you hear it grow without losing it.",
+     "ex": null
+    },
+    {
+     "t": 230.2,
+     "kind": "lesson",
+     "title": "Three lines at once",
+     "text": "Try to follow the bassoon. It often starts half a beat after the main beat, so its line moves around the tune instead of with it. [S] Combining independent melodies like this is called counterpoint. It lets a composer repeat a tune many times while still giving your ear something new.",
      "ex": null
     },
     {
      "t": 257.2,
+     "kind": "section",
+     "ex": "var2",
      "title": "Variation 2",
-     "text": "The second variation. [W]",
+     "text": "The second variation. The first violins take the theme, an octave higher than before; the second violins add a flowing countermelody; and the violas and cellos play a lower line. [W; S] Moving the tune up into the violins makes it brighter, and the music grows louder through the variation, which prepares the full orchestra. [S]"
+    },
+    {
+     "t": 284.8,
+     "kind": "lesson",
+     "title": "Growing louder",
+     "text": "In this recording, the sound grows by about 10 decibels between the start of this variation and its end. [M] The score also marks the parts louder, bar by bar. [S] A slow, steady crescendo (a gradual increase in loudness) builds expectation: you sense that something big is coming.",
      "ex": null
     },
     {
      "t": 308.0,
+     "kind": "section",
      "title": "Variation 3",
-     "text": "The third variation, with an extension. [W]",
+     "text": "The third variation, with an extension. [W] Now the full orchestra plays, except the trombones: flutes, oboes, clarinets, bassoons, horns and trumpets carry the tune in thirds, and the strings and timpani drive a rhythm with leaping octaves underneath. [S] The theme that began as a quiet hum is now loud and festive, the first climax of the movement.",
+     "ex": null
+    },
+    {
+     "t": 348.0,
+     "kind": "lesson",
+     "title": "Beyond the tune",
+     "text": "The theme is over, but the variation continues: the flutes repeat the tune's closing rhythm at new pitches, a pattern called a sequence, while the bass climbs, mostly by half steps, from B-flat up to A. [S] The music then settles on A major, the dominant, so you expect a calm return to D major. [S] Instead, the next sound is a shock.",
      "ex": null
     },
     {
      "t": 381.8,
-     "title": "The opening returns",
-     "text": "The introduction returns, now leading to a sung recitative. [W]",
-     "ex": null
+     "kind": "section",
+     "ex": "freunde",
+     "title": "The fanfare, then \"O Freunde\"",
+     "text": "The fanfare returns, even harsher: its chord holds all seven notes of D harmonic minor (D minor with C-sharp) at once, and the strings join in. [S] Then the baritone sings Beethoven's own words: \"O friends, not these sounds!\" [W] His line has the same notes and rhythm as the cellos' first recitative in bars 8–10, so the wordless speech now has words. [S] The Boston Symphony's note: \"Now in response a real singer steps up to sing a real recitative\". [BSO]"
     },
     {
-     "t": 387.6,
-     "title": "\"O Freunde, nicht diese Töne!\"",
-     "text": "The baritone sings Beethoven's own words: \"O friends, not these sounds!\" [W]",
-     "ex": "freunde"
+     "t": 412.0,
+     "kind": "lesson",
+     "ex": "preview",
+     "title": "Calls and answers",
+     "text": "The key signature changes to two sharps, and the baritone runs down to a low A. [S] Then he sings short calls, and the chorus basses answer him: the first notes the chorus sings in the symphony. [S; W] Under them, the oboes play the tune from bars 77–80 again. [S] The call and response draws the whole group into the song."
     },
     {
      "t": 431.4,
+     "kind": "section",
      "title": "Variation 4: \"Freude, schöner Götterfunken\"",
-     "text": "The theme with Schiller's words, back in D major. [W]",
+     "text": "The theme with Schiller's words, back in D major: the baritone sings, and the oboes and clarinets add a countermelody. [W; S] Schiller wrote the poem in 1785 and revised it in 1803; the Boston Symphony's note calls it \"a kind of exalted drinking song\". [W; BSO] With words and a human voice, the tune you have heard four times now becomes a song.",
+     "ex": null
+    },
+    {
+     "t": 456.0,
+     "kind": "lesson",
+     "title": "The chorus joins",
+     "text": "For the last eight bars of the verse, the chorus altos, tenors and basses join, with trumpets and timpani. [S] The sopranos stay silent for now. [S] The chorus repeats the end of the verse, as in a song with a refrain, so the solo becomes a shared song.",
      "ex": null
     },
     {
      "t": 475.0,
-     "title": "Variation 5",
-     "text": "The alto and tenor soloists enter, then the soprano. [W; S]",
+     "kind": "section",
+     "title": "Variation 5: the quartet",
+     "text": "The alto and tenor soloists enter, a third apart, with the baritone below, and the soprano joins four bars later. [W; S] Four solo voices in close harmony sound intimate, like chamber music, before the full chorus returns.",
+     "ex": null
+    },
+    {
+     "t": 500.0,
+     "kind": "lesson",
+     "title": "The full chorus",
+     "text": "Now the whole chorus sings, with the chorus sopranos for the first time, and with trumpets and timpani. [S] Holding back the highest voices until now makes this entry sound brighter and bigger. The Ninth was \"the first example of a major composer scoring vocal parts in a symphony\". [W]",
      "ex": null
     },
     {
      "t": 518.8,
+     "kind": "section",
      "title": "Variation 6",
-     "text": "The sixth variation, with an extension that leads to the march. [W]",
+     "text": "The sixth variation. The tenor and baritone soloists sing a decorated version of the tune in quick notes, doubled an octave higher by the oboes and clarinets, while the cellos play even faster notes below; the alto and soprano join a few bars later. [S] Cook's table says this variation ends with an extension that leads to the march. [W] Faster notes make the same tune sound more excited each time.",
+     "ex": null
+    },
+    {
+     "t": 545.6,
+     "kind": "lesson",
+     "title": "Toward a long chord",
+     "text": "The full chorus and orchestra take over. [S] Near the end, the harmony leans toward A major, and everyone arrives on a unison A. [S] Then, instead of the expected chord, the chorus holds a long chord of F and A over a timpani roll. [S] The pause on this unexpected chord leaves you in suspense about what comes next.",
      "ex": null
     },
     {
      "t": 579.4,
+     "kind": "section",
      "title": "Alla marcia",
-     "text": "A new key, B-flat major, and a new meter, 6/8. The Boston Symphony's note calls the march \"grunting, lurching\". [W; BSO]",
+     "text": "A new key, B-flat major, and a new meter, 6/8: the score marks Alla marcia. [W] Only the bassoons, contrabassoon and bass drum play, very softly. [S] The Boston Symphony's note calls this a \"grunting, lurching military march\", and after the huge chord the low, quiet sound is a surprise. [BSO]",
      "ex": null
     },
     {
      "t": 592.6,
+     "kind": "section",
      "title": "Variation 7: the \"Turkish march\"",
-     "text": "The theme as a military march. [W]",
+     "text": "The theme as a military march. [W] The piccolo enters for the first time in the movement, and the triangle and cymbals join the bass drum, in what the Boston Symphony's note calls \"a style the Viennese called 'Turkish.'\" [S; BSO] Cook, quoted in Wikipedia, hears this Turkish music as \"a kind of second group\", the contrasting second part of a sonata form. [W] With almost no strings playing, the sound is that of an outdoor military band. [S]",
      "ex": null
     },
     {
      "t": 628.8,
+     "kind": "section",
      "title": "Variation 8: the tenor solo",
-     "text": "The tenor sings \"Froh, wie seine Sonnen\". [W; S]",
+     "text": "The tenor sings \"Froh, wie seine Sonnen\". [W; S] Under him, the winds and percussion repeat the band music of the previous variation almost note for note. [S] Wikipedia reports a reading linked to Beethoven's sympathy for the Greek War of Independence, in which the Turkish march \"has been interpreted as a symbol of Ottoman oppression\". [W] The Boston Symphony's note, by contrast, calls the march \"heroic in context\". [BSO]",
+     "ex": null
+    },
+    {
+     "t": 668.0,
+     "kind": "lesson",
+     "title": "Men's voices join",
+     "text": "The chorus tenors and basses join the tenor soloist, and the strings play fully again for the first time since the march began. [S] Adding the men's chorus turns one voice into a group, and the return of the strings makes the sound much fuller just before the orchestra goes on alone.",
      "ex": null
     },
     {
      "t": 689.8,
+     "kind": "section",
+     "ex": "fugato",
      "title": "Fugato",
-     "text": "An orchestral fugato built on the Joy theme. [W]",
+     "text": "An orchestral fugato built on the Joy theme: the cellos, basses and bassoons play a fast, busy version of the theme in B-flat, and four bars later the first violins answer in F major. [W; S] A fugato is a passage in which instruments enter one after another with the same tune, as in a fugue. In the reading linked to the Greek War of Independence, Wikipedia reports that the fugato has been heard \"as battle music depicting the fight against despotism\". [W] Overlapping entries of one fast tune create a feeling of chase and struggle."
+    },
+    {
+     "t": 712.4,
+     "kind": "lesson",
+     "title": "Through many keys",
+     "text": "The fugato keeps changing key: from B-flat major it has passed through C minor and reaches E-flat major; next come B-flat minor and E-flat minor. [S] Changing key, called modulation, again and again keeps the music restless. It never settles anywhere for long, so you feel that it is still searching.",
+     "ex": null
+    },
+    {
+     "t": 740.8,
+     "kind": "lesson",
+     "title": "Flats turn to sharps",
+     "text": "After a long stretch in keys with many flats, a diminished seventh chord and then F-sharp seventh lead to B minor, and the key signature changes to two sharps. [S] B minor, the relative minor of D major, shares that key signature. [S] The move from flat keys to sharp keys brightens the sound and turns the music back toward home.",
+     "ex": null
+    },
+    {
+     "t": 770.2,
+     "kind": "lesson",
+     "title": "One note: F-sharp",
+     "text": "The whole orchestra plays F-sharp, loudly, in octaves, for nine bars; then the horns hold F-sharp alone while soft chords pass under them. [S] F-sharp is the first note of the Joy theme, and the horns start the theme just before the chorus enters. [W; S] The sudden quiet after the loud octaves makes you wait, so the return of the theme feels like a release.",
      "ex": null
     },
     {
      "t": 798.0,
+     "kind": "section",
      "title": "Variation 9",
-     "text": "The ninth variation, back in D major. [W]",
+     "text": "The ninth variation, back in D major: the full chorus sings the theme and its first verse, \"Freude, schöner Götterfunken\", in strong, long notes, while the violins and basses run in fast scales. [W; S] After the long fugato in distant keys, the return of the familiar tune and words in the home key feels like a homecoming.",
      "ex": null
     },
     {
-     "t": 850.0,
+     "t": 822.8,
+     "kind": "lesson",
+     "title": "Two speeds at once",
+     "text": "Listen to the two speeds: the chorus moves in slow, strong notes, while all the strings race down in scales. [S] The contrast makes the music sound broad and excited at the same time. Charles Rosen hears the music from the march to the end of this variation (bars 331–594) as the scherzo of \"a symphony within a symphony\". [W] At the end, the harmony turns to G major, the key of the next section. [S]",
+     "ex": null
+    },
+    {
+     "t": 851.33,
+     "kind": "section",
      "title": "\"Seid umschlungen, Millionen!\"",
-     "text": "A new theme in G major, marked Andante maestoso. [W]",
+     "text": "A new theme in G major, marked Andante maestoso. [W] The tenors and basses sing it in unison, doubled by the third trombone: the first time the trombones play in this movement. [S] The Boston Symphony's note hears \"a kind of Credo reminiscent of Gregorian chant\" and calls the finale \"Beethoven's embrace for the millions, from East to West\". [BSO] Men's voices and trombones in unison give the music a solemn, church-like weight.",
      "ex": null
     },
     {
-     "t": 936.2,
+     "t": 872.4,
+     "kind": "lesson",
+     "title": "A solemn chorus",
+     "text": "The sopranos and altos join in full harmony, with all three trombones. [S] Then the men sing alone again, in unison with the trombones and low strings. [S] The change from a single line to full chords and back makes each chord sound larger.",
+     "ex": null
+    },
+    {
+     "t": 915.8,
+     "kind": "lesson",
+     "title": "A distant chord",
+     "text": "The music stops on a long B-flat major chord, a chord from outside G major. [S] Then the harmony moves through C major, F major and D minor and comes back to G. [S] A sudden chord from outside the key creates a feeling of awe and distance, and it prepares the hushed section that follows.",
+     "ex": null
+    },
+    {
+     "t": 938.07,
+     "kind": "section",
      "title": "\"Ihr stürzt nieder, Millionen?\"",
-     "text": "Adagio ma non troppo, ma divoto, in G minor. [W]",
+     "text": "Adagio ma non troppo, ma divoto (slow, but not too slow; devout), in G minor. [W] At first only flutes, clarinets, bassoons, violas and cellos play: no violins, no brass. [S] The Boston Symphony's note says that here \"we are exhorted to fall on our knees and contemplate the Godhead\". [BSO] The dark wind colors and slow tempo create a mood of prayer.",
      "ex": null
     },
     {
-     "t": 1032.2,
+     "t": 954.8,
+     "kind": "lesson",
+     "title": "A bright chord in minor",
+     "text": "The chorus enters. [S] In G minor, the chord on C would normally be minor, with E-flat, but here it has E natural, so it is C major. [S] The raised note lets a little light into the dark key.",
+     "ex": null
+    },
+    {
+     "t": 993.0,
+     "kind": "lesson",
+     "title": "A sudden E-flat major",
+     "text": "After C major and F major, a D major chord with the trombones would normally point to G. Instead it moves to a loud E-flat major chord, a half step higher. [S] A chord that turns somewhere other than where you expect sounds strange and powerful.",
+     "ex": null
+    },
+    {
+     "t": 1009.4,
+     "kind": "lesson",
+     "title": "A hushed chord",
+     "text": "Then the strings play a soft diminished seventh chord (C-sharp, E, G, B-flat), and the winds enter one by one. [S] It settles on A seventh, the dominant seventh of D major; the chorus sings softly while the strings and winds play many quick, quiet notes. [S] A soft dominant chord held for several bars creates suspense: you wait for D major.",
+     "ex": null
+    },
+    {
+     "t": 1037.4,
+     "kind": "section",
+     "ex": "dfugue",
      "title": "Double fugue",
-     "text": "The Joy theme and the \"Seid umschlungen\" theme sound together, marked Allegro energico. [W]",
+     "text": "The Joy theme and the \"Seid umschlungen\" theme sound together, marked Allegro energico, sempre ben marcato (energetic, always well marked). [W] The sopranos sing the Joy theme in a new long-short rhythm in 6/4, and the altos sing the \"Seid umschlungen\" theme against it. [S] A double fugue is a fugue on two subjects at once; the Boston Symphony's note says the hushed passage \"resolves inexplicably into an exalted double fugue.\" [BSO] Because you hear both themes at once, the two main ideas of the movement come together."
+    },
+    {
+     "t": 1075.0,
+     "kind": "lesson",
+     "title": "Themes trade places",
+     "text": "Now the altos sing the Joy theme, in A major, and the sopranos sing the \"Seid umschlungen\" theme above them. [S] The two themes have traded places: the one that was below is now on top. [S] Counterpoint that still works when you swap the upper and lower lines is called invertible counterpoint, and it shows how well the two themes fit together.",
      "ex": null
     },
     {
-     "t": 1149.6,
+     "t": 1096.2,
+     "kind": "lesson",
+     "title": "The theme in thirds",
+     "text": "The sopranos bring the Joy theme back in D major, starting on F-sharp. [S] Soon the tenors and basses sing it together, a third apart, so the theme sounds in two-part harmony. [S] Each new entry adds weight as the fugue builds toward its climax.",
+     "ex": null
+    },
+    {
+     "t": 1134.4,
+     "kind": "lesson",
+     "title": "A high A, held",
+     "text": "The sopranos hold a high A for about eight and a half bars, about 12 seconds in this recording, while the other parts keep moving below. [S; M] A long note held at the top, called an inverted pedal point, keeps the tension high: A is the dominant, so it wants to move to D.",
+     "ex": null
+    },
+    {
+     "t": 1152.8,
+     "kind": "section",
      "title": "\"Ihr stürzt nieder\" again",
-     "text": "The episode returns. [W]",
+     "text": "The \"Ihr stürzt nieder\" episode returns. [W] The chorus sings softly in bare octaves, one section after another: first the basses, then the tenors, then the altos, each with four slow notes. [S] After the loud double fugue, the sudden hush brings back the mood of prayer.",
      "ex": null
     },
     {
-     "t": 1200.0,
+     "t": 1171.0,
+     "kind": "lesson",
+     "title": "Rising by half steps",
+     "text": "Now all the voices sing in octaves, and the line climbs G, G-sharp, A. [S] Each four-note group in this passage has ended with a rise of a half step. [S] Then the bass holds A for many bars before a D seventh chord leads to a long G major chord. [S] Rising half steps tighten the tension, and the long wait prepares the coda.",
+     "ex": null
+    },
+    {
+     "t": 1203.6,
+     "kind": "section",
      "title": "Coda",
-     "text": "Allegro ma non tanto: \"Freude, Tochter aus Elysium!\" [W]",
+     "text": "Allegro ma non tanto: \"Freude, Tochter aus Elysium!\" [W] Soon the tenor and baritone soloists sing a phrase, and the soprano and alto answer with the same phrase higher, while the flutes and clarinets echo between them. [S] Cook's table calls this coda figure 1, based on the Joy theme, and Wikipedia notes that the coda \"takes up nearly a quarter of the movement\". [W] The Boston Symphony's note: \"The coda is boundless jubilation, again hailing the daughter of Elysium.\" [BSO]",
      "ex": null
     },
     {
-     "t": 1279.2,
+     "t": 1236.4,
+     "kind": "lesson",
+     "title": "Everyone sings",
+     "text": "All eight vocal parts sing together: the four soloists and the four sections of the chorus. [S] A few bars later the trumpets and timpani join. [S] This is the fullest vocal sound so far, and it builds toward a sudden stop.",
+     "ex": null
+    },
+    {
+     "t": 1251.8,
+     "kind": "lesson",
+     "title": "A sudden slowdown",
+     "text": "The score marks Poco Adagio, and each bar takes about 3 seconds in this recording instead of about 1. [S; M] The sopranos sing a turn, a small ornament that circles a note: E, F-sharp, E, D-sharp, E. [S] Slowing down in the middle of a fast coda holds the music back, which makes the return to speed more exciting.",
+     "ex": null
+    },
+    {
+     "t": 1281.2,
+     "kind": "section",
      "title": "Cadenza",
-     "text": "A cadenza within the coda. [W]",
+     "text": "A cadenza within the coda: a free, slower passage for the four soloists. [W; S] The key signature changes to five sharps, B major, far from D, and the voices weave quick runs around each other until the soprano reaches a high B. [S] Then the key signature returns to D major, and the tempo speeds up again and again. [S] This intimate moment for four voices is the last pause before the end.",
      "ex": null
     },
     {
-     "t": 1321.0,
+     "t": 1322.2,
+     "kind": "section",
      "title": "Coda, second part",
-     "text": "The second part of the coda, in D major. [W]",
+     "text": "The second part of the coda, in D major, marked Prestissimo (as fast as possible), with the words \"Seid umschlungen, Millionen!\" [W] The piccolo leads, and then the percussion, trombones and chorus join. [S] After the slow cadenza, the sudden very fast tempo sounds like a burst of energy.",
      "ex": null
     },
     {
-     "t": 1383.4,
+     "t": 1344.8,
+     "kind": "lesson",
+     "title": "Long notes, fast music",
+     "text": "The chorus sings in long half notes on a B seventh chord, while the flutes and violins repeat a quick figure. [S] B seventh seems to lead to E minor, but the harmony slides instead to C major, then D minor and A major, and the whole pattern happens twice. [S] Each surprise turn delays the final arrival in D and keeps the excitement going.",
+     "ex": null
+    },
+    {
+     "t": 1377.2,
+     "kind": "lesson",
+     "title": "Maestoso",
+     "text": "The score marks Maestoso (majestic) in 3/4, and each bar now takes about 3 seconds in this recording. [S; M] The chorus sings its last broad phrase in dotted rhythms. [S] One last slowdown makes the final rush sound even faster.",
+     "ex": null
+    },
+    {
+     "t": 1389.4,
+     "kind": "section",
      "title": "Coda, third part",
-     "text": "The last part of the coda, built on the Joy theme. [W]",
+     "text": "The last part of the coda, Prestissimo, built on the Joy theme. [W; S] The chorus sings its last chord, and the orchestra finishes alone: the trumpets play the opening of the Joy theme one last time, and the movement ends on a bare D in octaves. [S] At the premiere, Beethoven, deaf, \"could not hear the frenzied ovations behind him\"; the contralto Caroline Unger turned him around to face the applause, though accounts differ on whether this happened here or after the scherzo. [BSO; W]",
      "ex": null
     }
    ],
    "excerpts": [
     {
+     "id": "recit",
+     "title": "Bars 8–10: the basses begin to \"speak\"",
+     "abc": "X:1\nM:3/4\nL:1/32\nK:Dm\nV:1 clef=bass\nz16 A,8 | E24- | E8 D4 ^C4 D4 E4 |",
+     "anchor": 8,
+     "src": "S",
+     "note": "Cellos and double basses. The baritone's recitative in bar 216 starts with the same notes and rhythm: A, a long E, then D, C-sharp, D, E. [S; W] Made by computer from the score data, so it is a study copy, not a printed edition."
+    },
+    {
+     "id": "scherzo",
+     "title": "Bars 48–51: a memory of the scherzo",
+     "abc": "X:1\nM:3/4\nL:1/32\n%%score {1 2}\nK:Dm\nV:1 clef=treble\ne'12 e4 e8 | a8 =b8 c'8 | =b8 c'8 d'8 | c'8 =b8 a8 |\nV:2 clef=treble\nz24 | z24 | e12 E4 E8 | A8 =B8 c8 |",
+     "anchor": 48,
+     "src": "S",
+     "note": "Top: flutes. Bottom: clarinets, two bars later. The tune is the opening of the second movement's scherzo, a fifth higher. [S; W] The short notes are played detached; they are written here as quarter notes."
+    },
+    {
+     "id": "preview",
+     "title": "Bars 77–80: a new tune in the oboes",
+     "abc": "X:1\nM:C\nL:1/32\nK:D\nV:1 clef=treble\nc8 c8 d8 e8 | e8 d8 c8 B8 | e8 e8 f8 g8 | g8 f8 e8 d8 |",
+     "anchor": [
+      77,
+      237
+     ],
+     "src": "S",
+     "note": "The first two bars move by the same steps as the opening of the Joy theme (F-sharp, F-sharp, G, A, A, G, F-sharp, E), starting on C-sharp. The same oboe line returns in bars 237–240, and the box lights up again then. [S; W]"
+    },
+    {
      "id": "joy",
      "title": "The Joy theme, as the cellos first play it",
      "abc": "X:1\nM:4/4\nL:1/16\nQ:\"Allegro assai\" \nK:D clef=bass\n!p!(F,8 G,4 A,4) |(A,4 G,4 F,4 E,4) |(D,8 E,4 F,4) |(F,6 E,2) E,8 |(F,8 G,4 A,4) |(A,4 G,4 F,4 E,4) |(D,8 E,4 F,4) |(E,6 D,2) D,8 |(E,8 F,4 D,4) |(E,4 F,2G,2 F,4 D,4) |(E,4 F,2G,2 F,4 E,4) |(D,4 E,4 A,,4) F,4- |F,4 (F,4 G,4 A,4) |(A,4 G,4 F,4 E,4) |(D,8 E,4 F,4) |(E,6 D,2) D,8 |\n",
      "anchor": 92,
-     "src": "W"
+     "src": "W",
+     "note": "Cellos and double basses, marked p. Here the first F-sharp is one long note; when the voices sing the theme later, it becomes two quarter notes. [W; S]"
+    },
+    {
+     "id": "var2",
+     "title": "Bars 140–143: Variation 2",
+     "abc": "X:1\nM:C\nL:1/32\n%%score {1 2 3}\nK:D\nV:1 clef=treble\nf16 g8 a8 | a8 g8 f8 e8 | d16 e8 f8 | f12 e4 e16 |\nV:2 clef=treble\nF8 D8 E8 F8 | D12 E4 F4 D4 B,4 C4 | A,8 A16 A8- | A8 E8 C4 E4 F4 G4 |\nV:3 clef=bass\nA16 D16 | B,12 C4 D8 G8- | G8 F8 E8 D8- | D8 C8 B,8 A,8 |",
+     "anchor": 140,
+     "src": "S",
+     "note": "Top: first violins with the theme. Middle: second violins with a countermelody. Bottom: cellos, doubled by the violas, in a lower line; the double basses hold a low D at first. [S]"
     },
     {
      "id": "freunde",
      "title": "The baritone's recitative",
-     "abc": "X:1\nM:3/4\nL:1/16\nK:Dm clef=bass\n\"^Recitativo\"z4 z4 A,4 |{A,}(E12- |E4 D2^C2 D2E2-) |E4 G,4 z2 G,2 |(B,8 A,2)E,2 |F,4 F,4 z4 |\nw: O Freun-de, nicht die-se Tö-ne!\n",
      "anchor": 216,
-     "src": "W"
+     "src": "W",
+     "abc": "X:1\nM:3/4\nL:1/16\nK:Dm clef=bass\n\"^Recitativo\"z4 z4 A,4 |{A,}(E12- |E4 D2^C2 D2E2-) |E4 G,4 z2 G,2 |(B,8 A,2)E,2 |F,4 F,4 z4 |\nw: O Freun-_ _ _ _ _ _ de, nicht die-_ se Tö-ne!\n",
+     "note": "\"O Freunde, nicht diese Töne!\" (\"O friends, not these sounds!\") are Beethoven's own words, not Schiller's. [W]"
+    },
+    {
+     "id": "fugato",
+     "title": "Bars 431–436: the fugato subject and answer",
+     "abc": "X:1\nM:6/8\nL:1/32\n%%score {1 2}\nK:Bb\nV:1 clef=treble\nb8 z16 | z24 | z24 | z24 | a4 a4 a4 a4 b4 c'4 | c'4 d'4 c'4 b4 a4 g4 |\nV:2 clef=bass\nD4 D4 D4 D4 E4 F4 | F4 G4 F4 E4 D4 C4 | B,4 A,4 B,4 =B,4 C4 D4 | C4 F,4 F,4 B,4 B,,4 B,,4 | F8 F,4 F,12- | F,8 G,4 G,12 |",
+     "anchor": 431,
+     "src": "S",
+     "note": "Bottom: cellos (with the basses and bassoons) play the subject in B-flat major. Top: the violins' first B-flat ends the march section; four bars later, the first violins answer in F major. [S]"
+    },
+    {
+     "id": "dfugue",
+     "title": "The double fugue begins",
+     "abc": "X:1\nM:6/4\nL:1/32\n%%score {1 2 3}\nK:D\nV:1 clef=treble\nz48 | f16 f8 g16 a8 | a16 g8 f16 e8 | d16 d8 e16 f8 |\nV:2 clef=treble\nz24 d24- | d24 d24 | c24 A24 | B24 B24 |\nV:3 clef=treble\nz48 | f4 A4 B4 c4 d4 e4 f4 e4 d4 e4 f4 g4 | a4 b4 a4 g4 a4 g4 f4 g4 f4 e4 f4 e4 | d4 F4 G4 A4 B4 c4 d4 c4 B4 c4 d4 e4 |",
+     "anchor": 656,
+     "src": "S",
+     "note": "Top: sopranos with the Joy theme in a long-short rhythm. Middle: altos with the \"Seid umschlungen\" theme, whose first note is held across the bar line, as when the men first sang it. Bottom: first violins in running eighth notes. [S; W]"
     }
    ],
    "facts": [
@@ -906,7 +2292,7 @@
     },
     {
      "tag": "S",
-     "text": "Read from the score data, the MIDI file listed under \"Recording and score\".",
+     "text": "Read from the score data: the MIDI file under \"Score data for the moving score\" below.",
      "url": null
     }
    ],
@@ -919,6 +2305,86 @@
     "text": "Wikimedia Commons, \"Sym 9 Fourth Movement.mid\", tagged public domain (PD-old)",
     "page": "https://commons.wikimedia.org/wiki/File:Sym_9_Fourth_Movement.mid"
    },
+   "theory": [
+    {
+     "k": "Form",
+     "v": "Nicholas Cook's table reads the finale as a theme with nine variations, two episodes on new words (\"Seid umschlungen\" and \"Ihr stürzt nieder\"), a double fugue and a long coda. [W] Charles Rosen hears \"a symphony within a symphony\": a march that acts as a scherzo (bars 331–594), a slow section (595–654) and a fugal finale (655–940). [W] Cook notes that scholars disagree over whether the movement is a sonata form, a concerto form or four movements in one. [W]"
+    },
+    {
+     "k": "Keys",
+     "v": "The symphony is in D minor, and the finale turns to D major, the parallel major, which shares the same keynote. [W] On the way it visits B-flat major for the march, G major for \"Seid umschlungen\" and G minor for \"Ihr stürzt nieder\". [W] In the cadenza near the end, the soloists reach B major, far from home. [S]"
+    },
+    {
+     "k": "Meter and tempo",
+     "v": "Each new section has its own tempo and meter: Presto in 3/4 at the start, Allegro assai in 4/4 for the theme, Alla marcia in 6/8, Andante maestoso and Adagio ma non troppo, ma divoto in 3/2, Allegro energico in 6/4, and Allegro ma non tanto and Prestissimo in 2/2. [W] In 6/8 time, each bar has two main beats, and each beat divides into three, which gives the march its swing. The changes of tempo make the movement feel like several movements joined together."
+    },
+    {
+     "k": "Melody",
+     "v": "The Joy theme moves almost entirely by step and stays within one octave, which makes it easy to sing. [S] It has four phrases of four bars, and then the last two phrases repeat, so the theme is 24 bars long. [W; S]"
+    },
+    {
+     "k": "Orchestration",
+     "v": "The piccolo, contrabassoon, bass drum, triangle, cymbals, the four soloists and the chorus play only in this movement of the symphony. [W] In this movement the trombones wait until \"Seid umschlungen\", more than halfway through, so their first entry sounds solemn and new. [S] At the premiere, Beethoven used two players on each wind part. [W]"
+    },
+    {
+     "k": "Harmony to listen for",
+     "v": "The two outbursts that Wagner called the \"terror fanfare\" (bars 1 and 208) pile up clashing notes; the second sounds all seven notes of D harmonic minor (D minor with C-sharp) at once. [BSO; S] The fugato travels through flat keys and then turns to sharp keys on its way back to D major. [S] Long held notes on A, the dominant, prepare arrivals in D. [S]"
+    },
+    {
+     "k": "Texture",
+     "v": "Listen for recitatives (solo lines shaped like speech), countermelodies against the theme, a fugato (instruments entering one after another with the same tune), a double fugue (two subjects at once), and call and response between soloists and chorus. [W; S]"
+    }
+   ],
+   "form": [
+    {
+     "label": "Introduction",
+     "t": 1.4
+    },
+    {
+     "label": "Joy theme",
+     "t": 149.0
+    },
+    {
+     "label": "Variations 1–3",
+     "t": 203.0
+    },
+    {
+     "label": "Vocal recitative",
+     "t": 381.8
+    },
+    {
+     "label": "Variations 4–6",
+     "t": 431.4
+    },
+    {
+     "label": "Turkish march",
+     "t": 579.4
+    },
+    {
+     "label": "Fugato",
+     "t": 689.8
+    },
+    {
+     "label": "Variation 9",
+     "t": 798.0
+    },
+    {
+     "label": "Seid umschlungen",
+     "t": 851.33
+    },
+    {
+     "label": "Ihr stürzt nieder",
+     "t": 938.07
+    },
+    {
+     "label": "Double fugue",
+     "t": 1037.4
+    },
+    {
+     "label": "Coda",
+     "t": 1203.6
+    }
+   ],
    "dur": 1413.17,
    "audio": "audio/beethoven9-iv.mp3"
   },
@@ -935,21 +2401,157 @@
    "intro": "A funeral march in A–B–A form, built on the round \"Frère Jacques\", which Mahler calls \"Bruder Martin\", in a minor key. [W]",
    "events": [
     {
-     "t": 1.9,
-     "title": "Timpani, then a solo double bass",
+     "t": 1.7,
+     "kind": "section",
      "ex": "round",
-     "text": "The timpani play the falling fourths from the first movement. Then a solo double bass begins the round, and other instruments join one by one. Sources list the order of the entries differently. [W; BSO; MF3] An oboe adds a counter-melody over the round. [W]"
+     "title": "Timpani, then a solo double bass",
+     "text": "The timpani play D and A, the falling fourth from the first movement, in steady quarter notes; at 0:10 a solo double bass begins the round \"Bruder Martin\" (\"Frère Jacques\") in a minor key. [W; MF3; M] The slow, even drumbeat sets the pace of a funeral procession. Wikipedia says the idea behind the movement is a hunter's funeral followed by a procession of animals, possibly inspired by Moritz von Schwind's 1850 woodcut The Hunter's Funeral. [W; MF3] Mahler's heading is Feierlich und gemessen, ohne zu schleppen: \"solemnly and measured, without dragging\". [W; MF3]"
+    },
+    {
+     "t": 28.0,
+     "kind": "lesson",
+     "ex": "round",
+     "title": "A children's round in minor",
+     "text": "The tune's third note is F natural, not the F-sharp of the familiar major-key round, so the tune is in D minor: a change of mode. [W] A children's song turned minor and played by a lone double bass sounds both mournful and a little absurd; Wikipedia calls this one of the few symphonic pieces to use the double bass this way. [W] Wikipedia also notes that the round was sung in minor in Austria, so the minor version was not Mahler's invention. [W]"
+    },
+    {
+     "t": 62.0,
+     "kind": "lesson",
+     "title": "The canon fills out",
+     "text": "After the double bass, the round passes to a bassoon, then to the tuba, and then to more and more of the orchestra. [W; MF3; BSO] Voices that enter one after another with the same tune make a canon, and each entry thickens the sound, so the procession seems to grow as it moves.",
+     "ex": null
+    },
+    {
+     "t": 88.0,
+     "kind": "lesson",
+     "title": "Woodwinds, violas and horn",
+     "text": "By the Mahler Foundation's list, the muted violas enter in bar 19 and the first horn in bar 21, about here. [MF3; M] Mutes, small clamps on the bridges of string instruments, veil the tone, so the march stays hushed even as more instruments join. Wikipedia mentions an oboe counter-melody over the canon, a second melody set against the round, and the Boston Symphony's note describes the oboe's line as a lament. [W; BSO]",
+     "ex": null
+    },
+    {
+     "t": 113.5,
+     "kind": "lesson",
+     "title": "Doubling in octaves",
+     "text": "Bar 23 brings four flutes, bar 25 the English horn, two clarinets and bass clarinet, and bar 27, about here, the violas and cellos an octave apart. [MF3; M] Playing one line in two octaves at once, octave doubling, makes it stronger without adding new harmony, so the procession gets bigger but no richer. The music has grown steadily louder since the double bass began alone. [M]",
+     "ex": null
+    },
+    {
+     "t": 140.0,
+     "kind": "lesson",
+     "title": "Horns, harp, then fading",
+     "text": "Four muted horns and the harp join in bar 29, and the sound grows brighter. [MF3; M] Then the canon thins out and grows quiet, while the timpani keep repeating D and A. [M] A short pattern repeated many times is called an ostinato; here it keeps the funeral pace steady while everything above it changes.",
+     "ex": null
+    },
+    {
+     "t": 155.0,
+     "kind": "section",
+     "ex": "folk",
+     "title": "The village band",
+     "text": "The mood changes at once: the low instruments stop, and high, bright sounds take over. [M] This is the second subject, for which Mahler uses cymbal, bass drum, oboes, clarinets and two trumpets \"to produce the sound of a small folk band\"; the cymbal is attached to the bass drum and one player strikes both, the cheap, loud sound of a street band. [W; BSO] The switch from funeral to street band is jarring on purpose: Mahler tells the players to play \"with parody\". [BSO] Wikipedia says the music is \"actually inspired by Czech folk music\", though it is often linked to klezmer. [W]"
+    },
+    {
+     "t": 196.0,
+     "kind": "lesson",
+     "title": "A break, then the band again",
+     "text": "The music stops short at 3:17 and starts again at 3:22, and then the band tune comes back. [M] Repeating a whole tune makes a section easy to follow, as in dance music. Early concert programs called this movement \"a funeral march in the manner of Callot\"; Mahler dropped such program notes from 1896 on. [W; BSO]",
+     "ex": null
+    },
+    {
+     "t": 231.0,
+     "kind": "lesson",
+     "title": "A passing shadow",
+     "text": "Around 3:51 the music darkens for a moment, and at 3:55 the bass drops out again. [M] A brief shadow like this unsettles you, and it looks ahead: later, the whole round returns a half step higher, in E-flat minor. [W] By about 4:03 the music has found its way back. [M]",
+     "ex": null
+    },
+    {
+     "t": 274.0,
+     "kind": "section",
+     "title": "The round returns briefly",
+     "text": "The round comes back, briefly. [W; M] Wikipedia calls this \"a brief return to the 1st subject\" before the middle section. [W] After the band music, the return of the round reminds you that this is still a funeral march.",
+     "ex": null
+    },
+    {
+     "t": 305.0,
+     "kind": "lesson",
+     "title": "Fading out",
+     "text": "The music grows very quiet, as it did at the end of the opening canon. [M] Fading out before a new section works like a pause between scenes: it clears the air, so the change of key and mood that follows sounds fresh.",
+     "ex": null
+    },
+    {
+     "t": 328.0,
+     "kind": "section",
+     "ex": "blue",
+     "title": "G major: a song",
+     "text": "The middle section begins in G major, with music from \"Die zwei blauen Augen von meinem Schatz\" (\"The two blue eyes of my beloved\"), the last of Mahler's Songs of a Wayfarer. [W; M] Mahler marks it \"Sehr einfach und schlicht wie eine Volksweise\", \"very simple and plain, like a folk tune\"; at about 5:36 the divided first violins play the tune, and at 5:44 it slides up to a high G, a glissando. [W; BSO; M] After the minor-key procession, the warm major key and the plain song bring sudden calm."
+    },
+    {
+     "t": 360.0,
+     "kind": "lesson",
+     "title": "The wanderer at rest",
+     "text": "The tune comes from the last of Mahler's Songs of a Wayfarer. In its last verse the wanderer rests under a linden tree, where, in the words Wikipedia quotes, \"I knew not how life fared\" and \"all was good again!\" [W] A song about rest after a hard journey gives this middle section its dreamy calm, a moment of peace inside the funeral march.",
+     "ex": null
+    },
+    {
+     "t": 385.0,
+     "kind": "lesson",
+     "title": "Calm in G major",
+     "text": "In D minor, G is the fourth note of the scale, the subdominant, and this section is in G major. [W] A move to the subdominant side often feels like relaxing rather than traveling, which suits this restful song. The Boston Symphony's note mentions harps, horns, clarinets and flutes in this part, and says the quotation is meant \"to dispel the funeral mood\". [BSO]",
+     "ex": null
     },
     {
      "t": 428.4,
+     "kind": "section",
+     "ex": "round",
      "title": "The round in E-flat minor",
-     "text": "After the B section, the round returns a half step higher, in E-flat minor, followed by the second subject. [W; M]",
+     "text": "After a near silence at 7:06, the round starts again a half step higher, in E-flat minor: the varied return of the A section. [M; W] The example is printed in D minor, so you now hear it a half step higher than written. [M] The same tune a half step higher sounds familiar but strained, as if the procession had moved somewhere stranger."
+    },
+    {
+     "t": 447.5,
+     "kind": "lesson",
+     "ex": "round",
+     "title": "The canon grows again",
+     "text": "New instruments join quickly, and the sound grows brighter. [M] Wikipedia says the second subject, the band music, is also heard again in this part. [W] The first time, the canon grew over two minutes; here it takes only seconds, so the return feels more urgent. [M]"
+    },
+    {
+     "t": 480.0,
+     "kind": "lesson",
+     "title": "Finding the way home",
+     "text": "From about 8:00 the music starts to move away from E-flat minor. [M] Wikipedia says that \"the music modulates back to D minor\", the home key. [W] After the strain of the higher key, the way back brings relief, and the home key sounds new.",
+     "ex": null
+    },
+    {
+     "t": 507.5,
+     "kind": "section",
+     "ex": "folk",
+     "title": "Home to D minor",
+     "text": "The music returns to D minor, and the band tune comes back: high and bright, without bass, with A and B-flat rocking in the high register. [W; M] The band music and the round now share one key, which prepares them to be heard together."
+    },
+    {
+     "t": 517.5,
+     "kind": "lesson",
+     "title": "Three themes at once",
+     "text": "The full orchestra enters, and the loudest passage of the recording follows, near 8:45. [M] Wikipedia says Mahler \"incorporates all three thematic elements on top of each other\". [W] Combining themes that you first heard one at a time sums up the movement, and their clash of moods reaches its peak.",
+     "ex": null
+    },
+    {
+     "t": 557.5,
+     "kind": "lesson",
+     "title": "The sound thins out",
+     "text": "The high instruments drop out one by one, and the music grows softer. [M] Wikipedia says the last bars of the second subject come in this closing stretch. [W] As the sound grows thinner and softer, the procession seems to move away from you.",
      "ex": null
     },
     {
      "t": 594.8,
-     "title": "Home to D minor",
-     "text": "The music returns to D minor and combines all three themes. The movement ends with alternating fourths in the low strings. [W; M]",
+     "kind": "section",
+     "ex": "round",
+     "title": "The round, one last time",
+     "text": "Low in the orchestra, the round's opening returns in D minor for the last time, over the low D and A. [W; M] It sounds as it did at the very start of the movement. [M] Ending where it began makes the movement a closed circle, like a procession that passes and is gone."
+    },
+    {
+     "t": 613.4,
+     "kind": "lesson",
+     "title": "Fourths to the end",
+     "text": "The movement ends with alternating fourths in the low strings, D and A, the motif from the first movement, fading almost to silence. [W; MF3; M] The quiet, unresolved ending leaves you waiting. The finale begins with an abrupt cymbal crash, which, Wikipedia says, \"contrasts greatly with the end of the third movement\". [W]",
      "ex": null
     }
    ],
@@ -958,10 +2560,11 @@
      "id": "round",
      "title": "\"Bruder Martin\" in a minor key",
      "abc": "X:1\nM:4/4\nL:1/16\nK:Dm clef=bass\n!p!(D,4 E,4 F,2E,2 D,4) |(D,4 E,4 F,2E,2 D,4) |(F,4 G,4 A,8) |(F,4 G,4 A,8) |(A,3B, A,2G,2 F,2E,2 D,4) |(A,3B, A,2G,2 F,2E,2 D,4) |(A,4 A,,4 D,8) |(A,4 A,,4 D,8) |\n",
+     "src": "W",
      "glow": [
       [
-       1.9,
-       16.7
+       10.5,
+       45.4
       ],
       [
        428.4,
@@ -974,24 +2577,43 @@
       [
        466.9,
        476.6
+      ],
+      [
+       594.8,
+       605.1
       ]
      ],
-     "src": "W",
-     "note": "In E-flat minor, the music sounds a half step higher than printed here. [M]"
+     "note": "A solo double bass plays this first; other instruments take it up one by one, and an oboe adds a counter-melody above the canon. [W; MF3] From 7:08 the round sounds a half step higher than printed, in E-flat minor. [M; W]"
     },
     {
      "id": "folk",
      "title": "The second subject: a small folk band",
      "abc": "X:1\nM:4/4\nL:1/16\nK:Dm\n!pp!([^FD]2 [GE]2[AF]2) |\"_subito\"!p!([BG]3[A^F] [BG]3[AF] [BG]3[AF] [BG][^cA][dB][BG] |[AF]3[^GE] [AF]3[GE] [AF]3[GE] [AF][^cG][dA][AF]) |([GE]4 [eG]4)\n",
      "src": "W",
-     "note": "Cymbal, bass drum, oboes, clarinets and two trumpets sound like a village band. It is often linked to klezmer; Wikipedia says it is \"actually inspired by Czech folk music\". [W]"
+     "glow": [
+      [
+       157.5,
+       170.0
+      ],
+      [
+       507.5,
+       517.0
+      ]
+     ],
+     "note": "Cymbal, bass drum, oboes, clarinets and two trumpets sound like a village band. It is often linked to klezmer; Wikipedia says it is \"actually inspired by Czech folk music\". [W] The box is gold where the measured high line rocks between A and B-flat, as printed here. [M]"
     },
     {
      "id": "blue",
      "title": "The B section, in G major",
      "abc": "X:1\nM:4/4\nL:1/16\nQ:1/4=72\nK:D\n!pp!(D2G2) |G6 G2 !tenuto!G4 (A2B2) |(B2d2) !tenuto!d4 !tenuto!d4 \"^gliss.\"(d2g2) |!tenuto!(g4 .g2.g2) (g2ag f2g2) |d6 B2 !tenuto!d4\n",
      "src": "W",
-     "note": "Music from \"Die zwei blauen Augen von meinem Schatz\", the last of Mahler's Songs of a Wayfarer. [W]"
+     "glow": [
+      [
+       336.0,
+       349.5
+      ]
+     ],
+     "note": "Music from \"Die zwei blauen Augen von meinem Schatz\", the last of Mahler's Songs of a Wayfarer. [W] The box is gold where the measured melody follows this contour, up to the slide to the high G. [M]"
     }
    ],
    "facts": [
@@ -1038,12 +2660,7 @@
     },
     {
      "tag": "M",
-     "text": "Measured from this recording by computer: the times come from matching the score data to the recording, or from finding where parts of the recording repeat. They can be off by a moment.",
-     "url": null
-    },
-    {
-     "tag": "S",
-     "text": "Read from the score data, the MIDI file listed under \"Recording and score\".",
+     "text": "Measured from this recording by computer: loudness, the notes that sound most, and passages that repeat. There is no score data for this piece, so these measurements can be off.",
      "url": null
     }
    ],
@@ -1053,6 +2670,66 @@
     "page": "https://archive.org/details/dso20120512"
    },
    "score": null,
+   "theory": [
+    {
+     "k": "Form",
+     "v": "A–B–A. The A section has two ideas: the round \"Bruder Martin\" in a minor key, then a second subject that sounds like a village band. The B section, in G major, uses music from Mahler's song \"Die zwei blauen Augen von meinem Schatz\". The varied A section brings the round back in E-flat minor, returns to D minor and combines the themes. [W] In this recording the B section starts at about 5:28 and the varied A section at 7:08. [M]"
+    },
+    {
+     "k": "Keys",
+     "v": "D minor, with a middle section in G major and a return of the round in E-flat minor, a half step above home. [W; M]"
+    },
+    {
+     "k": "Meter and tempo",
+     "v": "Feierlich und gemessen, ohne zu schleppen: \"solemnly and measured, without dragging\", in 4/4. [W; MF3] At the start of this recording the timpani play about 56 quarter notes per minute. [M] Later markings include \"Sehr einfach und schlicht wie eine Volksweise\", \"very simple and plain, like a folk tune\". [W]"
+    },
+    {
+     "k": "Texture",
+     "v": "A round is a canon: every voice plays the same tune, each starting later, and the tune is written so that its phrases fit together. The opening builds from one double bass to the entire orchestra, with an oboe counter-melody above. [W; MF3]"
+    },
+    {
+     "k": "Orchestration",
+     "v": "A solo double bass, muted strings and the bass tuba for the funeral round; oboes, clarinets, two trumpets, cymbal and bass drum for the \"small folk band\". The cymbal is attached to the bass drum, and one player strikes both. [W; BSO; MF3]"
+    },
+    {
+     "k": "Harmony to listen for",
+     "v": "The timpani's two notes, D and A, a fourth apart, recall the first movement's falling fourths; the round itself ends on A and D, and the movement ends with alternating fourths in the low strings. [W; BSO; MF3]"
+    },
+    {
+     "k": "Parody",
+     "v": "Mahler tells the players of the band music to play \"with parody\". [BSO] A street band inside a funeral march is a deliberate clash of moods."
+    }
+   ],
+   "form": [
+    {
+     "label": "Round",
+     "t": 1.7
+    },
+    {
+     "label": "Village band",
+     "t": 155.0
+    },
+    {
+     "label": "Round again",
+     "t": 274.0
+    },
+    {
+     "label": "G major song",
+     "t": 328.0
+    },
+    {
+     "label": "E-flat minor",
+     "t": 428.4
+    },
+    {
+     "label": "D minor",
+     "t": 507.5
+    },
+    {
+     "label": "Last round",
+     "t": 594.8
+    }
+   ],
    "dur": 623.47,
    "audio": "audio/mahler1-iii.mp3"
   },
@@ -1069,43 +2746,247 @@
    "events": [
     {
      "t": 0.0,
+     "kind": "section",
+     "ex": "chords",
      "title": "Chords in the winds",
-     "text": "A slow series of chords in the wind instruments opens the movement. The scholar Beckerman hears them as a musical \"Once upon a time\". [W]",
+     "text": "A slow series of chords in the wind instruments opens the movement. The scholar Michael Beckerman hears them as a musical \"Once upon a time\". [W] The first chord is E major, far from the home key, D-flat major. [S] Starting so far away makes the arrival of the home key, a few chords later, sound special."
+    },
+    {
+     "t": 18.2,
+     "kind": "lesson",
+     "title": "Arriving in D-flat major",
+     "text": "The chords swell to f, with a timpani roll, and settle on D-flat major. [S; MU] Then the strings enter on the same chord, ppp and con sordino: with mutes, small clamps that make the sound softer and less bright. [MU; S] The muted strings set the quiet, distant mood of the whole movement.",
      "ex": null
     },
     {
      "t": 35.3,
-     "title": "The English horn theme",
+     "kind": "section",
      "ex": "largo",
-     "text": "The solo English horn plays the main theme in D-flat major, over muted strings. [W]"
+     "title": "The English horn theme",
+     "text": "The solo English horn plays the main theme in D-flat major, over muted strings. [W] The English horn is a larger, lower member of the oboe family, with a dark, soft sound. Dvořák was said to have chosen it, instead of the clarinet, because it reminded him of the voice of Harry Burleigh, his African-American student, who sang spirituals to him. [W] That darker sound gives the theme a gentle, wistful character."
+    },
+    {
+     "t": 60.3,
+     "kind": "lesson",
+     "ex": "largo",
+     "title": "Question and answer",
+     "text": "The first phrase is played twice: the first time it stops on E-flat, which sounds open, like a question; the second time it ends on D-flat, the keynote, like an answer. [S] Now a new phrase starts higher, on B-flat, and a clarinet doubles it a tenth below. [S] The doubling makes the sound warmer, and the higher start gives the melody a lift."
+    },
+    {
+     "t": 84.3,
+     "kind": "lesson",
+     "ex": "penta",
+     "title": "Five notes only",
+     "text": "The first phrase returns, marked pp, then climbs to a high F and swells to f, with a bassoon an octave lower. [S; MU] These four bars use only five different notes: D-flat, E-flat, F, A-flat and B-flat. [S] A five-note scale with no half steps is called a pentatonic scale. Its open sound, common in folk songs around the world, makes the tune sound simple and easy to sing."
+    },
+    {
+     "t": 110.85,
+     "kind": "lesson",
+     "title": "An echo",
+     "text": "The English horn stops, and two clarinets, with the bassoons below, repeat the end of its phrase at the same pitch. [S] Then a flute plays a soft rising arpeggio, the notes of a chord played one at a time, marked pp. [S; MU] Echoes like these let the melody linger before the music moves on.",
+     "ex": null
+    },
+    {
+     "t": 143.5,
+     "kind": "lesson",
+     "title": "A short climax",
+     "text": "After rising wind chords and a crescendo, the trumpets, trombones and timpani join for one loud D-flat major chord, ff. [S; MU] Then the music drops back at once to pp. [MU] One brief loud moment makes the quiet that follows feel even deeper.",
+     "ex": null
+    },
+    {
+     "t": 171.1,
+     "kind": "lesson",
+     "title": "Strings alone",
+     "text": "Only the muted strings play now. The first violins repeat the same short phrase over and over, with the violas and cellos moving in parallel below them. [S] Bar 34 has only two beats instead of four, so the phrase is cut short. [S; MU] Repeating and shortening the phrase makes the music sound as if it is fading away.",
+     "ex": null
+    },
+    {
+     "t": 205.75,
+     "kind": "lesson",
+     "title": "The theme once more",
+     "text": "The English horn returns with the theme, p, and this time it grows to f within four bars. [S; MU] Hearing the theme again after the quiet strings brings back the calm of the opening. Dvořák's pupil William Arms Fisher later turned this theme into the song \"Goin' Home\" and wrote its words in 1922. [W; BSO]",
+     "ex": null
+    },
+    {
+     "t": 239.65,
+     "kind": "lesson",
+     "title": "A quiet close",
+     "text": "The first part of the movement ends softly in D-flat major, and the horns now play with mutes too (con sordini), so they blend into the hushed strings. [S; MU] In the New York Herald of 15 December 1893, Dvořák called this movement a sketch for a later work based on Longfellow's poem The Song of Hiawatha. He never wrote that work. [W; BSO]",
+     "ex": null
     },
     {
      "t": 270.5,
+     "kind": "section",
+     "ex": "csminor",
      "title": "The middle section",
-     "text": "The music turns to C-sharp minor. It leads to a funeral march over plucked double basses, then a scherzo-like passage that brings back this theme and themes from the first movement. [W; S]",
+     "text": "The music turns to C-sharp minor, and soon a funeral march over plucked double basses follows. [W; S] C-sharp is the same piano key as D-flat, so the keynote stays while the mood turns minor; Wikipedia calls the passage \"nostalgic and desolate\". [S; W] The flutes and oboes play a new tune together, pp, a little faster (Un poco più mosso). [S; MU]"
+    },
+    {
+     "t": 296.5,
+     "kind": "section",
+     "ex": "march",
+     "title": "The funeral march",
+     "text": "The double basses now play pizzicato (plucked) in steady eighth notes, pp, and the tempo slows a little (Poco meno mosso). [MU; S] Wikipedia describes a funeral march over these pizzicato steps. [W] The even bass steps sound like a slow procession, while the clarinet sings above them."
+    },
+    {
+     "t": 323.3,
+     "kind": "lesson",
+     "title": "Three layers",
+     "text": "Listen for three layers: the plucked basses at the bottom; the first violins in the middle, quickly flickering between two notes; and the flutes and oboes, now playing the melody in pairs of notes a third apart. [S] The flickering violins add a quiet tension under the calm melody. Dvořák wrote this symphony in 1893 in New York, where he directed the National Conservatory of Music of America. [W; BSO]",
+     "ex": null
+    },
+    {
+     "t": 350.5,
+     "kind": "lesson",
+     "title": "The tune in the violins",
+     "text": "The tempo picks up (Poco più mosso), and the first violins take the C-sharp minor tune, pp. [MU; S] Above them, the flutes and oboes climb in longer notes, and the edition marks crescendos toward f. [S; MU] Moving faster and climbing at the same time makes the music feel more urgent.",
+     "ex": null
+    },
+    {
+     "t": 373.7,
+     "kind": "lesson",
+     "title": "A sudden peak",
+     "text": "The violins and violas reach ff, and the first violins fall by half steps, a chromatic line. [S; MU] After that only the strings are left, fading to pp. [S; MU] Falling right after the peak keeps the outburst brief, so the quiet that follows feels even emptier.",
+     "ex": null
+    },
+    {
+     "t": 403.0,
+     "kind": "lesson",
+     "ex": "march",
+     "title": "The march returns",
+     "text": "The tempo eases (Meno), and the march melody returns, now in the first violins, over a walking line in the cellos; the second violins pluck their notes. [MU; S] The melody is the one the clarinet played in bar 54, an octave lower. [S] Bringing back the march holds the middle section together, so you know where you are."
+    },
+    {
+     "t": 434.7,
+     "kind": "lesson",
+     "title": "Winding down",
+     "text": "The march melody rises once more, then calms down to pp. [S; MU] From bar 87 the first violins quietly repeat the triplet figure of the C-sharp minor tune, low in their range. [S] Short reminders like this tie the middle section together before something new begins.",
+     "ex": null
+    },
+    {
+     "t": 465.7,
+     "kind": "lesson",
+     "title": "A brighter sound",
+     "text": "The music is now in C-sharp major, and the woodwinds trade trills and quick runs, p. [S; MU] A trill is a fast alternation of two neighboring notes. After the dark march, these light, fluttering figures brighten the music at once.",
+     "ex": null
+    },
+    {
+     "t": 492.0,
+     "kind": "section",
+     "title": "The climax",
+     "text": "The whole orchestra arrives at a ff climax on an A major chord, and the horns take off their mutes (senza sordini). [S; MU] Wikipedia describes a scherzo-like passage after the funeral march that brings back the English horn theme and the first movement's main and closing themes. [W] Listen for the trombones, which climb the notes of the A major chord in a dotted rhythm. [S] The outburst fades as quickly as it came.",
      "ex": null
     },
     {
      "t": 517.9,
+     "kind": "section",
+     "ex": "largo",
      "title": "The theme returns",
-     "text": "Back in D-flat major, the main theme returns softly, and the opening chords close the movement. [W; S]",
+     "text": "Back in D-flat major, the main theme returns softly, and the opening chords close the movement. [W; S] The edition marks \"Meno mosso, Tempo I\": back to the first tempo. [MU] The English horn plays the theme as before, but the edition writes \"4 violins\", \"4 violas\" and \"4 cellos\" in the string parts, so the sound is smaller and more intimate. [S; MU]"
+    },
+    {
+     "t": 543.1,
+     "kind": "lesson",
+     "title": "Fewer and fewer players",
+     "text": "The violins take the theme's second phrase, and the strings shrink again: two first violins and two violas, all four muted, with two cellos and two basses. [MU; S] In bars 107 to 109 the melody stops three times on a fermata, a pause of free length. [MU; S] The thinning sound and the pauses make the theme sound hesitant and fragile, as if it is running out of strength.",
+     "ex": null
+    },
+    {
+     "t": 575.4,
+     "kind": "lesson",
+     "ex": "trio",
+     "title": "Three soloists",
+     "text": "Now only three players remain: one violin, one viola and one cello, pp. [MU] The violin plays the opening of the theme, and the cello moves in harmony below it. [S] The most famous tune of the movement, played by three soloists, sounds private and fragile."
+    },
+    {
+     "t": 595.5,
+     "kind": "lesson",
+     "title": "One last swell",
+     "text": "All the strings are back (tutti) and swell to f; now the oboes and then the first violins climb in arpeggios to a high D-flat. [MU; S] This last rise gives the movement a final moment of warmth before it fades.",
+     "ex": null
+    },
+    {
+     "t": 621.0,
+     "kind": "lesson",
+     "title": "Sinking to silence",
+     "text": "The first violins sink slowly from high to low, and by bar 118 they play alone. [S] The edition marks ppp and rit., gradually slower, in bar 119. [MU] A single line sinking away prepares you for the closing chords.",
+     "ex": null
+    },
+    {
+     "t": 641.85,
+     "kind": "section",
+     "title": "The opening chords return",
+     "text": "Chords like those of the opening return in the bassoons, horns, trombones and tuba, marked pp and a tempo. [W; S; MU] They move from D-flat major to chords outside the key, such as G major and B-flat major, and back to D-flat major. [S] Ending with the sound that began the movement makes the Largo feel complete.",
+     "ex": null
+    },
+    {
+     "t": 668.2,
+     "kind": "lesson",
+     "title": "The last chord",
+     "text": "The winds hold a D-flat major chord while the violins rise in a soft arpeggio to a very high D-flat; then the tempo slows to Molto Adagio. [S; MU] The last chord belongs to the double basses alone, divided into four notes of the D-flat major chord, so the movement ends on a low, dark sound. [S; MU] At the premiere, in Carnegie Hall on 16 December 1893, the audience applauded after every movement, and Dvořák stood up to bow. [W; BSO]",
      "ex": null
     }
    ],
    "excerpts": [
+    {
+     "id": "chords",
+     "title": "Bars 1–2: the opening chords",
+     "abc": "X:1\nM:C\nL:1/32\n%%score {1 2}\nK:Db\nV:1 clef=bass\n[=E,^G,=B,]16 [=D,F,_B,]16 | [=E,^G,=B,]16 [D,F,A,D]16 |\nV:2 clef=bass\n[=E,,=B,,^G,]16 [=D,,_B,,F,]16 | [=E,,=B,,^G,]16 [D,,A,,D,F,]16 |",
+     "anchor": 1,
+     "src": "S",
+     "note": "Top: clarinets, horns and trumpets. Bottom: bassoons, trombones and tuba. Bar 1: E major, then B-flat major; bar 2: E major, then D-flat major. [S] The edition marks the brass and bassoons ppp and the clarinets pp. [MU]"
+    },
     {
      "id": "largo",
      "title": "The English horn theme",
      "abc": "X:1\nM:4/4\nL:1/16\nQ:\"Largo\" \nK:Ab\n\"^Solo.\"!p!(c3e e4 c3B A4) |(B3c e3c B8) |(c3e e4 c3B A4) |(B2c2 B3A A8) |!p!(f3a a4) (g2e2 f4) |(f2a2 g2e2 f8) |(f3a a4) (g2e2 f4) |(f2a2 g2e2 f8) |!pp!(c3e e4 c3B A4) |(B3c e3c B8) |(c3e e4 a3b c'4) |!f!(b3a b2f2 a8) |\n",
      "anchor": 7,
      "src": "WF",
+     "glow": [
+      [
+       517.9,
+       562.5
+      ]
+     ],
      "note": "Printed as the English horn player reads it. The instrument sounds a fifth lower, in D-flat major. [WF; S]"
+    },
+    {
+     "id": "penta",
+     "title": "Bars 15–18: five notes only",
+     "abc": "X:1\nM:C\nL:1/32\n%%score {1 2}\nK:Db\nV:1 clef=treble name=\"English horn\"\n!pp!F6 A2 A8 F4 E4 D8 | E6 F2 A6 F2 E16 | F6 A2 A8 d6 e2 f8 | !f!e6 d2 e4 B4 d16 |\nV:2 clef=bass name=\"Bassoon\"\nz32 | z32 | !p!F,6 A,2 A,8 D6 E2 F8 | E6 D2 E4 B,4 D16 |",
+     "anchor": 15,
+     "src": "S",
+     "note": "At the pitch you hear. The tune uses only D-flat, E-flat, F, A-flat and B-flat. In bars 17 and 18 the bassoon doubles it an octave lower. [S] Dynamics from the edition. [MU]"
+    },
+    {
+     "id": "csminor",
+     "title": "Bars 46–49: the C-sharp minor tune",
+     "abc": "X:1\nM:C\nL:1/32\nK:C#m\nV:1 clef=treble name=\"Flutes, oboes\"\n!pp!(3:2:3e4d4c4 c12 e4 d4 c4 | (3:2:3e4d4c4 c12 e4 d4 c4 | (3:2:3B4G4B4 !f!c8 A2 c2 B2 A2 B8 | G8 (3:2:3B4G4B4 !p!c16 |",
+     "anchor": 46,
+     "src": "S",
+     "note": "Flutes and oboes play this in unison. Each bar starts with a triplet: three notes in the time of two. [S] The edition marks pp, then f in bar 48 and p in bar 49. [MU]"
+    },
+    {
+     "id": "march",
+     "title": "Bars 54–57: the funeral march",
+     "abc": "X:1\nM:C\nL:1/32\n%%score {1 2}\nK:C#m\nV:1 clef=treble name=\"Clarinet\"\n!pp!c16 d8 e8 | g8 f16 a8- | a8 g12 f8 e4 | e8 d8 f8 e4 d4 |\nV:2 clef=bass name=\"Basses\"\n\"^pizz.\"!pp!C,,4 E,,4 G,,4 C,,4 F,,4 A,,4 G,,4 C,,4 | F,,4 A,,4 =D,4 E,4 F,4 D,4 C,4 ^B,,4 | C,4 D,4 E,4 ^A,,4 ^B,,4 G,,4 C,4 =A,,4 | F,,4 G,,4 A,,4 F,,4 D,,4 F,,4 G,,4 G,,,4 |",
+     "anchor": 54,
+     "src": "S",
+     "note": "Top: the first clarinet's melody, at the pitch you hear. Bottom: the plucked double basses, also at the pitch you hear (their part is printed an octave higher). [S; MU]"
+    },
+    {
+     "id": "trio",
+     "title": "Bars 110–111: three soloists",
+     "abc": "X:1\nM:C\nL:1/32\n%%score {1 2 3}\nK:Db\nV:1 clef=treble name=\"Violin\"\n!pp!F6 A2 A8 F6 E2 D8 | E6 F2 A6 F2 E8 =E8 |\nV:2 clef=alto name=\"Viola\"\n!pp!D,32- | D,32 |\nV:3 clef=bass name=\"Cello\"\n!pp!D6 F2 F8 D6 A,2 F,8 | A,6 D2 E6 D2 C8 B,4 =A,4 |",
+     "anchor": 110,
+     "src": "S",
+     "note": "The edition marks these bars \"1 violin\", \"1 viola\" and \"1 cello\", pp. [MU] The violin plays the opening of the theme; the cello moves in harmony below it, and the viola holds D-flat. [S]"
     }
    ],
    "facts": [
     {
      "k": "Written",
-     "v": "1893, in New York, where Dvořák directed the National Conservatory of Music of America. The finished score is dated May 24, 1893. [W; BSO]"
+     "v": "1893, in New York, where Dvořák directed the National Conservatory of Music of America. The finished score is dated 24 May 1893. [W; BSO]"
     },
     {
      "k": "First performed",
@@ -1144,13 +3025,13 @@
      "url": "https://fr.wikipedia.org/w/index.php?title=Symphonie_no_9_de_Dvo%C5%99%C3%A1k&oldid=240870358"
     },
     {
-     "tag": "M",
-     "text": "Measured from this recording by computer: the times come from matching the score data to the recording, or from finding where parts of the recording repeat. They can be off by a moment.",
-     "url": null
+     "tag": "MU",
+     "text": "Mutopia Project, \"Symphony No. 9 in E minor\" (\"From the New World\"), from the N. Simrock edition of 1894; LilyPond source, CC BY-SA 3.0. The markings quoted here (ppp, con sordino, Poco più mosso and so on) come from this edition.",
+     "url": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1793"
     },
     {
      "tag": "S",
-     "text": "Read from the score data, the MIDI file listed under \"Recording and score\".",
+     "text": "Read from the score data: the MIDI file under \"Score data for the moving score\" below.",
      "url": null
     }
    ],
@@ -1163,6 +3044,62 @@
     "text": "Mutopia Project, \"Symphony No. 9 in E minor\" (N. Simrock, 1894), MIDI file, CC BY-SA 3.0. The moving score is adapted from it under the same license.",
     "page": "https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=1793"
    },
+   "theory": [
+    {
+     "k": "Form",
+     "v": "Ternary form, A–B–A. A: wind chords, then the English horn theme in D-flat major. B: a middle section in C-sharp minor with a funeral march and a louder, scherzo-like passage. A: the theme and the opening chords return. [W] The movement is 127 bars long. [W]"
+    },
+    {
+     "k": "Keys",
+     "v": "D-flat major, with five flats. The middle section is in C-sharp minor; C-sharp is the same piano key as D-flat, so the keynote stays while the mood darkens. [W; S] The opening chords pass through chords outside D-flat major, such as E major and A major, and the closing chords through G major and B-flat major. [S]"
+    },
+    {
+     "k": "Meter and tempo",
+     "v": "Largo, \"broad\", in 4/4, with one bar of 2/4 (bar 34). [S; MU] The middle section speeds up and slows down several times (Un poco più mosso, Poco meno mosso, Poco più mosso, Meno), then \"Meno mosso, Tempo I\" brings back the first tempo, and the last bars are Molto Adagio. [MU]"
+    },
+    {
+     "k": "Melody",
+     "v": "The English horn theme moves by steps and small leaps, with a gentle dotted rhythm: a long note, then a short one. Its first phrase ends open, on E-flat, and its repeat ends closed, on D-flat, the keynote. [S] Bars 15–18 use only the five notes of a pentatonic scale. [S]"
+    },
+    {
+     "k": "Orchestration",
+     "v": "Flutes, oboes and English horn, clarinets, bassoons, horns, trumpets, trombones, tuba (in this movement only), timpani and strings. [W] The strings start with mutes, and near the end the edition reduces some string parts to four players, then two, then a single player. [MU]"
+    },
+    {
+     "k": "Dynamics",
+     "v": "Mostly soft: the strings enter ppp, and the English horn's theme is marked p and pp. [MU] Only three moments reach ff: the D-flat major chord in bar 25, the strings in bar 71 and the climax in bars 96 and 97. [MU] Because loud moments are rare, each one makes a strong effect."
+    }
+   ],
+   "form": [
+    {
+     "label": "Introduction",
+     "t": 0.0
+    },
+    {
+     "label": "Main theme",
+     "t": 35.3
+    },
+    {
+     "label": "Middle section",
+     "t": 270.5
+    },
+    {
+     "label": "Funeral march",
+     "t": 296.5
+    },
+    {
+     "label": "Climax",
+     "t": 492.0
+    },
+    {
+     "label": "Return",
+     "t": 517.9
+    },
+    {
+     "label": "Closing chords",
+     "t": 641.85
+    }
+   ],
    "dur": 694.5,
    "audio": "audio/dvorak9-ii.mp3"
   },
@@ -1174,21 +3111,156 @@
    "part": "IV. Adagietto",
    "short": "Symphony No. 5: Adagietto",
    "marking": "Sehr langsam (\"very slow\") · F major · strings and harp",
-   "roll": false,
+   "roll": true,
    "instruments": "Only the strings and a solo harp. [W] The harp works like a continuo; it is silent in the middle part and returns after the climax. [MFA]",
    "intro": "\"Adagietto\" means \"little Adagio\". [HB] The Mahler Foundation describes it in three parts. [MFA] This performance takes about 10 minutes; Mahler and Mengelberg played it in about 7. [M; W]",
    "events": [
     {
      "t": 6.9,
-     "title": "Harp and strings",
+     "kind": "section",
      "ex": "ad1",
-     "text": "The first theme, shown here. [W] Other markings in the score ask for the music to be \"soulful\" and played \"with the most heartfelt sentiment\". [HB]"
+     "title": "Out of silence",
+     "text": "Soft, sustained string notes and \"bits of harp sound\" emerge \"from the silence\", as the Los Angeles Philharmonic's note puts it: only the strings and a harp play in this movement. [HB; W] At first you hear only A and C, held by the violas under harp arpeggios (chords played one note at a time), and the bass reaches F, the home note, only at about 0:18. [S; M] The note calls the movement \"an island of calm in the seething tumult of the Fifth Symphony\": after the earlier movements, the soft, spare sound invites you to listen closely. [HB]"
+    },
+    {
+     "t": 34.35,
+     "kind": "lesson",
+     "ex": "m5-bass",
+     "title": "A song without words",
+     "text": "The theme rises by step, C, D, E, and reaches F only after a long E; the Mahler Foundation's guide hears \"three notes rising stepwise in the manner of the motive of longing\". [W; S; MFL] Since 0:26 the bass has been sinking by half steps, and the chords borrow A-flat, D-flat, E-flat and G-flat, notes from outside F major that cast a brief shadow before an F major chord returns at 0:58. [S] Mahler marks the movement seelenvoll (\"soulful\") and mit innigster Empfindung (\"with the most heartfelt sentiment\"); the guide cites Donald Mitchell, who hears it as an orchestral song without words. [HB; MFL]"
+    },
+    {
+     "t": 70.5,
+     "kind": "lesson",
+     "ex": "m5-cello",
+     "title": "The cellos take the theme",
+     "text": "Now the cellos play the theme, a little louder than the first time, with the same notes but each one twice as long; repeating a theme in longer notes is called augmentation. [S; M; MFL] The low, slower version sounds warmer. The Los Angeles Philharmonic's note glosses \"Adagietto\" as \"little Adagio\", and the Mahler Foundation's guide suggests that the name refers to the movement's short length, because Mahler's tempo marking is Sehr langsam, \"very slowly\". [HB; MFL; W]"
+    },
+    {
+     "t": 92.8,
+     "kind": "lesson",
+     "title": "A swell toward A minor",
+     "text": "The music swells to its loudest point so far at about 1:40. [M] Under it, diminished seventh chords and an E7 chord, the dominant seventh of A minor, steer the harmony toward A minor, a key close to F major, which arrives at 2:03. [S] A swell over a turn to minor adds urgency to the tender theme. The symphony begins in C-sharp minor and ends in D major, and Mahler objected to calling it a symphony in C-sharp minor. [W]",
+     "ex": null
+    },
+    {
+     "t": 120.5,
+     "kind": "lesson",
+     "title": "A pause",
+     "text": "At about 2:01 the music fades into near silence for about three seconds; the score has no rest here, so the pause is the performers' choice. [M; S] Then a low A in the basses brings the A minor chord, and the cellos add a figure that rises from A to C: \"After an incomplete cadence, cellos add a curiously clipped dotted rhythm on a rising third\", in the words of the Mahler Foundation's guide. [S; MFL] Mahler wrote the symphony in the summers of 1901 and 1902, mostly at his holiday cottage at Maiernigg. [W; HB]",
+     "ex": null
+    },
+    {
+     "t": 147.4,
+     "kind": "lesson",
+     "title": "A love letter",
+     "text": "The first violins come back quietly over a few low harp notes, and this music returns almost unchanged at 8:32. [S; M] The Adagietto is said to be Mahler's love song to his wife, Alma; according to a letter Alma wrote to the conductor Willem Mengelberg, Mahler left a short poem with it that begins \"Wie ich Dich liebe, Du meine Sonne\", meaning: how I love you, you my sun. [W; MFA] The Mahler Foundation's guide notes that Henry-Louis de La Grange questioned the story, because Alma never mentioned it in her writings on Mahler. [MFL]",
+     "ex": null
+    },
+    {
+     "t": 174.0,
+     "kind": "lesson",
+     "title": "The first climax",
+     "text": "The violins, in unison, climb in leaps that grow wider each time, while the bass rises by half steps and the bars get shorter, \"as the tempo presses forward to a climax\", in the words of the Mahler Foundation's guide. [S; M; MFL] At 3:10, at the end of the loudest passage of the first part, they make \"a sudden octave leap to a sustained F major chord\", with a high A on top. [MFL; S; M] The chord has C in the bass, so it is not yet at rest; it moves to C7 at 3:19 and settles on F major at about 3:28. [S] The long climb raises your expectation, so the arrival feels like a release.",
+     "ex": null
+    },
+    {
+     "t": 213.4,
+     "kind": "lesson",
+     "title": "Calm, and the question of tempo",
+     "text": "The music falls back to a soft F major, and at the end of the first part the harp repeats its opening arpeggios note for note: the guide describes the close \"against the same harp arpeggios with which the movement began\". [S; M; MFL] Performances differ widely: Mengelberg's 1926 recording takes 7 minutes 4 seconds and Bernard Haitink's 1988 recording 13 minutes 55 seconds; this one takes about 10 minutes. [W; M] The Mahler Foundation's guide warns that at an \"excruciatingly slow pace\" the movement \"can sound like a dirge\". [MFL]",
+     "ex": null
+    },
+    {
+     "t": 243.0,
+     "kind": "section",
+     "ex": "ad2",
+     "title": "The middle part",
+     "text": "A new theme enters strongly: the Mahler Foundation's guide calls it \"a new, more assertive theme in the first violins\", played in \"a more fleeting tempo\". [MFL; M] It soon settles in C minor, and the harp, which played through most of the first part, plays only a few notes here before it falls silent at 4:39. [S; MFA] After the tender first part, the stronger theme and quicker pulse bring restlessness and longing."
+    },
+    {
+     "t": 276.75,
+     "kind": "lesson",
+     "title": "Toward G-flat major",
+     "text": "After the middle part's loudest moment, the bass moves up a half step, from F to G-flat; the Mahler Foundation's guide says the climax \"resolves to G flat\", and the music moves into that key. [S; M; MFL] G-flat major lies a half step above F major and shares only two of its seven notes, F and B-flat, so the move takes you far from home. [S] Then the music drops suddenly to a hush. [M]",
+     "ex": null
+    },
+    {
+     "t": 302.2,
+     "kind": "lesson",
+     "title": "A dreamy passage",
+     "text": "For about half a minute the cellos have held a low D-flat, the dominant of G-flat major, under soft changing chords; a bass note held like this is called a pedal point. [S] The Mahler Foundation's guide says the music becomes \"more sentimental and dreamy\" here, and that Mahler builds the subordinate theme of the Finale from this tender passage. [MFL] This quiet moment therefore returns, in a new form, in the next movement.",
+     "ex": null
+    },
+    {
+     "t": 330.6,
+     "kind": "lesson",
+     "title": "A bright swell",
+     "text": "The music swells again, and at 5:35 the first violins reach the highest note of the movement, almost three octaves above middle C. [S; M] Waves of rising and falling volume give the middle part its restless, searching feeling. Luchino Visconti's 1971 film Death in Venice made the Adagietto widely known; Wikipedia says it may be Mahler's most famous composition and his most often performed work. [W; MFA]",
+     "ex": null
+    },
+    {
+     "t": 365.15,
+     "kind": "lesson",
+     "title": "Waiting on A",
+     "text": "At 5:50 the music turned from flats to sharps, toward E major, which the Mahler Foundation's guide calls Mahler's \"heavenly key\", \"on its way to D major\". [S; MFL] Now the double basses hold a low A for most of a minute, under chords that point to D major; A is the dominant of D, but the music never settles in D major. [S] Changing key this often, and then waiting, keeps you unsure where the music is going.",
+     "ex": null
+    },
+    {
+     "t": 397.6,
+     "kind": "lesson",
+     "title": "The slide home",
+     "text": "The violins rise slowly toward a high D; the guide notes that the music \"climbs to a high D\". [S; MFL] At 6:57 the first violins slide down from that D through more than two octaves, joined by the violas, and the harp, silent since 4:39, comes back. [S; MFA] The slide lands on C, the dominant of F major, so you arrive at the door of the home key.",
+     "ex": null
     },
     {
      "t": 422.1,
-     "title": "The opening returns",
-     "text": "The opening music comes back. [M] Listen for the harp again. [MFA]",
+     "kind": "section",
+     "ex": "m5-return",
+     "title": "The first theme returns",
+     "text": "The first part returns in F major with the harp arpeggios, and at 7:05 the second violins play the theme in long notes, as the cellos did at 1:10. [S; M] The Mahler Foundation's guide says the theme is played \"softly and more broadly by the second violins\". [MFL] After the journey through distant keys, the familiar theme feels like coming home: this is the last part of the A–B–A plan."
+    },
+    {
+     "t": 456.0,
+     "kind": "lesson",
+     "title": "The first part, retold",
+     "text": "The sinking bass and the borrowed notes of 0:34 come back, close to the first time but not the same. [S] Hearing the first part again in order gives the movement balance, and the shadows you know now sound like memories. The Adagietto is often played at times of mourning: Leonard Bernstein conducted it at the funeral Mass for Robert F. Kennedy in New York on 8 June 1968, and Wikipedia notes its use after the September 11 attacks. [W]",
      "ex": null
+    },
+    {
+     "t": 481.1,
+     "kind": "lesson",
+     "title": "Stronger than before",
+     "text": "At 8:01 the music almost stops, then swells, much louder than at the same point in the first part. [M] Then only the note C sounds: the Mahler Foundation's guide describes how \"sustained C’s appear in overlapping entrances that rise through the string ensemble\", from the cellos up to the first violins. [S; MFL] Familiar music that comes back stronger feels like a memory that has grown more intense.",
+     "ex": null
+    },
+    {
+     "t": 512.6,
+     "kind": "lesson",
+     "title": "Familiar music",
+     "text": "The violins' falling figure from 2:27 returns almost note for note. [S] The return of passages you know tells you that the end is near. The Adagietto is often played on its own: its first performance in Britain, as a separate piece, was at a Proms concert in London on 31 August 1909, conducted by Henry Wood. [W; HB]",
+     "ex": null
+    },
+    {
+     "t": 544.0,
+     "kind": "section",
+     "ex": "m5-peak",
+     "title": "The final climb",
+     "text": "The violins climb in widening leaps, as they did at 2:54, but this time they go further: at 9:19 they leap to a high A, an octave above the A of the first climax. [S] The Mahler Foundation's guide describes them holding it on a crescendo \"using as much of the bow as possible\", while the bass climbs B-flat, B, C underneath. [MFL; S] Because you have heard this climb before, you can sense where it is going, and the final rise feels even stronger."
+    },
+    {
+     "t": 570.8,
+     "kind": "lesson",
+     "title": "The peak",
+     "text": "The loudest moment of this recording comes at about 9:35. [M] The Mahler Foundation's movement page says that \"the yearning tune reaches its highest emotion\", and the Los Angeles Philharmonic's note describes the melodies rising gradually to a soaring climax. [MFA; HB] A high, loud climax just before the end makes the quiet close that follows feel like a release.",
+     "ex": null
+    },
+    {
+     "t": 598.8,
+     "kind": "lesson",
+     "ex": "m5-end",
+     "title": "Fading away",
+     "text": "The first violins hold a low B-flat \"as if in desperation\", in the words of the Mahler Foundation's guide, even after the bass reaches F. [S; MFL] A note held over into the next chord like this is called a suspension; at about 10:05 it falls to A, and the F major chord fades away. [S; M] The guide observes: \"Long suspensions create the illusion of timelessness\". [MFL] Mahler reuses the Adagietto's themes in the Finale, which follows. [W]"
     }
    ],
    "excerpts": [
@@ -1196,27 +3268,57 @@
      "id": "ad1",
      "title": "The first theme",
      "abc": "X:1\nM:4/4\nL:1/16\nK:F\n!pp!!tenuto!(C2 !tenuto!D2!tenuto!E2) |!pp!(E4 F6) (F2 B2A2) |(A4 G6)\n",
-     "glow": [
-      [
-       6.9,
-       21.7
-      ],
-      [
-       69.8,
-       82.7
-      ],
-      [
-       422.1,
-       436.6
-      ]
-     ],
-     "src": "W"
+     "src": "W",
+     "anchor": 2,
+     "note": "The first violins introduce this theme over sustained strings and harp. [MFL; HB] It starts at 0:13; later the cellos (1:10) and the second violins (7:05) play it in notes twice as long. [S; M]"
+    },
+    {
+     "id": "m5-bass",
+     "title": "Bars 4–8: the sinking bass",
+     "abc": "X:1\nM:4/4\nL:1/32\n%%score {1 2}\nK:F\nV:1 clef=treble name=\"Violin I\"\nA8 G12 G4A4B4 | c12 c4 d12 c4 | c8 =B12 _B4d4B4 | B8 A12 c4B4_G4 | _G4=G4 B12 A4G4F4 |\nV:2 clef=bass name=\"Low strings\"\nC,,8 z16 B,,,8 | A,,,8 z8 _A,,,8 z8 | G,,,8 z24 | _G,,8 z16 D,,8 | G,,8 z4 E,,4 F,,8 A,,8 |",
+     "anchor": 4,
+     "src": "S",
+     "note": "Top: the first violins continue the theme. Bottom: the lowest string part, double basses and then cellos, sinks by half steps: C, B-flat, A, A-flat, G, G-flat (bar 7 is an octave higher because the cellos take over), then D, G, E, F (shown at sounding pitch). [S] Made by computer from the score data, so it is a study copy, not a printed edition."
+    },
+    {
+     "id": "m5-cello",
+     "title": "Bars 10–13: the theme in the cellos",
+     "abc": "X:1\nM:4/4\nL:1/32\nK:F\nV:1 clef=treble name=\"Cellos\"\nz8 C8 D8 E8 | E16 F16- | F8 F8 B8 A8 | A16 _A16 |",
+     "anchor": 10,
+     "src": "S",
+     "note": "The same notes as the violins' theme, C, D, E, then F, in notes twice as long. Shown in the treble clef, where these high cello notes are easier to read. [S] Made by computer from the score data, so it is a study copy, not a printed edition."
     },
     {
      "id": "ad2",
      "title": "The second theme",
      "abc": "X:1\nM:4/4\nL:1/16\nK:F\n!f!(C2 |D2F2) (F8 _E2)D2 |{/_A,}(D4 F8 {GF}_E2D2) |{/G}(F4 _E4)\n",
-     "src": "W"
+     "src": "W",
+     "anchor": 38,
+     "note": "The middle part's new theme, which the Mahler Foundation's guide calls \"more assertive\", in the first violins. [MFL] It starts at 4:03. [M]"
+    },
+    {
+     "id": "m5-return",
+     "title": "Bars 73–76: the theme returns",
+     "abc": "X:1\nM:4/4\nL:1/32\nK:F\nV:1 clef=treble name=\"Violin II\"\nz8 C8 D8 E8 | E16 F16- | F8 F8 G8 A8 | A16 G16 |",
+     "anchor": 73,
+     "src": "S",
+     "note": "The second violins play the theme in long notes, as the cellos did in bars 10–13; from bar 75 the line changes (G instead of B-flat). [S] Made by computer from the score data, so it is a study copy, not a printed edition."
+    },
+    {
+     "id": "m5-peak",
+     "title": "Bars 93–95: the high A",
+     "abc": "X:1\nM:4/4\nL:1/32\n%%score {1 2}\nK:F\nV:1 clef=treble name=\"Violin I\"\nB4A4{A}g4f4 _d4A4G4F4 | {A}a'32- | a'8 f'8 c'8 a8 |\nV:2 clef=bass name=\"Double basses\"\nA,,16 B,,16 | B,,16 =B,,16 | C,24 D,8 |",
+     "anchor": 93,
+     "src": "S",
+     "note": "Top: the first violins leap to a high A in bar 94 and hold it, then fall through an F major chord. Bottom: the double basses climb B-flat, B, C, D (shown at sounding pitch). [S] Made by computer from the score data, so it is a study copy, not a printed edition."
+    },
+    {
+     "id": "m5-end",
+     "title": "Bars 99–103: the last held note",
+     "abc": "X:1\nM:4/4\nL:1/32\n%%score {1 2}\nK:F\nV:1 clef=treble name=\"Violin I\"\nF8 C16 B,8 | B,32- | B,32 | A,32- | A,32 |\nV:2 clef=bass name=\"Double basses\"\nA,,,16 G,,,16 | G,,,32 | F,,,32- | F,,,32- | F,,,32 |",
+     "anchor": 99,
+     "src": "S",
+     "note": "Top: the first violins hold a low B-flat for more than two bars while the bass moves G to F, and then fall to A. Bottom: the double basses, shown at sounding pitch. [S] Made by computer from the score data, so it is a study copy, not a printed edition."
     }
    ],
    "facts": [
@@ -1258,8 +3360,18 @@
      "url": "https://www.mahlerfoundation.org/?p=410"
     },
     {
+     "tag": "MFL",
+     "text": "Lew Smoley, \"Listening Guide – Movement 4: Adagietto. Sehr langsam\", Mahler Foundation",
+     "url": "https://www.mahlerfoundation.org/?p=24722"
+    },
+    {
      "tag": "M",
      "text": "Measured from this recording by computer: the times come from matching the score data to the recording, or from finding where parts of the recording repeat. They can be off by a moment.",
+     "url": null
+    },
+    {
+     "tag": "S",
+     "text": "Read from the score data: the MIDI file under \"Score data for the moving score\" below.",
      "url": null
     }
    ],
@@ -1268,7 +3380,66 @@
     "license": "CC0 (public domain)",
     "page": "https://commons.wikimedia.org/wiki/File:Mahler_Symphony_No._5,_IV._Adagietto.ogg"
    },
-   "score": null,
+   "score": {
+    "text": "PDMX dataset (Zenodo record 15571083, CC BY 4.0): \"Adagietto from Mahler's 5th Symphony\", a MuseScore community score marked CC0 (PDMX file mid/6/41/QmNRe4STCYez6y1FiZMQtxJFMnjw7GVJSQ1VTSAGX29zDc.mid).",
+    "page": "https://zenodo.org/records/15571083"
+   },
+   "theory": [
+    {
+     "k": "Form",
+     "v": "Three parts, A–B–A: a first part built on the main theme, a middle part with a new theme and distant keys, and a return of the first part in the home key. [MFL; MFA] In this recording the middle part starts at about 4:03 and the return at about 7:02. [M]"
+    },
+    {
+     "k": "Keys",
+     "v": "F major. The first part leans toward A minor at 2:03; the middle part turns to C minor, moves to G-flat major, then passes through E major on its way to D major before the return to F major. [S; MFL] G-flat major lies a half step above F major and shares only two of its seven notes, F and B-flat, so the move takes you far from home. [S]"
+    },
+    {
+     "k": "Tempo",
+     "v": "Mahler's marking is Sehr langsam, \"very slowly\". [W] The Los Angeles Philharmonic's note glosses \"Adagietto\" as \"little Adagio\", and the Mahler Foundation's guide suggests that the title refers to the movement's short length. [HB; MFL] Timings range from about 7 minutes (Mahler and Mengelberg) to nearly 12 minutes or longer; this recording takes about 10 minutes. [W; M]"
+    },
+    {
+     "k": "Orchestration",
+     "v": "Only the strings and a solo harp. [W] The Mahler Foundation compares the harp to a basso continuo, a bass part that supports the harmony throughout. [MFA] In the score the harp plays only a few notes in the middle part and is silent from 4:39 to 6:57. [S]"
+    },
+    {
+     "k": "Melody and harmony",
+     "v": "The first theme rises by step, C, D, E, and reaches F, the home note, after a long E; the middle part's theme circles around F, E-flat and D. [W] Under the first phrases the bass sinks by half steps, and notes from outside the key, A-flat, D-flat, E-flat and G-flat, darken the harmony for a moment. [S] Twice the theme comes back in notes twice as long, a technique called augmentation: in the cellos at 1:10 and in the second violins at 7:05. [S] The Los Angeles Philharmonic's note hears \"a bittersweet intensity\" in the melodies. [HB]"
+    },
+    {
+     "k": "Dynamics and markings",
+     "v": "The movement begins very softly (pp), and Mahler marks it espressivo, seelenvoll (\"soulful\") and mit innigster Empfindung (\"with the most heartfelt sentiment\"). [W; HB] It builds to a climax at the end of the first part and to a larger one near the end; in this recording the second, at about 9:35, is the loudest moment. [M]"
+    }
+   ],
+   "form": [
+    {
+     "label": "First part",
+     "t": 6.9
+    },
+    {
+     "label": "First climax",
+     "t": 190.7
+    },
+    {
+     "label": "Middle part",
+     "t": 243.0
+    },
+    {
+     "label": "Distant keys",
+     "t": 276.75
+    },
+    {
+     "label": "Return",
+     "t": 422.1
+    },
+    {
+     "label": "Final climb",
+     "t": 544.0
+    },
+    {
+     "label": "Fade",
+     "t": 598.8
+    }
+   ],
    "dur": 621.29,
    "audio": "audio/mahler5-iv.mp3"
   }

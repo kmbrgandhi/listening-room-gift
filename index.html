@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
+<meta charset="utf-8"><link rel="icon" href="data:,">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Listening room</title>
 <meta name="claude:search" content="A guided listening app for ten classical pieces, from Bach to Mahler. Pick a piece from the list, play the recording, and watch a moving score and printed themes light up while short notes explain each section, with history and sources below. Deep red header with white score panels. Also called a listening guide, music appreciation player or guided concert program.">
@@ -11,8 +11,8 @@
 <style>
 :root{color-scheme:light dark;
 --bg:light-dark(#ffffff,#141215);--ink:light-dark(#1b1a1f,#ece9ee);--mute:light-dark(#5d5862,#a8a2ad);
---vel:light-dark(#6e1b2a,#7d2435);--vel2:light-dark(#8c2a3b,#9b3447);--onvel:#fff;
---acc:light-dark(#b8790f,#e0a63a);--panel:light-dark(#f3f3f5,#1e1c21);--line:light-dark(#d9d7dd,#34313a);
+--vel:light-dark(#6e1b2a,#7d2435);--vel2:light-dark(#8c2a3b,#e8899a);--onvel:#fff;
+--acc:light-dark(#b8790f,#e0a63a);--panel:light-dark(#f3f3f5,#1e1c21);--line:light-dark(#d9d7dd,#34313a);--field:light-dark(#77727d,#6b6672);
 --sel:light-dark(#f6e9ec,#2e1d23)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
@@ -55,6 +55,14 @@ main{padding-top:22px}
 .ticks button{position:absolute;top:0;width:22px;height:22px;margin-left:-11px;border:0;background:transparent;padding:0;display:grid;place-items:center}
 .ticks button::after{content:"";width:3px;height:14px;border-radius:2px;background:var(--mute)}
 .ticks button.on::after{background:var(--acc);width:4px}
+.ticks button.ls::after{width:2px;height:8px;margin-top:6px;opacity:.75}
+.ticks button.ls.on::after{width:3px;opacity:1}
+#formmap{display:flex;height:32px;border-radius:8px;overflow:hidden;margin-top:4px}
+#formmap button{flex:none;border:0;border-right:2px solid var(--bg);background:var(--panel);font-size:13px;font-weight:600;color:var(--mute);padding:0 6px;text-align:start;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#formmap button:last-child{border-right:0}
+#formmap button.tiny span{visibility:hidden}
+#formmap button:hover{color:var(--ink)}
+#formmap button.on{background:var(--sel);color:var(--ink);box-shadow:inset 0 -3px 0 var(--acc)}
 #seek{width:100%;accent-color:var(--vel2);height:28px;margin:0}
 .times{display:flex;justify-content:space-between;font-size:14px;color:var(--mute);font-variant-numeric:tabular-nums}
 .score{background:var(--panel);border-radius:14px;padding:14px;display:grid;gap:12px}
@@ -70,16 +78,21 @@ main{padding-top:22px}
 #ex{display:grid;gap:10px}
 .exc{background:var(--bg);border-radius:10px;padding:10px 12px;border:2px solid transparent;transition:border-color .3s}
 .exc.on{border-color:var(--acc)}
-.exc h3{font-family:inherit;font-size:15px;font-weight:700;margin:0 0 2px;display:flex;gap:8px;align-items:center;flex-wrap:wrap}
-.exc h3 .now{font-size:12px;font-weight:700;color:var(--bg);background:var(--acc);border-radius:8px;padding:1px 8px;display:none}
-.exc.on h3 .now{display:inline}
+.exc.old .abc,.exc.old #exNote{opacity:.55}.exc .oldl{font-size:12px;color:var(--mute);display:none}.exc.old .oldl{display:inline}
+.exh{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin:0 0 2px}
+.exc h3{font-family:inherit;font-size:15px;font-weight:700;margin:0;flex:1 1 12em}
+.exc .now{font-size:12px;font-weight:700;color:#1b1a1f;background:var(--acc);border-radius:8px;padding:1px 8px;display:none}
+.exc.on .now{display:inline}
+.exn{font-size:13px;color:var(--mute);font-variant-numeric:tabular-nums}
+.exb{width:36px;height:36px;border-radius:18px;border:1px solid var(--line);background:var(--panel);font-size:20px;line-height:1;display:grid;place-items:center;padding:0}
+.exb:disabled{opacity:.35;cursor:default}
 .exc .abc{color:var(--ink)}
 .exc .abc svg{max-width:100%}
 .exc .abc path,.exc .abc text{fill:currentColor}
 .exc .abc .hl path,.exc .abc .hl text,.exc .abc path.hl,.exc .abc text.hl{fill:var(--acc)}
 .exc .abc .abcjs-staff path, .exc .abc .abcjs-staff-extra path{fill:currentColor}
 .exc p{margin:4px 0 0;font-size:15px;color:var(--mute)}
-#nowcard{margin:22px 0 0;display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 16px;align-items:baseline}
+#nowcard{position:sticky;bottom:0;z-index:5;background:var(--bg);margin:18px -14px 0;padding:10px 14px 14px;border-top:3px solid var(--acc);max-height:44vh;overflow:auto;box-shadow:0 -10px 18px -14px rgba(0,0,0,.45);display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 16px;align-items:baseline}
 #nowcard .k{font-size:14px;font-weight:700;color:var(--vel2);grid-column:1/-1}
 #nowcard .tm{font-variant-numeric:tabular-nums;color:var(--mute)}
 #nowcard h3{font-size:30px}
@@ -90,12 +103,16 @@ section.more>h2{font-size:30px;margin-bottom:10px}
 #events{list-style:none;margin:0;padding:0;display:grid;gap:2px}
 #events li{border-radius:10px;padding:4px 12px 10px;display:grid;grid-template-columns:4.2em minmax(0,1fr);gap:0 12px}
 #events li.on{background:var(--sel)}
+#events li.sec{margin-top:12px;border-top:1px solid var(--line);border-radius:0 0 10px 10px}
+#events li.sec:first-child{margin-top:0;border-top:0}
+#events li.sec .ti{font-family:"Cormorant Garamond",Georgia,serif;font-size:23px;line-height:1.1}
 #events li:hover{background:var(--panel)}#events li.on:hover{background:var(--sel)}
 #events .evb{grid-column:1/-1;display:grid;grid-template-columns:4.2em minmax(0,1fr);gap:12px;text-align:start;border:0;background:transparent;padding:6px 0 2px;min-height:44px;align-items:center}
 #events .tm{font-variant-numeric:tabular-nums;color:var(--mute);font-weight:600}
 #events .ti{font-weight:700}
 #events .tx{grid-column:2;color:var(--ink);max-width:70ch}
 .tag{border:0;background:transparent;padding:0 2px;font-size:12px;font-weight:700;color:var(--vel2);vertical-align:super;line-height:1}
+#theory dt{color:var(--vel2)}
 dl{display:grid;grid-template-columns:minmax(7em,auto) minmax(0,1fr);gap:8px 18px;margin:0;max-width:80ch}
 dt{font-weight:700}dd{margin:0}
 details{margin-top:34px;border-top:1px solid var(--line);padding-top:14px}
@@ -108,14 +125,14 @@ summary{font-family:"Cormorant Garamond",Georgia,serif;font-weight:700;font-size
 #srcs li{display:grid;grid-template-columns:3.6em minmax(0,1fr);gap:8px}
 #srcs li.flash{background:var(--sel);border-radius:6px}
 #srcs b{color:var(--vel2)}
-#srcs a,#credits a{overflow-wrap:anywhere}
+#srcs a,#credits a,#credits p{overflow-wrap:anywhere}
 #msg{color:var(--mute)}
 .ov{position:fixed;inset:0;background:rgba(10,8,12,.55);display:none;place-items:center;padding:16px;z-index:9}
 .ov.open{display:grid}
 .dlg{background:var(--bg);color:var(--ink);border-radius:16px;padding:22px;width:min(520px,100%);max-height:calc(100vh - 32px);overflow:auto}
 .dlg h2{font-size:32px;margin-bottom:6px}
 .dlg label{display:block;font-weight:600;margin:12px 0 4px}
-.dlg input,.dlg textarea{width:100%;font-size:16px;padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:var(--bg)}
+.dlg input,.dlg textarea{width:100%;font-size:16px;padding:10px 12px;border:1px solid var(--field);border-radius:10px;background:var(--bg)}
 .dlg textarea{min-height:90px;resize:vertical}
 .row{display:flex;gap:10px;justify-content:flex-end;margin-top:16px;flex-wrap:wrap}
 .pri{background:var(--vel);color:var(--onvel);border-color:var(--vel)}
@@ -130,7 +147,7 @@ summary{font-family:"Cormorant Garamond",Georgia,serif;font-weight:700;font-size
  #list button{background:var(--panel);height:100%}
  aside .btn{display:none}
 }
-@media(max-width:600px){#nowcard h3{font-size:26px}#nowcard p{font-size:18px}#events li,#events .evb{grid-template-columns:3.6em minmax(0,1fr)}}
+@media(max-width:600px){#nowcard{max-height:36vh}#nowcard h3{font-size:24px}#nowcard p{font-size:17px}.ticks button.ls{display:none}dl{grid-template-columns:minmax(0,1fr);gap:2px 0}dl dd{margin:0 0 10px}#events li,#events .evb{grid-template-columns:3.6em minmax(0,1fr)}}
 @media(prefers-reduced-motion:reduce){.exc{transition:none}}
 </style>
 </head>
@@ -147,14 +164,16 @@ summary{font-family:"Cormorant Garamond",Georgia,serif;font-weight:700;font-size
  <p id="mark"></p>
  <div class="player">
   <button id="play" type="button" aria-label="Play"><svg viewBox="0 0 24 24" id="ico"><path d="M7 4l13 8-13 8z"/></svg></button>
-  <div class="bar"><div class="ticks" id="ticks"></div><input id="seek" type="range" min="0" max="100" step="0.1" value="0" aria-label="Position in the recording"><div class="times"><span id="cur">0:00</span><span id="dur">0:00</span></div></div>
+  <div class="bar"><div class="ticks" id="ticks"></div><input id="seek" type="range" min="0" max="100" step="1" value="0" aria-label="Position in the recording"><div class="times"><span id="cur">0:00</span><span id="dur">0:00</span></div><div id="formmap" aria-label="The form of the piece: select a part to go to it"></div></div>
  </div>
  <div class="score">
   <div id="rollbox"><canvas id="roll" aria-label="Moving score: each bar is a note, colored by instrument; the line marks what you hear now"></canvas><div id="chips" aria-live="off"></div><p class="cap" id="rollcap">Moving score: each bar is a note, placed by pitch and colored by instrument. The gold line is what you hear now. A label lights up while that part plays.</p></div>
+  <p class="cap" id="noroll" hidden>This piece has no score data, so there is no moving score. The lesson times were measured from the recording.</p>
   <p id="instr"></p>
   <div id="ex"></div>
  </div>
  <div id="nowcard" aria-live="polite"></div>
+ <section class="more" id="howbox"><h2>How the music works</h2><dl id="theory"></dl></section>
  <section class="more"><h2>Listening guide</h2><p id="intro"></p><ol id="events"></ol></section>
  <section class="more"><h2>About the piece</h2><dl id="facts"></dl></section>
  <details id="histbox"><summary>History and stories</summary><ol id="hist"></ol></details>
@@ -169,7 +188,7 @@ summary{font-family:"Cormorant Garamond",Georgia,serif;font-weight:700;font-size
   <label for="f2">Performer or recording you like (optional)</label><input id="f2" autocomplete="off">
   <label for="f3">Anything else (optional)</label><textarea id="f3"></textarea>
   <div class="row"><button class="btn" type="button" id="cancel">Cancel</button><button class="btn pri" type="submit">Write the email</button></div></form>
- <div id="sent" hidden><h2>Almost done</h2><p>Your email app opens with the request. Check it and press <b>Send</b> there.</p><p>If no email app opens, <a id="mail2" href="#">open the email again</a>, or write to <code id="addr"></code> and copy the request text:</p><p><code id="body"></code></p><div class="row"><button class="btn" type="button" id="copy">Copy the text</button><button class="btn pri" type="button" id="done">Close</button></div></div>
+ <div id="sent" hidden><h2 tabindex="-1" id="senth">Almost done</h2><p>Your email app opens with the request. Check it and press <b>Send</b> there.</p><p>If no email app opens, <a id="mail2" href="#">open the email again</a>, or write to <code id="addr"></code> and copy the request text:</p><p><code id="body"></code></p><div class="row"><button class="btn" type="button" id="copy">Copy the text</button><button class="btn pri" type="button" id="done">Close</button></div></div>
 </div></div>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/abcjs/6.7.3/abcjs-basic-min.min.js"></script>
 <script>
@@ -183,17 +202,18 @@ const COL = {
   light: {st:'#257de0', br:'#f47230', ww:'#00b894', vo:'#f2a600', pc:'#ee7fac', kb:'#257de0', kb2:'#f47230', kb3:'#00b894'},
   dark:  {st:'#338ced', br:'#e76624', ww:'#00a888', vo:'#d28e05', pc:'#e24d8b', kb:'#338ced', kb2:'#e76624', kb3:'#00a888'}};
 const au = $('#au'), seek = $('#seek'), canvas = $('#roll');
-let G = null, P = null, roll = null, store = {}, raf = 0, lastEv = -2, lastEx = '', lastChips = '', exState = [];
+let G = null, P = null, roll = null, store = {}, raf = 0, lastEv = -2, lastEx = '', lastChips = '', lastForm = -2;
+let exN = [], exSel = -1, exManual = null, exHl = -1, exOn = null, exState = {}, exMinH = 0, dragging = false, lastSec = -1, opener = null;
 
 try { store = JSON.parse(localStorage.getItem(KEY) || '{}') || {}; } catch (e) { store = {}; }
 const save = () => { try { localStorage.setItem(KEY, JSON.stringify(store)); } catch (e) {} };
 const dark = () => { const t = document.documentElement.dataset.theme; return t ? t === 'dark' : matchMedia('(prefers-color-scheme: dark)').matches; };
 
 function tags(text) {
-  return esc(text).replace(/\s*\[([A-Za-z-]+(?:; [A-Za-z-]+)*)\]/g, (m, g) =>
+  return esc(text).replace(/\s*\[([A-Za-z0-9-]+(?:; [A-Za-z0-9-]+)*)\]/g, (m, g) =>
     ' <span class="tags">' + g.split('; ').map(t => {
       const s = (P.sources.find(x => x.tag === t) || {}).text || '';
-      return '<button type="button" class="tag" data-tag="' + esc(t) + '" title="' + esc(s) + '">' + esc(t) + '</button>';
+      return '<button type="button" class="tag" data-tag="' + esc(t) + '" title="' + esc(s) + '" aria-label="Source ' + esc(t) + ': ' + esc(s.slice(0, 90)) + '">' + esc(t) + '</button>';
     }).join('') + '</span>');
 }
 
@@ -209,26 +229,71 @@ function curBar(t) {
 
 function renderList() {
   $('#list').innerHTML = G.pieces.map(p =>
-    '<li><button type="button" data-id="' + esc(p.id) + '"><span class="y">' + esc(p.year) + ' · ' + fmt(p.dur) + '</span><span class="t">' + esc(p.short) + '</span><span class="c">' + esc(p.composer) + '</span></button></li>').join('');
+    '<li><button type="button" data-id="' + esc(p.id) + '" aria-label="' + esc(p.short + ', ' + p.composer + ', ' + p.year + ', ' + fmt(p.dur)) + '"><span class="y">' + esc(p.year) + ' · ' + fmt(p.dur) + '</span><span class="t">' + esc(p.short) + '</span><span class="c">' + esc(p.composer) + '</span></button></li>').join('');
+}
+
+// Count the measures of each example without drawing it (abcjs numbers them from 0).
+function countBars(abc) {
+  try {
+    const t = ABCJS.parseOnly(abc)[0]; let n = 0, last = null;
+    t.lines.forEach(l => { const st = l.staff && l.staff[0]; if (!st) return; st.voices[0].forEach(el => { last = el.el_type; if (el.el_type === 'bar') n++; }); });
+    return last === 'bar' ? n : n + 1;
+  } catch (e) { return 0; }
+}
+
+function exLive(i, now, bar) {
+  const x = P.excerpts[i], n = exN[i];
+  if (x.anchor != null && bar != null) for (const a of [].concat(x.anchor)) { const k = bar - a; if (k >= 0 && k < n) return [true, k]; }
+  if (x.glow && x.glow.some(g => now >= g[0] && now < g[1])) return [true, -1];
+  return [false, -1];
 }
 
 function renderExcerpts() {
-  const box = $('#ex');
-  exState = [];
-  if (!P.excerpts.length) { box.innerHTML = '<p class="cap">Wikipedia has no printed example for this movement. Follow the moving score above.</p>'; return; }
-  box.innerHTML = P.excerpts.map((x, i) =>
-    '<div class="exc" id="exc' + i + '"><h3>' + esc(x.title) + '<span class="now">Now</span></h3><div class="abc" id="abc' + i + '"></div>' +
-    (x.note ? '<p>' + tags(x.note) + '</p>' : '') + '</div>').join('');
-  P.excerpts.forEach((x, i) => {
-    const el = $('#abc' + i), w = Math.max(260, el.clientWidth - 8);
-    let n = 0;
-    try {
-      ABCJS.renderAbc(el, x.abc, {add_classes: true, staffwidth: w, wrap: {minSpacing: 1.6, maxSpacing: 2.6, preferredMeasuresPerLine: w < 520 ? 2 : 4}, paddingtop: 4, paddingbottom: 4, paddingleft: 0, paddingright: 0, scale: w < 520 ? 0.85 : 1});
-      el.querySelectorAll('[class*="abcjs-mm"]').forEach(node => { const m = /abcjs-mm(\d+)/.exec(node.getAttribute('class')); if (m) n = Math.max(n, +m[1] + 1); });
-    } catch (e) { el.textContent = 'This example could not be drawn.'; }
-    exState.push({x, n, hl: -1});
-  });
+  exN = P.excerpts.map(x => countBars(x.abc));
+  exSel = -1; exManual = null; exHl = -1; exOn = null; exMinH = 0;
+  const box = $('#ex'); box.style.minHeight = '';
+  if (!P.excerpts.length) { box.innerHTML = '<p class="cap">There is no printed example for this movement. Follow the moving score above.</p>'; return; }
+  box.innerHTML = '<div class="exc" id="exc"><div class="exh"><h3 id="exT"></h3><span class="now">Now</span><span class="oldl">Earlier example</span><span class="exn" id="exK"></span>' +
+    '<button type="button" class="exb" id="exPrev" aria-label="Previous example">&#8249;</button><button type="button" class="exb" id="exNext" aria-label="Next example">&#8250;</button></div>' +
+    '<div class="abc" id="abc"></div><p id="exNote"></p></div>';
+  $('#exPrev').addEventListener('click', () => { exManual = Math.max(0, (exManual ?? exSel) - 1); lastEx = ''; update(au.currentTime); });
+  $('#exNext').addEventListener('click', () => { exManual = Math.min(P.excerpts.length - 1, (exManual ?? exSel) + 1); lastEx = ''; update(au.currentTime); });
 }
+
+function showExcerpt(i) {
+  const x = P.excerpts[i], el = $('#abc');
+  exSel = i; exHl = -1;
+  $('#exT').textContent = x.title;
+  $('#exK').textContent = 'Example ' + (i + 1) + ' of ' + P.excerpts.length;
+  const fp = document.activeElement === $('#exPrev'), fn = document.activeElement === $('#exNext');
+  $('#exPrev').disabled = i === 0; $('#exNext').disabled = i === P.excerpts.length - 1;
+  if (fp && i === 0) $('#exNext').focus(); else if (fn && i === P.excerpts.length - 1) $('#exPrev').focus();
+  const note = (x.note || '') + (x.src && !(x.note || '').includes(x.src + ']') && !(x.note || '').includes(x.src + ';') ? ' [' + x.src + ']' : '');
+  $('#exNote').innerHTML = tags(note.trim());
+  const w = Math.max(250, el.clientWidth - 20);
+  try {
+    ABCJS.renderAbc(el, x.abc, {add_classes: true, staffwidth: w, wrap: {minSpacing: 1.6, maxSpacing: 2.6, preferredMeasuresPerLine: w < 520 ? 2 : 4}, paddingtop: 4, paddingbottom: 4, paddingleft: 0, paddingright: 12, scale: w < 520 ? 0.85 : 1});
+    let n = 0;
+    el.querySelectorAll('[class*="abcjs-mm"]').forEach(node => { const m = /abcjs-mm(\d+)/.exec(node.getAttribute('class')); if (m) n = Math.max(n, +m[1] + 1); });
+    if (n) exN[i] = n;
+  } catch (e) { el.textContent = 'This example could not be drawn.'; }
+  // the box only grows within a piece, so the lesson card below it doesn't jump as examples change
+  const h = $('#exc').offsetHeight;
+  if (h > exMinH) { exMinH = h; $('#ex').style.minHeight = h + 'px'; }
+}
+
+function renderForm() {
+  const f = P.form || [], box = $('#formmap');
+  box.hidden = !f.length; lastForm = -2;
+  box.innerHTML = f.map((s, i) => {
+    const a = i ? s.t : 0, b = i + 1 < f.length ? f[i + 1].t : P.dur;
+    return '<button type="button" data-t="' + s.t + '" style="width:' + ((b - a) / P.dur * 100).toFixed(3) + '%" title="' + esc(s.label) + ', ' + fmt(s.t) + '" aria-label="Go to ' + esc(s.label) + ', ' + fmt(s.t) + '"><span>' + esc(s.label) + '</span></button>';
+  }).join('');
+  fitForm();
+}
+
+function fitForm() { document.querySelectorAll('#formmap button').forEach(b => b.classList.toggle('tiny', b.offsetWidth < 46)); }
+addEventListener('resize', () => { clearTimeout(fitForm.t); fitForm.t = setTimeout(fitForm, 150); });
 
 function renderPiece() {
   $('#who').textContent = P.composer;
@@ -238,25 +303,30 @@ function renderPiece() {
   $('#dur').textContent = fmt(P.dur);
   seek.max = P.dur;
   $('#ticks').innerHTML = P.events.map((e, i) =>
-    '<button type="button" data-t="' + e.t + '" data-i="' + i + '" style="left:' + (e.t / P.dur * 100).toFixed(3) + '%" aria-label="Go to ' + esc(e.title) + ', ' + fmt(e.t) + '" title="' + fmt(e.t) + ' ' + esc(e.title) + '"></button>').join('');
-  $('#rollbox').hidden = !P.roll;
+    '<button type="button" tabindex="-1"' + (e.kind === 'lesson' ? ' class="ls"' : '') + ' data-t="' + e.t + '" data-i="' + i + '" style="left:' + (e.t / P.dur * 100).toFixed(3) + '%" aria-label="Go to ' + esc(e.title) + ', ' + fmt(e.t) + '" title="' + fmt(e.t) + ' ' + esc(e.title) + '"></button>').join('');
+  $('#rollbox').hidden = !P.roll; $('#noroll').hidden = !!P.roll;
   $('#instr').innerHTML = P.instruments ? '<b>Instruments:</b> ' + tags(P.instruments) : '';
   $('#instr').hidden = !P.instruments;
   $('#intro').innerHTML = tags(P.intro);
   $('#events').innerHTML = P.events.map((e, i) =>
-    '<li id="ev' + i + '"><button type="button" class="evb" data-t="' + e.t + '"><span class="tm">' + fmt(e.t) + '</span><span class="ti">' + esc(e.title) + '</span></button><div class="tx">' + tags(e.text) + '</div></li>').join('');
+    '<li id="ev' + i + '"' + (e.kind === 'section' ? ' class="sec"' : '') + '><button type="button" class="evb" data-t="' + e.t + '"><span class="tm">' + fmt(e.t) + '</span><span class="ti">' + esc(e.title) + '</span></button><div class="tx">' + tags(e.text) + '</div></li>').join('');
+  $('#theory').innerHTML = (P.theory || []).map(f => '<dt>' + esc(f.k) + '</dt><dd>' + tags(f.v) + '</dd>').join('');
+  $('#howbox').hidden = !(P.theory || []).length;
   $('#facts').innerHTML = P.facts.map(f => '<dt>' + esc(f.k) + '</dt><dd>' + tags(f.v) + '</dd>').join('');
   $('#hist').innerHTML = P.history.map(h => '<li>' + tags(h) + '</li>').join('');
   $('#histbox').querySelector('summary').textContent = 'History and stories (' + P.history.length + ')';
   const r = P.recording, s = P.score;
   $('#credits').innerHTML =
     '<h3>Recording</h3><p>' + esc(r.who) + '. License: ' + esc(r.license) + '. <a href="' + esc(r.page) + '" target="_blank" rel="noopener">Recording page</a>' +
-    (r.extra ? '. Musopen: <a href="' + esc(r.extra) + '" target="_blank" rel="noopener">' + esc(r.extra) + '</a>' : '') + '.</p>' +
+    (r.extra ? '. Also at Musopen: <a href="' + esc(r.extra) + '" target="_blank" rel="noopener">' + esc(r.extra) + '</a>' : '') + '.</p>' +
     (s ? '<h3>Score data for the moving score</h3><p>' + esc(s.text) + '. <a href="' + esc(s.page) + '" target="_blank" rel="noopener">Score page</a>.</p>' : '') +
-    (P.excerpts.length ? '<h3>Printed examples</h3><p>From Wikipedia (CC BY-SA 4.0); see the sources marked W or WF. They were converted from LilyPond to ABC notation and drawn with abcjs. Where a theme is tied to the recording, its bars light up as you hear them.</p>' : '') +
+    (P.excerpts.length ? '<h3>Printed examples</h3><p>Examples tagged W or WF come from Wikipedia (CC BY-SA 4.0); they were converted from LilyPond to ABC notation. Examples tagged S were made by computer from the score data listed above, so they are study copies, not copies of a printed edition. Examples tagged with an edition (such as MU or BG) were copied by hand from that edition, listed in the sources below. All are drawn with abcjs. When an example is tied to the recording, its bars light up as you hear them. Use the arrows to see the other examples.</p>' : '') +
     '<h3>Sources</h3><ul id="srcs">' + P.sources.map(x => '<li id="src-' + esc(x.tag) + '"><b>' + esc(x.tag) + '</b><span>' + esc(x.text) + (x.url ? ' <a href="' + esc(x.url) + '" target="_blank" rel="noopener">Open</a>' : '') + '</span></li>').join('') + '</ul>';
   document.querySelectorAll('#list button').forEach(b => b.setAttribute('aria-current', String(b.dataset.id === P.id)));
+  const cur = document.querySelector('#list button[aria-current="true"]'), list = $('#list');
+  if (cur && list.scrollWidth > list.clientWidth + 4) list.scrollLeft = cur.parentNode.offsetLeft - (list.clientWidth - cur.offsetWidth) / 2;
   lastEv = -2; lastEx = ''; lastChips = '';
+  renderForm();
   renderExcerpts();
   $('#chips').innerHTML = P.roll ? '<span class="cap">Loading the moving score…</span>' : '';
 }
@@ -330,36 +400,51 @@ function drawRoll(now) {
 
 function update(now) {
   $('#cur').textContent = fmt(now);
-  if (document.activeElement !== seek) seek.value = now;
+  if (!dragging) seek.value = now;
+  const sec = Math.floor(now);
+  if (sec !== lastSec) { lastSec = sec; seek.setAttribute('aria-valuetext', fmt(now) + ' of ' + fmt(P.dur)); }
   let ei = -1;
   P.events.forEach((e, i) => { if (e.t <= now + 0.05) ei = i; });
+  let fi = -1;
+  (P.form || []).forEach((f, i) => { if (f.t <= now + 0.05) fi = i; });
+  if (P.form && P.form.length && fi < 0) fi = 0;
+  if (fi !== lastForm) {
+    lastForm = fi;
+    document.querySelectorAll('#formmap button').forEach((b, i) => b.classList.toggle('on', i === fi));
+  }
   if (ei !== lastEv) {
-    lastEv = ei;
+    lastEv = ei; exManual = null;
     document.querySelectorAll('#events li').forEach((li, i) => li.classList.toggle('on', i === ei));
     document.querySelectorAll('#ticks button').forEach((b, i) => b.classList.toggle('on', i === ei));
     const e = P.events[Math.max(0, ei)];
-    $('#nowcard').innerHTML = '<span class="k">' + (ei < 0 ? 'Coming up' : 'Now') + '</span><span class="tm">' + fmt(e.t) + '</span><h3>' + esc(e.title) + '</h3><p>' + tags(e.text) + '</p>';
+    const part = fi >= 0 && ei >= 0 ? ' · ' + esc(P.form[fi].label) : '';
+    $('#nowcard').innerHTML = '<span class="k">' + (ei < 0 ? 'Coming up' : 'Now') + part + '</span><span class="tm">' + fmt(e.t) + '</span><h3>' + esc(e.title) + '</h3><p>' + tags(e.text) + '</p>';
   }
-  const bar = curBar(now), evx = ei >= 0 ? P.events[ei].ex : null;
-  const states = exState.map(st => {
-    const x = st.x; let on = false, hl = -1;
-    if (x.anchor != null && bar != null) { const k = bar - x.anchor; if (k >= 0 && k < st.n) { on = true; hl = k; } }
-    if (x.glow) on = on || x.glow.some(g => now >= g[0] && now < g[1]);
+  if (P.excerpts.length) {
+    const bar = curBar(now), evx = ei >= 0 ? P.events[ei].ex : null, ids = P.excerpts.map(x => x.id);
+    let auto = evx ? ids.indexOf(evx) : -1;
+    if (auto < 0) { for (let i = 0; i < ids.length; i++) if (exLive(i, now, bar)[0]) { auto = i; break; } }
+    if (auto < 0) { for (let k = ei; k >= 0; k--) if (P.events[k].ex) { auto = ids.indexOf(P.events[k].ex); break; } }
+    if (auto < 0) auto = 0;
+    const sel = exManual != null ? exManual : auto;
+    if (sel !== exSel) { showExcerpt(sel); lastEx = ''; }
+    const x = P.excerpts[sel];
+    let [on, hl] = exLive(sel, now, bar);
     if (!on && evx === x.id && x.anchor == null && !x.glow) on = true;
-    return [on, hl];
-  });
-  const key = JSON.stringify(states);
-  if (key !== lastEx) {
-    lastEx = key;
-    states.forEach(([on, hl], i) => {
-      const st = exState[i], box = $('#exc' + i);
-      if (box) box.classList.toggle('on', on);
-      if (st.hl !== hl) {
-        document.querySelectorAll('#abc' + i + ' .hl').forEach(el => el.classList.remove('hl'));
-        if (hl >= 0) document.querySelectorAll('#abc' + i + ' .abcjs-mm' + hl).forEach(el => el.classList.add('hl'));
-        st.hl = hl;
+    // an example left over from an earlier lesson is dimmed, so it doesn't look current
+    const old = !on && exManual == null && evx !== x.id;
+    exState = {sel, id: x.id, on, hl, n: exN[sel], old};
+    const key = sel + ':' + on + ':' + hl + ':' + old;
+    if (key !== lastEx) {
+      lastEx = key;
+      $('#exc').classList.toggle('on', on);
+      $('#exc').classList.toggle('old', old);
+      if (hl !== exHl) {
+        document.querySelectorAll('#abc .hl').forEach(el => el.classList.remove('hl'));
+        if (hl >= 0) document.querySelectorAll('#abc .abcjs-mm' + hl).forEach(el => el.classList.add('hl'));
+        exHl = hl;
       }
-    });
+    }
   }
   drawRoll(now);
 }
@@ -377,6 +462,7 @@ async function choose(id, keepHash) {
   $('#msg').hidden = true; $('#piece').hidden = false;
   renderPiece();
   au.src = p.audio;
+  setIcon();
   const start = (store.pos && store.pos[p.id]) || 0;
   au.addEventListener('loadedmetadata', () => { if (start && start < p.dur - 2) au.currentTime = start; update(au.currentTime); }, {once: true});
   update(0);
@@ -392,18 +478,22 @@ function setIcon() {
   $('#ico').innerHTML = playing ? '<path d="M6 4h4v16H6zM14 4h4v16h-4z"/>' : '<path d="M7 4l13 8-13 8z"/>';
 }
 
-function jump(t) { au.currentTime = Math.max(0, Math.min(P.dur - 0.1, +t)); update(au.currentTime); if (au.paused) au.play().catch(() => {}); }
+function jump(t) { exManual = null; au.currentTime = Math.max(0, Math.min(P.dur - 0.1, +t)); update(au.currentTime); if (au.paused) au.play().catch(() => {}); }
 
 $('#play').addEventListener('click', () => { if (au.paused) au.play().catch(() => { $('#nowcard').insertAdjacentHTML('afterbegin', '<span class="k">The recording could not start. Try again.</span>'); }); else au.pause(); });
 au.addEventListener('play', () => { setIcon(); if (!raf) raf = requestAnimationFrame(loop); });
 au.addEventListener('pause', () => { setIcon(); if (P) { store.pos = store.pos || {}; store.pos[P.id] = au.currentTime; save(); } });
 au.addEventListener('seeked', () => update(au.currentTime));
+au.addEventListener('emptied', setIcon);
 au.addEventListener('ended', () => { if (P) { store.pos = store.pos || {}; store.pos[P.id] = 0; save(); } });
 au.addEventListener('error', () => { $('#nowcard').innerHTML = '<span class="k">The recording could not be loaded.</span>'; });
-seek.addEventListener('input', () => { au.currentTime = +seek.value; update(+seek.value); });
+seek.addEventListener('input', () => { exManual = null; au.currentTime = +seek.value; update(+seek.value); });
+seek.addEventListener('pointerdown', () => { dragging = true; });
+addEventListener('pointerup', () => { dragging = false; });
+addEventListener('pointercancel', () => { dragging = false; });
 document.addEventListener('click', e => {
   const g = e.target.closest('.tag');
-  if (g) { const li = document.getElementById('src-' + g.dataset.tag); if (li) { $('#credbox').open = true; li.scrollIntoView({behavior: 'smooth', block: 'center'}); li.classList.add('flash'); setTimeout(() => li.classList.remove('flash'), 1600); } return; }
+  if (g) { const li = document.getElementById('src-' + g.dataset.tag); if (li) { $('#credbox').open = true; li.scrollIntoView({behavior: 'smooth', block: 'center'}); li.classList.add('flash'); clearTimeout(li.ft); li.ft = setTimeout(() => li.classList.remove('flash'), 4000); } return; }
   const t = e.target.closest('[data-t]');
   if (t) { jump(t.dataset.t); return; }
   const b = e.target.closest('#list button');
@@ -417,7 +507,8 @@ document.addEventListener('keydown', e => {
 });
 window.addEventListener('hashchange', () => { const id = location.hash.slice(1); if (G && G.pieces.some(p => p.id === id)) choose(id, true); });
 let rt = 0;
-const ro = new ResizeObserver(() => { clearTimeout(rt); rt = setTimeout(() => { if (P) { renderExcerpts(); lastEx = ''; update(au.currentTime); } }, 250); });
+let lastW = 0;
+const ro = new ResizeObserver(() => { clearTimeout(rt); rt = setTimeout(() => { const w = $('#ex').clientWidth; if (P && P.excerpts.length && exSel >= 0 && Math.abs(w - lastW) > 4) { lastW = w; const keep = exSel; showExcerpt(keep); lastEx = ''; update(au.currentTime); } }, 250); });
 ro.observe($('#ex'));
 matchMedia('(prefers-color-scheme: dark)').addEventListener('change', () => { if (roll) { renderChips(); update(au.currentTime); } });
 new MutationObserver(() => { if (roll) { renderChips(); update(au.currentTime); } }).observe(document.documentElement, {attributes: true, attributeFilter: ['data-theme']});
@@ -425,8 +516,18 @@ new MutationObserver(() => { if (roll) { renderChips(); update(au.currentTime); 
 // Request a piece
 const ov = $('#ov');
 let mailHref = '';
-function openReq() { $('#form').hidden = false; $('#sent').hidden = true; ov.classList.add('open'); $('#f1').focus(); }
-function closeReq() { ov.classList.remove('open'); $('#req1').focus(); }
+const behind = () => [document.querySelector('header'), document.querySelector('.wrap')];
+function openReq(e) {
+  opener = e && e.currentTarget || $('#req1');
+  if (!$('#sent').hidden) $('#form').reset();
+  $('#form').hidden = false; $('#sent').hidden = true; $('#copy').textContent = 'Copy the text';
+  ov.classList.add('open'); behind().forEach(el => { if (el) el.inert = true; }); $('#f1').focus();
+}
+function closeReq() {
+  ov.classList.remove('open'); behind().forEach(el => { if (el) el.inert = false; });
+  if (!$('#sent').hidden) $('#form').reset();
+  (opener || $('#req1')).focus();
+}
 $('#req1').addEventListener('click', openReq);
 $('#req2').addEventListener('click', openReq);
 $('#cancel').addEventListener('click', closeReq);
@@ -442,7 +543,7 @@ $('#form').addEventListener('submit', e => {
   $('#mail2').href = mailHref;
   $('#addr').textContent = ADDR;
   $('#body').textContent = body;
-  $('#form').hidden = true; $('#sent').hidden = false;
+  $('#form').hidden = true; $('#sent').hidden = false; $('#senth').focus();
   try { window.location.href = mailHref; } catch (err) {}
 });
 $('#copy').addEventListener('click', () => {
