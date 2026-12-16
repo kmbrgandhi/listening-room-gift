@@ -1647,10 +1647,10 @@
     {
      "id": "coda",
      "title": "Winds and strings take turns",
-     "abc": "X:1\nM:2/4\nL:1/32\n%%score {1 2}\nK:Cm\nV:1 clef=treble name=\"Winds\"\nc'16 | d'8 e'8 | f'8 d'8 | z16 | z16 | f'8 g'8 |\nV:2 clef=treble name=\"Strings\"\nc8 z8 | z16 | z16 | E8 F8 | G8 E8 | z16 |",
+     "abc": "X:1\nM:2/4\nL:1/32\n%%score {1 2}\nK:Cm\nV:1 clef=treble name=\"Winds\"\n\"^8va\"c16 | d8 e8 | f8 d8 | z16 | z16 | f8 g8 |\nV:2 clef=treble name=\"Strings\"\nc8 z8 | z16 | z16 | E8 F8 | G8 E8 | z16 |",
      "anchor": 444,
      "src": "S",
-     "note": "Top: the flute line, doubled by other winds. Bottom: the first violins, doubled by the lower strings. The two groups pass the tune back and forth. [S]"
+     "note": "Top: the flute line, doubled by other winds. Bottom: the first violins, doubled by the lower strings. The two groups pass the tune back and forth. [S] To save ledger lines, the bars marked 8va are drawn an octave lower than they sound."
     }
    ],
    "facts": [
@@ -3307,18 +3307,18 @@
     {
      "id": "m5-peak",
      "title": "Bars 93–95: the high A",
-     "abc": "X:1\nM:4/4\nL:1/32\n%%score {1 2}\nK:F\nV:1 clef=treble name=\"Violin I\"\nB4A4{A}g4f4 _d4A4G4F4 | {A}a'32- | a'8 f'8 c'8 a8 |\nV:2 clef=bass name=\"Double basses\"\nA,,16 B,,16 | B,,16 =B,,16 | C,24 D,8 |",
+     "abc": "X:1\nM:4/4\nL:1/32\n%%score {1 2}\nK:F\nV:1 clef=treble name=\"Violin I\"\nB4A4{A}g4f4 _d4A4G4F4 | {A}\"^8va\"a32- | a8 f8 c8 A8 |\nV:2 clef=bass name=\"Double basses\"\nA,,16 B,,16 | B,,16 =B,,16 | C,24 D,8 |",
      "anchor": 93,
      "src": "S",
-     "note": "Top: the first violins leap to a high A in bar 94 and hold it, then fall through an F major chord. Bottom: the double basses climb B-flat, B, C, D (shown at sounding pitch). [S] Made by computer from the score data, so it is a study copy, not a printed edition."
+     "note": "Top: the first violins leap to a high A in bar 94 and hold it, then fall through an F major chord. Bottom: the double basses climb B-flat, B, C, D (shown at sounding pitch). [S] Made by computer from the score data, so it is a study copy, not a printed edition. To save ledger lines, the bars marked 8va are drawn an octave lower than they sound."
     },
     {
      "id": "m5-end",
      "title": "Bars 99–103: the last held note",
-     "abc": "X:1\nM:4/4\nL:1/32\n%%score {1 2}\nK:F\nV:1 clef=treble name=\"Violin I\"\nF8 C16 B,8 | B,32- | B,32 | A,32- | A,32 |\nV:2 clef=bass name=\"Double basses\"\nA,,,16 G,,,16 | G,,,32 | F,,,32- | F,,,32- | F,,,32 |",
+     "abc": "X:1\nM:4/4\nL:1/32\n%%score {1 2}\nK:F\nV:1 clef=treble name=\"Violin I\"\nF8 C16 B,8 | B,32- | B,32 | A,32- | A,32 |\nV:2 clef=bass name=\"Double basses\"\n\"_8vb\"A,,16 G,,16 | G,,32 | F,,32- | F,,32- | F,,32 |",
      "anchor": 99,
      "src": "S",
-     "note": "Top: the first violins hold a low B-flat for more than two bars while the bass moves G to F, and then fall to A. Bottom: the double basses, shown at sounding pitch. [S] Made by computer from the score data, so it is a study copy, not a printed edition."
+     "note": "Top: the first violins hold a low B-flat for more than two bars while the bass moves G to F, and then fall to A. Bottom: the double basses, shown at sounding pitch. [S] Made by computer from the score data, so it is a study copy, not a printed edition. To save ledger lines, the bars marked 8vb are drawn an octave higher than they sound."
     }
    ],
    "facts": [

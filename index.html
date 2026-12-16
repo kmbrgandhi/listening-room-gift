@@ -176,7 +176,7 @@ summary{font-family:"Cormorant Garamond",Georgia,serif;font-weight:700;font-size
   <div class="bar"><div class="ticks" id="ticks"></div><input id="seek" type="range" min="0" max="100" step="1" value="0" aria-label="Position in the recording"><div class="times"><span id="cur">0:00</span><span id="dur">0:00</span></div><div id="formmap" aria-label="The form of the piece: select a part to go to it"></div></div>
  </div>
  <div class="score">
-  <div id="rollbox"><canvas id="roll" aria-label="Moving score: each bar is a note, colored by instrument; the line marks what you hear now"></canvas><div id="chips" aria-live="off"></div><p class="cap" id="rollcap">Moving score: each bar is a note, placed by pitch and colored by instrument. The gold line is what you hear now. A label lights up while that part plays.</p></div>
+  <div id="rollbox"><canvas id="roll" aria-label="Moving score: each bar is a note, colored by instrument; the line marks what you hear now"></canvas><div id="chips" aria-live="off"></div><p class="cap" id="rollcap">Moving score: each bar is a note, placed by pitch. The color shows the family (strings, woodwinds, brass), and the shade shows the instrument: in each family, the highest instrument is brightest and the lowest is greyest. The gold line is what you hear now. A label lights up while that part plays.</p></div>
   <p class="cap" id="noroll" hidden>This piece has no score data, so there is no moving score. The lesson times were measured from the recording.</p>
   <p id="instr"></p>
   <div id="ex"></div>
@@ -210,6 +210,33 @@ const KEY = 'listening-room-v1';
 const COL = {
   light: {st:'#257de0', br:'#f47230', ww:'#00b894', vo:'#f2a600', pc:'#ee7fac', kb:'#257de0', kb2:'#f47230', kb3:'#00b894'},
   dark:  {st:'#338ced', br:'#e76624', ww:'#00a888', vo:'#d28e05', pc:'#e24d8b', kb:'#338ced', kb2:'#e76624', kb3:'#00a888'}};
+// Moving-score colors: one hue per instrument family, and within a family a shade by register.
+// The instrument that plays highest (by its median note) gets the brightest, most vivid shade;
+// lower instruments get darker, greyer shades. FAM: OKLCH hue, then lightness of the brightest
+// shade in light and in dark mode. Keyboard layers (kb, kb2, kb3) keep their own colors from COL.
+const FAM = {st: [252, 0.62, 0.70], ww: [158, 0.66, 0.80], br: [92, 0.74, 0.86], vo: [318, 0.62, 0.74], pc: [28, 0.64, 0.72]};
+function oklchHex(L, C, h) {
+  const tl = c => c <= 0.0031308 ? 12.92 * c : 1.055 * Math.pow(c, 1 / 2.4) - 0.055;
+  for (;; C -= 0.005) {
+    const a = C * Math.cos(h * Math.PI / 180), b = C * Math.sin(h * Math.PI / 180);
+    const l = (L + 0.3963377774 * a + 0.2158037573 * b) ** 3, m = (L - 0.1055613458 * a - 0.0638541728 * b) ** 3, s = (L - 0.0894841775 * a - 1.2914855480 * b) ** 3;
+    const rgb = [4.0767416621 * l - 3.3077115913 * m + 0.2309699292 * s, -1.2684380046 * l + 2.6097574011 * m - 0.3413193965 * s, -0.0041960863 * l - 0.7034186147 * m + 1.7076147010 * s];
+    if (C <= 0 || rgb.every(v => v >= -1e-4 && v <= 1 + 1e-4)) return '#' + rgb.map(v => Math.round(Math.max(0, Math.min(1, tl(Math.max(0, v)))) * 255).toString(16).padStart(2, '0')).join('');
+  }
+}
+function trackColors(tracks, p, tr) {
+  const med = tracks.map((_, i) => { const v = []; for (let k = 0; k < p.length; k++) if (tr[k] === i) v.push(p[k]); v.sort((a, b) => a - b); return v.length ? v[v.length >> 1] : 0; });
+  const out = {light: [], dark: []};
+  tracks.forEach((t, i) => {
+    const f = FAM[t.family];
+    if (!f) { out.light[i] = COL.light[t.family]; out.dark[i] = COL.dark[t.family]; return; }
+    const same = tracks.map((u, j) => j).filter(j => tracks[j].family === t.family).sort((a, b) => med[b] - med[a] || a - b);
+    const u = same.length > 1 ? same.indexOf(i) / (same.length - 1) : 0;
+    out.light[i] = oklchHex(f[1] - 0.20 * u, 0.20 * (1 - 0.66 * u), f[0]);
+    out.dark[i] = oklchHex(f[2] - 0.20 * u, 0.20 * (1 - 0.66 * u), f[0]);
+  });
+  return out;
+}
 const au = $('#au'), seek = $('#seek'), canvas = $('#roll');
 let G = null, P = null, roll = null, store = {}, raf = 0, lastEv = -2, lastEx = '', lastChips = '', lastForm = -2;
 let exN = [], exSel = -1, exManual = null, exHl = -1, exOn = null, exState = {}, exMinH = 0, dragging = false, lastSec = -1, opener = null;
@@ -363,12 +390,12 @@ function prepRoll(d) {
   idx.forEach((k, i) => { s[i] = N[k * 4] / 100; e[i] = s[i] + N[k * 4 + 1] / 100; p[i] = N[k * 4 + 2]; tr[i] = N[k * 4 + 3];
     lo = Math.min(lo, p[i]); hi = Math.max(hi, p[i]); maxD = Math.max(maxD, e[i] - s[i]); });
   const bars = d.bars.slice().sort((a, b) => a[1] - b[1]);
-  return {s, e, p, tr, n, lo: lo - 1, hi: hi + 1, maxD, tracks: d.tracks, bt: bars.map(b => b[1]), bn: bars.map(b => b[0])};
+  return {s, e, p, tr, n, lo: lo - 1, hi: hi + 1, maxD, tracks: d.tracks, col: trackColors(d.tracks, p, tr), bt: bars.map(b => b[1]), bn: bars.map(b => b[0])};
 }
 
 function renderChips() {
-  const c = COL[dark() ? 'dark' : 'light'];
-  $('#chips').innerHTML = roll.tracks.map((t, i) => '<span class="chip" id="chip' + i + '" style="--c:' + c[t.family] + '"><i></i>' + esc(t.label) + '</span>').join('');
+  const c = roll.col[dark() ? 'dark' : 'light'];
+  $('#chips').innerHTML = roll.tracks.map((t, i) => '<span class="chip" id="chip' + i + '" style="--c:' + c[i] + '"><i></i>' + esc(t.label) + '</span>').join('');
   lastChips = '';
 }
 
@@ -377,7 +404,7 @@ function drawRoll(now) {
   const dpr = window.devicePixelRatio || 1, W = canvas.clientWidth, H = canvas.clientHeight;
   if (!W) return;
   if (canvas.width !== Math.round(W * dpr) || canvas.height !== Math.round(H * dpr)) { canvas.width = Math.round(W * dpr); canvas.height = Math.round(H * dpr); }
-  const x = canvas.getContext('2d'), c = COL[dark() ? 'dark' : 'light'];
+  const x = canvas.getContext('2d'), c = roll.col[dark() ? 'dark' : 'light'];
   x.setTransform(dpr, 0, 0, dpr, 0, 0);
   x.clearRect(0, 0, W, H);
   const win = W < 600 ? 7 : 11, px = W / win, x0 = Math.round(W * 0.24), t0 = now - x0 / px, t1 = now + (W - x0) / px;
@@ -392,7 +419,7 @@ function drawRoll(now) {
     const sounding = s <= now && e > now;
     if (sounding) on.add(roll.tr[i]);
     x.globalAlpha = sounding ? 1 : (e <= now ? 0.28 : 0.62);
-    x.fillStyle = c[roll.tracks[roll.tr[i]].family];
+    x.fillStyle = c[roll.tr[i]];
     x.beginPath();
     if (x.roundRect) x.roundRect(xs, y, w, nh, Math.min(2, nh / 2)); else x.rect(xs, y, w, nh);
     x.fill();
