@@ -214,26 +214,48 @@ const COL = {
 // The instrument that plays highest (by its median note) gets the brightest, most vivid shade;
 // lower instruments get darker, greyer shades. FAM: OKLCH hue, then lightness of the brightest
 // shade in light and in dark mode. Keyboard layers (kb, kb2, kb3) keep their own colors from COL.
-const FAM = {st: [252, 0.62, 0.70], ww: [158, 0.66, 0.80], br: [92, 0.74, 0.86], vo: [318, 0.62, 0.74], pc: [28, 0.64, 0.72]};
-function oklchHex(L, C, h) {
+// Moving-score colors. Hue shows the family; within a family the instruments run from the top color
+// (highest instrument: brightest) to the bottom color (lowest: darkest and greyest), picked at equal
+// OKLab steps along that path. [L, C, h] in OKLCH; checks in build/agentwork/colors/search_all.py.
+const FAM = {
+  st: {light: [[0.75, 0.15, 210], [0.27, 0.09, 285]], dark: [[0.92, 0.15, 210], [0.47, 0.09, 280]]},
+  ww: {light: [[0.76, 0.17, 135], [0.28, 0.06, 192]], dark: [[0.92, 0.17, 135], [0.47, 0.06, 182]]},
+  br: {light: [[0.74, 0.18, 95], [0.34, 0.09, 66]], dark: [[0.93, 0.18, 95], [0.50, 0.09, 66]]},
+  vo: {light: [[0.66, 0.19, 318], [0.36, 0.09, 352]], dark: [[0.82, 0.15, 318], [0.52, 0.09, 352]]},
+  pc: {light: [[0.62, 0.19, 30], [0.40, 0.09, 40]], dark: [[0.74, 0.17, 30], [0.52, 0.09, 40]]}
+};
+function oklch(L, C, h) {  // [hex, L, a, b], with the chroma lowered until the color fits sRGB
   const tl = c => c <= 0.0031308 ? 12.92 * c : 1.055 * Math.pow(c, 1 / 2.4) - 0.055;
   for (;; C -= 0.005) {
     const a = C * Math.cos(h * Math.PI / 180), b = C * Math.sin(h * Math.PI / 180);
     const l = (L + 0.3963377774 * a + 0.2158037573 * b) ** 3, m = (L - 0.1055613458 * a - 0.0638541728 * b) ** 3, s = (L - 0.0894841775 * a - 1.2914855480 * b) ** 3;
     const rgb = [4.0767416621 * l - 3.3077115913 * m + 0.2309699292 * s, -1.2684380046 * l + 2.6097574011 * m - 0.3413193965 * s, -0.0041960863 * l - 0.7034186147 * m + 1.7076147010 * s];
-    if (C <= 0 || rgb.every(v => v >= -1e-4 && v <= 1 + 1e-4)) return '#' + rgb.map(v => Math.round(Math.max(0, Math.min(1, tl(Math.max(0, v)))) * 255).toString(16).padStart(2, '0')).join('');
+    if (C <= 0 || rgb.every(v => v >= -1e-4 && v <= 1 + 1e-4)) return ['#' + rgb.map(v => Math.round(Math.max(0, Math.min(1, tl(Math.max(0, v)))) * 255).toString(16).padStart(2, '0')).join(''), L, a, b];
   }
+}
+const RAMP = {};
+function famColor(fam, mode, u) {
+  const k = fam + mode;
+  if (!RAMP[k]) {
+    const [t, b] = FAM[fam][mode], pts = [], cum = [0];
+    for (let i = 0; i <= 240; i++) { const f = i / 240; pts.push(oklch(t[0] + (b[0] - t[0]) * f, t[1] + (b[1] - t[1]) * f, t[2] + (b[2] - t[2]) * f)); }
+    for (let i = 1; i < pts.length; i++) cum.push(cum[i - 1] + Math.hypot(pts[i][1] - pts[i - 1][1], pts[i][2] - pts[i - 1][2], pts[i][3] - pts[i - 1][3]));
+    RAMP[k] = {pts, cum};
+  }
+  const {pts, cum} = RAMP[k], tgt = u * cum[cum.length - 1];
+  let j = 0;
+  while (j < cum.length - 1 && cum[j] < tgt - 1e-9) j++;
+  return pts[j][0];
 }
 function trackColors(tracks, p, tr) {
   const med = tracks.map((_, i) => { const v = []; for (let k = 0; k < p.length; k++) if (tr[k] === i) v.push(p[k]); v.sort((a, b) => a - b); return v.length ? v[v.length >> 1] : 0; });
   const out = {light: [], dark: []};
   tracks.forEach((t, i) => {
-    const f = FAM[t.family];
-    if (!f) { out.light[i] = COL.light[t.family]; out.dark[i] = COL.dark[t.family]; return; }
+    if (!FAM[t.family]) { out.light[i] = COL.light[t.family]; out.dark[i] = COL.dark[t.family]; return; }
     const same = tracks.map((u, j) => j).filter(j => tracks[j].family === t.family).sort((a, b) => med[b] - med[a] || a - b);
     const u = same.length > 1 ? same.indexOf(i) / (same.length - 1) : 0;
-    out.light[i] = oklchHex(f[1] - 0.20 * u, 0.20 * (1 - 0.66 * u), f[0]);
-    out.dark[i] = oklchHex(f[2] - 0.20 * u, 0.20 * (1 - 0.66 * u), f[0]);
+    out.light[i] = famColor(t.family, 'light', u);
+    out.dark[i] = famColor(t.family, 'dark', u);
   });
   return out;
 }
@@ -418,7 +440,7 @@ function drawRoll(now) {
     const xs = x0 + (s - now) * px, w = Math.max(2, (e - s) * px - 2), y = 5 + (roll.hi - roll.p[i]) * rh + (rh - nh) / 2;
     const sounding = s <= now && e > now;
     if (sounding) on.add(roll.tr[i]);
-    x.globalAlpha = sounding ? 1 : (e <= now ? 0.28 : 0.62);
+    x.globalAlpha = sounding ? 1 : (e <= now ? 0.28 : 0.85);  // upcoming notes stay near full color so the shades stay apart
     x.fillStyle = c[roll.tr[i]];
     x.beginPath();
     if (x.roundRect) x.roundRect(xs, y, w, nh, Math.min(2, nh / 2)); else x.rect(xs, y, w, nh);
