@@ -1,7 +1,13 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8"><link rel="icon" href="data:,">
+<meta charset="utf-8"><link rel="icon" type="image/png" href="favicon.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#6e1b2a">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Listening room">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Listening room</title>
 <meta name="claude:search" content="A guided listening app for ten classical pieces, from Bach to Mahler. Pick a piece from the list, play the recording, and watch a moving score and printed themes light up while short notes explain each section, with history and sources below. Deep red header with white score panels. Also called a listening guide, music appreciation player or guided concert program.">
@@ -92,7 +98,10 @@ main{padding-top:22px}
 .exc .abc .hl path,.exc .abc .hl text,.exc .abc path.hl,.exc .abc text.hl{fill:var(--acc)}
 .exc .abc .abcjs-staff path, .exc .abc .abcjs-staff-extra path{fill:currentColor}
 .exc p{margin:4px 0 0;font-size:15px;color:var(--mute)}
-#nowcard{position:sticky;bottom:0;z-index:5;background:var(--bg);margin:18px -14px 0;padding:10px 14px 14px;border-top:3px solid var(--acc);max-height:44vh;overflow:auto;box-shadow:0 -10px 18px -14px rgba(0,0,0,.45);display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 16px;align-items:baseline}
+#nowcard{position:sticky;bottom:0;z-index:5;background:var(--bg);margin:18px -14px 0;padding:10px 14px 14px;border-top:3px solid var(--acc);max-height:44vh;overflow:auto;box-shadow:0 -10px 18px -14px rgba(0,0,0,.45);display:flex;gap:14px;align-items:flex-start}
+#play2{width:48px;height:48px;border-radius:50%;border:0;background:var(--vel);color:var(--onvel);flex:none;display:grid;place-items:center;margin-top:4px;position:sticky;top:0}
+#play2 svg{width:20px;height:20px;fill:currentColor}
+#nowbody{flex:1;min-width:0;display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 16px;align-items:baseline}
 #nowcard .k{font-size:14px;font-weight:700;color:var(--vel2);grid-column:1/-1}
 #nowcard .tm{font-variant-numeric:tabular-nums;color:var(--mute)}
 #nowcard h3{font-size:30px}
@@ -147,7 +156,7 @@ summary{font-family:"Cormorant Garamond",Georgia,serif;font-weight:700;font-size
  #list button{background:var(--panel);height:100%}
  aside .btn{display:none}
 }
-@media(max-width:600px){#nowcard{max-height:36vh}#nowcard h3{font-size:24px}#nowcard p{font-size:17px}.ticks button.ls{display:none}dl{grid-template-columns:minmax(0,1fr);gap:2px 0}dl dd{margin:0 0 10px}#events li,#events .evb{grid-template-columns:3.6em minmax(0,1fr)}}
+@media(max-width:600px){#nowcard{max-height:36vh;gap:12px}#play2{width:44px;height:44px}#nowcard h3{font-size:24px}#nowcard p{font-size:17px}.ticks button.ls{display:none}dl{grid-template-columns:minmax(0,1fr);gap:2px 0}dl dd{margin:0 0 10px}#events li,#events .evb{grid-template-columns:3.6em minmax(0,1fr)}}
 @media(prefers-reduced-motion:reduce){.exc{transition:none}}
 </style>
 </head>
@@ -163,7 +172,7 @@ summary{font-family:"Cormorant Garamond",Georgia,serif;font-weight:700;font-size
  <div id="part"></div>
  <p id="mark"></p>
  <div class="player">
-  <button id="play" type="button" aria-label="Play"><svg viewBox="0 0 24 24" id="ico"><path d="M7 4l13 8-13 8z"/></svg></button>
+  <button id="play" type="button" aria-label="Play"><svg viewBox="0 0 24 24" class="ico"><path d="M7 4l13 8-13 8z"/></svg></button>
   <div class="bar"><div class="ticks" id="ticks"></div><input id="seek" type="range" min="0" max="100" step="1" value="0" aria-label="Position in the recording"><div class="times"><span id="cur">0:00</span><span id="dur">0:00</span></div><div id="formmap" aria-label="The form of the piece: select a part to go to it"></div></div>
  </div>
  <div class="score">
@@ -172,7 +181,7 @@ summary{font-family:"Cormorant Garamond",Georgia,serif;font-weight:700;font-size
   <p id="instr"></p>
   <div id="ex"></div>
  </div>
- <div id="nowcard" aria-live="polite"></div>
+ <div id="nowcard"><button id="play2" type="button" aria-label="Play"><svg viewBox="0 0 24 24" class="ico"><path d="M7 4l13 8-13 8z"/></svg></button><div id="nowbody" aria-live="polite"></div></div>
  <section class="more" id="howbox"><h2>How the music works</h2><dl id="theory"></dl></section>
  <section class="more"><h2>Listening guide</h2><p id="intro"></p><ol id="events"></ol></section>
  <section class="more"><h2>About the piece</h2><dl id="facts"></dl></section>
@@ -418,7 +427,7 @@ function update(now) {
     document.querySelectorAll('#ticks button').forEach((b, i) => b.classList.toggle('on', i === ei));
     const e = P.events[Math.max(0, ei)];
     const part = fi >= 0 && ei >= 0 ? ' · ' + esc(P.form[fi].label) : '';
-    $('#nowcard').innerHTML = '<span class="k">' + (ei < 0 ? 'Coming up' : 'Now') + part + '</span><span class="tm">' + fmt(e.t) + '</span><h3>' + esc(e.title) + '</h3><p>' + tags(e.text) + '</p>';
+    $('#nowbody').innerHTML = '<span class="k">' + (ei < 0 ? 'Coming up' : 'Now') + part + '</span><span class="tm">' + fmt(e.t) + '</span><h3>' + esc(e.title) + '</h3><p>' + tags(e.text) + '</p>';
   }
   if (P.excerpts.length) {
     const bar = curBar(now), evx = ei >= 0 ? P.events[ei].ex : null, ids = P.excerpts.map(x => x.id);
@@ -474,19 +483,22 @@ async function choose(id, keepHash) {
 
 function setIcon() {
   const playing = !au.paused;
-  $('#play').setAttribute('aria-label', playing ? 'Pause' : 'Play');
-  $('#ico').innerHTML = playing ? '<path d="M6 4h4v16H6zM14 4h4v16h-4z"/>' : '<path d="M7 4l13 8-13 8z"/>';
+  for (const b of [$('#play'), $('#play2')]) {
+    b.setAttribute('aria-label', playing ? 'Pause' : 'Play');
+    b.querySelector('.ico').innerHTML = playing ? '<path d="M6 4h4v16H6zM14 4h4v16h-4z"/>' : '<path d="M7 4l13 8-13 8z"/>';
+  }
 }
 
 function jump(t) { exManual = null; au.currentTime = Math.max(0, Math.min(P.dur - 0.1, +t)); update(au.currentTime); if (au.paused) au.play().catch(() => {}); }
 
-$('#play').addEventListener('click', () => { if (au.paused) au.play().catch(() => { $('#nowcard').insertAdjacentHTML('afterbegin', '<span class="k">The recording could not start. Try again.</span>'); }); else au.pause(); });
+$('#play2').addEventListener('click', () => $('#play').click());
+$('#play').addEventListener('click', () => { if (au.paused) au.play().catch(() => { $('#nowbody').insertAdjacentHTML('afterbegin', '<span class="k">The recording could not start. Try again.</span>'); }); else au.pause(); });
 au.addEventListener('play', () => { setIcon(); if (!raf) raf = requestAnimationFrame(loop); });
 au.addEventListener('pause', () => { setIcon(); if (P) { store.pos = store.pos || {}; store.pos[P.id] = au.currentTime; save(); } });
 au.addEventListener('seeked', () => update(au.currentTime));
 au.addEventListener('emptied', setIcon);
 au.addEventListener('ended', () => { if (P) { store.pos = store.pos || {}; store.pos[P.id] = 0; save(); } });
-au.addEventListener('error', () => { $('#nowcard').innerHTML = '<span class="k">The recording could not be loaded.</span>'; });
+au.addEventListener('error', () => { $('#nowbody').innerHTML = '<span class="k">The recording could not be loaded.</span>'; });
 seek.addEventListener('input', () => { exManual = null; au.currentTime = +seek.value; update(+seek.value); });
 seek.addEventListener('pointerdown', () => { dragging = true; });
 addEventListener('pointerup', () => { dragging = false; });

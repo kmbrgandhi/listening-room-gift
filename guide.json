@@ -142,7 +142,7 @@
     {
      "id": "toccata",
      "title": "The opening of the toccata",
-     "abc": "X:1\nM:4/4\nL:1/16\nQ:\"Adagio\" \n%%score { (11 12) (21 22) 31 }\nK:C\nV:11 clef=treble\n!fermata!!mordent!a2z/ g/4f/4e/4d/4^c/ dz !fermata!z2 !fermata!!mordent!A2z/ E/F/^C/ Dz !fermata!z2 |x12 !arpeggio![_B,^CE]4- |[_B,^CE]4 D4\nV:12 clef=treble\n!fermata!!mordent!A2x/ G/4F/4E/4D/4^C/ Dx3 x8 |x16 |x4 A,4\nV:21 clef=bass\nx8 !fermata!!mordent!A,2z/ E,/F,/^C,/ D,z !fermata!z2 |!fermata!!mordent!A,2z/ G,/4F,/4E,/4D,/4^C,/ D,z !fermata!z2 z4 !arpeggio![C,E,G,]4- |[^C,E,G,]4- G,E,^F,2\nV:22 clef=bass\nx16 |!fermata!!mordent!A,,2x/ G,,/4F,,/4E,,/4D,,/4^C,,/ D,,x3 x8 |x4 D,4\nV:31 clef=bass\nz16 |z8 D,,8- |D,,8\n",
+     "abc": "X:1\nM:4/4\nL:1/16\nQ:\"Adagio\" \n%%score { (11 12) (21 22) 31 }\nK:C\nV:11 clef=treble\n!fermata!!mordent!a2z/ g/4f/4e/4d/4^c/ dz !fermata!z2 !fermata!!mordent!A2z/ E/F/^C/ Dz !fermata!z2 |x12 !arpeggio![_B,^CE]4- |[_B,^CE]4 D4 |]\nV:12 clef=treble\n!fermata!!mordent!A2x/ G/4F/4E/4D/4^C/ Dx3 x8 |x16 |x4 A,4 |]\nV:21 clef=bass\nx8 !fermata!!mordent!A,2z/ E,/F,/^C,/ D,z !fermata!z2 |!fermata!!mordent!A,2z/ G,/4F,/4E,/4D,/4^C,/ D,z !fermata!z2 z4 !arpeggio![C,E,G,]4- |[^C,E,G,]4- G,E,^F,2 |]\nV:22 clef=bass\nx16 |!fermata!!mordent!A,,2x/ G,,/4F,,/4E,,/4D,,/4^C,,/ D,,x3 x8 |x4 D,4 |]\nV:31 clef=bass\nz16 |z8 D,,8- |D,,8 |]\n",
      "glow": [
       [
        0.5,
@@ -163,7 +163,7 @@
     {
      "id": "subj",
      "title": "Bars 30–34: subject and answer",
-     "abc": "X:1\nM:4/4\nL:1/32\n%%score {1 2}\nK:Dm\nV:1 clef=treble\nz32  | z32  | z16 z2d2c2d2 B2d2A2d2  |\nV:2 clef=treble\nz16 z2A2G2A2 F2A2E2A2  | D2A2^C2A2 D2A2E2A2 F2A2A,2A2 =B,2A2C2A2  | D2A2^C2A2 D2A2E2A2 F4^F4 G4=C4  |\nV:1\n G2d2^F2d2 G2d2A2d2 B2d2D2d2 E2d2F2d2  | G2d2^F2d2 G2d2A2d2 B4d4 B4d4  |\nV:2\n B,4A,4 B,4C4 D4^F,4 G,4A,4  | B,4A,4 B,4^F,4 G,2G2G,2G2 D2G2D2G2  |",
+     "abc": "X:1\nM:4/4\nL:1/32\n%%score {1 2}\nK:Dm\nV:1 clef=treble\nz32 | z32 | z16 z2d2c2d2 B2d2A2d2 |\nV:2 clef=treble\nz16 z2A2G2A2 F2A2E2A2 | D2A2^C2A2 D2A2E2A2 F2A2A,2A2 =B,2A2C2A2 | D2A2^C2A2 D2A2E2A2 F4^F4 G4=C4 |\nV:1\nG2d2^F2d2 G2d2A2d2 B2d2D2d2 E2d2F2d2 | G2d2^F2d2 G2d2A2d2 B4d4 B4d4 |\nV:2\nB,4A,4 B,4C4 D4^F,4 G,4A,4 | B,4A,4 B,4^F,4 G,2G2G,2G2 D2G2D2G2 |",
      "anchor": 30,
      "src": "S",
      "note": "Lower staff: the subject, alone, in D minor; every other note is A. Upper staff, from bar 32: the answer, starting on D, in G minor (look for the F-sharp), while the first voice goes on below. [S] The last chord of the toccata, at the start of bar 30, is left out. Made by computer from the score data, so it is a study copy, not a printed edition."
@@ -1248,7 +1248,7 @@
     {
      "id": "moon-mel",
      "title": "Bars 5–9: the melody enters",
-     "abc": "X:1\nM:C|\nL:1/32\n%%score {1 2 3}\nK:C#m\nV:1 clef=treble\nz24 !pp!G6 G2 | G24 G6 G2 | G16 A16 | G16 F8 B8 | E8 z24 |\nV:2 clef=treble\n(3:2:3E,4G,4C4 (3:2:3G,4C4E4 (3:2:3G,4C4E4 (3:2:3G,4C4E4 | (3:2:3G,4D4F4 (3:2:3G,4D4F4 (3:2:3G,4D4F4 (3:2:3G,4D4F4 | (3:2:3G,4C4E4 (3:2:3G,4C4E4 (3:2:3A,4C4F4 (3:2:3A,4C4F4 | (3:2:3G,4B,4E4 (3:2:3G,4B,4E4 (3:2:3A,4B,4D4 (3:2:3A,4B,4D4 | (3:2:3G,4B,4E4 (3:2:3G,4B,4E4 (3:2:3G,4B,4E4 (3:2:3G,4B,4E4 |\nV:3 clef=bass\n[C,,G,,C,]32 | [^B,,,G,,^B,,]32 | [C,,C,]16 [F,,,F,,]16 | [B,,,B,,]16 [B,,,B,,]16 | [E,,E,]32 |",
+     "abc": "X:1\nM:C|\nL:1/32\n%%score {1 2 3}\nK:C#m\nV:1 clef=treble\nz24 !pp!G6G2 | G24 G6G2 | G16 A16 | G16 F8 B8 | E8 z24 |\nV:2 clef=treble\n(3:2:3E,4G,4C4 (3:2:3G,4C4E4 (3:2:3G,4C4E4 (3:2:3G,4C4E4 | (3:2:3G,4D4F4 (3:2:3G,4D4F4 (3:2:3G,4D4F4 (3:2:3G,4D4F4 | (3:2:3G,4C4E4 (3:2:3G,4C4E4 (3:2:3A,4C4F4 (3:2:3A,4C4F4 | (3:2:3G,4B,4E4 (3:2:3G,4B,4E4 (3:2:3A,4B,4D4 (3:2:3A,4B,4D4 | (3:2:3G,4B,4E4 (3:2:3G,4B,4E4 (3:2:3G,4B,4E4 (3:2:3G,4B,4E4 |\nV:3 clef=bass\n[C,,G,,C,]32 | [^B,,,G,,^B,,]32 | [C,,C,]16 [F,,,F,,]16 | [B,,,B,,]16 [B,,,B,,]16 | [E,,E,]32 |",
      "anchor": [
       5,
       42
@@ -1259,7 +1259,7 @@
     {
      "id": "moon-mode",
      "title": "Bars 9–12: E major turns to E minor",
-     "abc": "X:1\nM:C|\nL:1/32\n%%score {1 2 3}\nK:C#m\nV:1 clef=treble\nE8 z24 | z24 =G6 G2 | =G24 G6 G2 | =G24 F8 |\nV:2 clef=treble\n(3:2:3G,4B,4E4 (3:2:3G,4B,4E4 (3:2:3G,4B,4E4 (3:2:3G,4B,4E4 | (3:2:3=G,4B,4E4 (3:2:3G,4B,4E4 (3:2:3G,4B,4E4 (3:2:3G,4B,4E4 | (3:2:3=G,4B,4=F4 (3:2:3G,4B,4F4 (3:2:3G,4B,4F4 (3:2:3G,4B,4F4 | (3:2:3=G,4=C4E4 (3:2:3G,4B,4E4 (3:2:3G,4^C4E4 (3:2:3F,4C4E4 |\nV:3 clef=bass\n[E,,E,]32 | [E,,E,]32 | [=D,,=D,]32 | [=C,,=C,]8 [B,,,B,,]8 [^A,,,^A,,]16 |",
+     "abc": "X:1\nM:C|\nL:1/32\n%%score {1 2 3}\nK:C#m\nV:1 clef=treble\nE8 z24 | z24 =G6G2 | =G24 G6G2 | =G24 F8 |\nV:2 clef=treble\n(3:2:3G,4B,4E4 (3:2:3G,4B,4E4 (3:2:3G,4B,4E4 (3:2:3G,4B,4E4 | (3:2:3=G,4B,4E4 (3:2:3G,4B,4E4 (3:2:3G,4B,4E4 (3:2:3G,4B,4E4 | (3:2:3=G,4B,4=F4 (3:2:3G,4B,4F4 (3:2:3G,4B,4F4 (3:2:3G,4B,4F4 | (3:2:3=G,4=C4E4 (3:2:3G,4B,4E4 (3:2:3G,4^C4E4 (3:2:3F,4C4E4 |\nV:3 clef=bass\n[E,,E,]32 | [E,,E,]32 | [=D,,=D,]32 | [=C,,=C,]8 [B,,,B,,]8 [^A,,,^A,,]16 |",
      "anchor": 9,
      "src": "S",
      "note": "Bar 9 has G-sharp; bar 10 has G natural (look for the natural signs). Bar 12 reaches C major. [S]"
@@ -1299,7 +1299,7 @@
     {
      "id": "moon-cad",
      "title": "Bars 57–60: the final cadence",
-     "abc": "X:1\nM:C|\nL:1/32\n%%score {1 2 3}\nK:C#m\nV:1 clef=treble\nA8 A8 G8 G8 | F16 G8 A8 | G16 G16 | C8 z16 G,,6 G,,2 |\nV:2 clef=treble\n(3:2:3A,4E4G4 (3:2:3A,4D4F4 (3:2:3G,4D4F4 (3:2:3G,4C4E4 | (3:2:3F,4C4D4 (3:2:3F,4C4D4 (3:2:3G,4C4D4 (3:2:3A,4C4D4 | (3:2:3G,4C4E4 (3:2:3G,4C4E4 (3:2:3F,4^B,4D4 (3:2:3F,4B,4D4 | (3:2:3E,4G,4C4 (3:2:3G,4C4E4 (3:2:3G,4C4E4 (3:2:3G,4C4E4 |\nV:3 clef=bass\n[C,,C,]8 [D,,D,]8 [^B,,,^B,,]8 [C,,C,]8 | [A,,,A,,]16 [G,,,G,,]8 [F,,,F,,]8 | [G,,,G,,]16 [G,,,G,,]16 | C,,32 |",
+     "abc": "X:1\nM:C|\nL:1/32\n%%score {1 2 3}\nK:C#m\nV:1 clef=treble\nA8 A8 G8 G8 | F16 G8 A8 | G16 G16 | C8 z24 |\nV:2 clef=treble\n(3:2:3A,4E4G4 (3:2:3A,4D4F4 (3:2:3G,4D4F4 (3:2:3G,4C4E4 | (3:2:3F,4C4D4 (3:2:3F,4C4D4 (3:2:3G,4C4D4 (3:2:3A,4C4D4 | (3:2:3G,4C4E4 (3:2:3G,4C4E4 (3:2:3F,4^B,4D4 (3:2:3F,4B,4D4 | (3:2:3E,4G,4C4 (3:2:3G,4C4E4 (3:2:3G,4C4E4 (3:2:3G,4C4E4 |\nV:3 clef=bass\n[C,,C,]8 [D,,D,]8 [^B,,,^B,,]8 [C,,C,]8 | [A,,,A,,]16 [G,,,G,,]8 [F,,,F,,]8 | [G,,,G,,]16 [G,,,G,,]16 | C,,32 & x24 G,,6 G,,2 |",
      "anchor": 57,
      "src": "S",
      "note": "Bar 59: C-sharp minor over G-sharp in the bass, then G-sharp seventh; bar 60: C-sharp minor. The edition marks cresc. in bar 58 and p in bar 59. [S; MU]"
@@ -1307,7 +1307,7 @@
     {
      "id": "moon-coda",
      "title": "Bars 60–63: the dotted rhythm in the bass",
-     "abc": "X:1\nM:C|\nL:1/32\n%%score {1 2 3}\nK:C#m\nV:1 clef=bass\nC8 z16 G,,6 G,,2 | G,,24 G,,6 G,,2 | G,,24 G,,6 G,,2 | G,,24 G,,6 G,,2 |\nV:2 clef=treble\n(3:2:3E,4G,4C4 (3:2:3G,4C4E4 (3:2:3G,4C4E4 (3:2:3G,4C4E4 | (3:2:3G,4D4F4 (3:2:3G,4D4F4 (3:2:3G,4D4F4 (3:2:3G,4D4F4 | (3:2:3G,4E4C4 (3:2:3G4E4c4 (3:2:3G4e4c4 (3:2:3g4e4c4 | (3:2:3^B4d4A4 (3:2:3B4F4A4 (3:2:3D4F4A,4 (3:2:3^B,4G,4F,4 |\nV:3 clef=bass\nC,,32 | ^B,,,32 | C,,32 | G,,,32 |",
+     "abc": "X:1\nM:C|\nL:1/32\n%%score {1 2 3}\nK:C#m\nV:1 clef=bass\nC8 z16 G,,6G,,2 | G,,24 G,,6G,,2 | G,,24 G,,6G,,2 | G,,24 G,,6G,,2 |\nV:2 clef=treble\n(3:2:3E,4G,4C4 (3:2:3G,4C4E4 (3:2:3G,4C4E4 (3:2:3G,4C4E4 | (3:2:3G,4D4F4 (3:2:3G,4D4F4 (3:2:3G,4D4F4 (3:2:3G,4D4F4 | (3:2:3G,4E4C4 (3:2:3G4E4c4 (3:2:3G4e4c4 (3:2:3g4e4c4 | (3:2:3^B4d4A4 (3:2:3B4F4A4 (3:2:3D4F4A,4 (3:2:3^B,4G,4F,4 |\nV:3 clef=bass\nC,,32 | ^B,,,32 | C,,32 | G,,,32 |",
      "anchor": 60,
      "src": "S",
      "note": "The top staff (bass clef) is the low G-sharp that repeats the melody's dotted rhythm. [S]"
@@ -1591,7 +1591,7 @@
    "excerpts": [
     {
      "id": "motif",
-     "title": "The opening motif",
+     "title": "Bars 1–5: the opening motif",
      "abc": "X:1\nM:2/4\nL:1/16\nQ:\"Allegro con brio\" 1/2=108\nK:Cm\nz2 !ff!G2 G2G2 |!fermata!E8 |z2 F2 F2F2 |D8- |!fermata!D8 |\n",
      "anchor": 1,
      "src": "W",
@@ -1599,7 +1599,7 @@
     },
     {
      "id": "horn",
-     "title": "The horn call",
+     "title": "Bars 59–62: the horn call",
      "abc": "X:1\nM:2/4\nL:1/16\nK:Cm\nz2 \"^a 2\"!ff!B2 B2B2 |\"_sf\"E8 |\"_sf\"F8 |\"_sf\"B,8 |\n",
      "anchor": 59,
      "src": "W"
@@ -1607,7 +1607,7 @@
     {
      "id": "imit",
      "title": "Bars 6–10: the motif passed around",
-     "abc": "X:1\nM:2/4\nL:1/32\n%%score {1 2 3}\nK:Cm\nV:1 clef=treble name=\"Violin I\"\nz16 | z16 | z4 !p!e4 e4 e4 | c16- | c8 z8 |\nV:2 clef=treble name=\"Violin II\"\nz4 !p!G4 G4 G4 | E16- | E16- | E16- | E4 G4 G4 G4 |\nV:3 clef=alto name=\"Viola\"\nz16 | z4 !p!A4 A4 A4 | G16- | G16- | G8 z8 |",
+     "abc": "X:1\nM:2/4\nL:1/32\n%%score {1 2 3}\nK:Cm\nV:1 clef=treble name=\"Violin I\"\nz16 | z16 | z4 !p!e4 e4e4 | c16- | c8 z8 |\nV:2 clef=treble name=\"Violin II\"\nz4 !p!G4 G4G4 | E16- | E16- | E16- | E4G4 G4G4 |\nV:3 clef=alto name=\"Viola\"\nz16 | z4 !p!A4 A4A4 | G16- | G16- | G8 z8 |",
      "anchor": 6,
      "src": "S",
      "note": "Second violins, then violas, then first violins enter one after another, each marked p in the edition. [S; MU] Made by computer from the score data, so it is a study copy, not a printed edition."
@@ -1615,7 +1615,7 @@
     {
      "id": "second",
      "title": "Bars 63–66: the second theme",
-     "abc": "X:1\nM:2/4\nL:1/32\n%%score {1 2}\nK:Eb\nV:1 clef=treble name=\"Violin I\"\n!p!B8 e8 | d8 e8 | f8 c8 | c8 B8 |\nV:2 clef=bass name=\"Cellos\"\nz16 | z16 | z4 B,,4 B,,4 B,,4 | E,8 z8 |",
+     "abc": "X:1\nM:2/4\nL:1/32\n%%score {1 2}\nK:Eb\nV:1 clef=treble name=\"Violin I\"\n!p!B8 e8 | d8 e8 | f8 c8 | c8 B8 |\nV:2 clef=bass name=\"Cellos\"\nz16 | z16 | z4 B,,4 B,,4B,,4 | E,8 z8 |",
      "anchor": 63,
      "src": "S",
      "note": "Top: the first violins, marked p and dolce in the edition. Bottom: the cellos tap the motif's rhythm in bar 65. [S; MU]"
@@ -1623,7 +1623,7 @@
     {
      "id": "devcall",
      "title": "Bars 179–184: the call in the development",
-     "abc": "X:1\nM:2/4\nL:1/32\n%%score {1 2}\nK:Cm\nV:1 clef=treble name=\"Violin I\"\nd'4 !ff!d'4 d'4 d'4 | \"_sf\"g16 | \"_sf\"=a16 | \"_sf\"d16- | d16- | d16 |\nV:2 clef=bass name=\"Cellos\"\n^F,8 z8 | z16 | z16 | z8 C8- | C8 =A,8 | ^F,8 D,8 |",
+     "abc": "X:1\nM:2/4\nL:1/32\n%%score {1 2}\nK:Cm\nV:1 clef=treble name=\"Violin I\"\nd'4!ff!d'4 d'4d'4 | \"_sf\"g16 | \"_sf\"=a16 | \"_sf\"d16- | d16- | d16 |\nV:2 clef=bass name=\"Cellos\"\n^F,8 z8 | z16 | z16 | z8 C8- | C8 =A,8 | ^F,8 D,8 |",
      "anchor": 179,
      "src": "S",
      "note": "The violins play the shape of the horn call: a leap down, a step up, a leap down (D, G, A, D). The cellos answer from bar 182. [S] The edition marks ff. [MU]"
@@ -1631,7 +1631,7 @@
     {
      "id": "oboe",
      "title": "The oboe cadenza",
-     "abc": "X:1\nM:2/4\nL:1/32\nK:Cm\nV:1 clef=treble name=\"Oboe\"\n!fermata!g16 | \"^Adagio\"f8 e8 | d16 | e2 d2 c2 d2 f8 | e8 !fermata!d8 |",
+     "abc": "X:1\nM:2/4\nL:1/32\nK:Cm\nV:1 clef=treble name=\"Oboe\"\n!fermata!g16 | \"^Adagio\"f8 e8 | d16 | e2d2c2d2 f8 | e8 !fermata!d8 |",
      "anchor": 268,
      "src": "S",
      "note": "The edition prints the solo after the held G without bar lines and marks it Adagio, with a fermata at the end. [MU] Here it is split into 2/4 bars, as in the score data. [S]"
@@ -1639,7 +1639,7 @@
     {
      "id": "bassoon",
      "title": "The call in the bassoons",
-     "abc": "X:1\nM:2/4\nL:1/32\nK:Cm\nV:1 clef=bass name=\"Bassoon\"\nD8 z8 | z4 !ff!G4 G4 G4 | \"_sf\"C16 | \"_sf\"D16 | \"_sf\"G,16 |",
+     "abc": "X:1\nM:2/4\nL:1/32\nK:Cm\nV:1 clef=bass name=\"Bassoon\"\nD8 z8 | z4 !ff!G4 G4G4 | \"_sf\"C16 | \"_sf\"D16 | \"_sf\"G,16 |",
      "anchor": 307,
      "src": "S",
      "note": "The same call as the horns played in the exposition, now in C major: G, G, G, C, D, G. [S] The edition marks it ff, with sf on the three long notes. [MU]"
@@ -2175,7 +2175,7 @@
     {
      "id": "recit",
      "title": "Bars 8–10: the basses begin to \"speak\"",
-     "abc": "X:1\nM:3/4\nL:1/32\nK:Dm\nV:1 clef=bass\nz16 A,8 | E24- | E8 D4 ^C4 D4 E4 |",
+     "abc": "X:1\nM:3/4\nL:1/32\nK:Dm\nV:1 clef=bass\nz16 A,8 | E24- | E8 D4^C4 D4E4 |",
      "anchor": 8,
      "src": "S",
      "note": "Cellos and double basses. The baritone's recitative in bar 216 starts with the same notes and rhythm: A, a long E, then D, C-sharp, D, E. [S; W] Made by computer from the score data, so it is a study copy, not a printed edition."
@@ -2210,7 +2210,7 @@
     {
      "id": "var2",
      "title": "Bars 140–143: Variation 2",
-     "abc": "X:1\nM:C\nL:1/32\n%%score {1 2 3}\nK:D\nV:1 clef=treble\nf16 g8 a8 | a8 g8 f8 e8 | d16 e8 f8 | f12 e4 e16 |\nV:2 clef=treble\nF8 D8 E8 F8 | D12 E4 F4 D4 B,4 C4 | A,8 A16 A8- | A8 E8 C4 E4 F4 G4 |\nV:3 clef=bass\nA16 D16 | B,12 C4 D8 G8- | G8 F8 E8 D8- | D8 C8 B,8 A,8 |",
+     "abc": "X:1\nM:C\nL:1/32\n%%score {1 2 3}\nK:D\nV:1 clef=treble\nf16 g8 a8 | a8 g8 f8 e8 | d16 e8 f8 | f12 e4 e16 |\nV:2 clef=treble\nF8 D8 E8 F8 | D12 E4 F4D4 B,4C4 | A,8 A16 A8- | A8 E8 C4E4 F4G4 |\nV:3 clef=bass\nA16 D16 | B,12 C4 D8 G8- | G8 F8 E8 D8- | D8 C8 B,8 A,8 |",
      "anchor": 140,
      "src": "S",
      "note": "Top: first violins with the theme. Middle: second violins with a countermelody. Bottom: cellos, doubled by the violas, in a lower line; the double basses hold a low D at first. [S]"
@@ -2226,7 +2226,7 @@
     {
      "id": "fugato",
      "title": "Bars 431–436: the fugato subject and answer",
-     "abc": "X:1\nM:6/8\nL:1/32\n%%score {1 2}\nK:Bb\nV:1 clef=treble\nb8 z16 | z24 | z24 | z24 | a4 a4 a4 a4 b4 c'4 | c'4 d'4 c'4 b4 a4 g4 |\nV:2 clef=bass\nD4 D4 D4 D4 E4 F4 | F4 G4 F4 E4 D4 C4 | B,4 A,4 B,4 =B,4 C4 D4 | C4 F,4 F,4 B,4 B,,4 B,,4 | F8 F,4 F,12- | F,8 G,4 G,12 |",
+     "abc": "X:1\nM:6/8\nL:1/32\n%%score {1 2}\nK:Bb\nV:1 clef=treble\nb8 z16 | z24 | z24 | z24 | a4a4a4 a4b4c'4 | c'4d'4c'4 b4a4g4 |\nV:2 clef=bass\nD4D4D4 D4E4F4 | F4G4F4 E4D4C4 | B,4A,4B,4 =B,4C4D4 | C4F,4F,4 B,4B,,4B,,4 | F8 F,4 F,12- | F,8 G,4 G,12 |",
      "anchor": 431,
      "src": "S",
      "note": "Bottom: cellos (with the basses and bassoons) play the subject in B-flat major. Top: the violins' first B-flat ends the march section; four bars later, the first violins answer in F major. [S]"
@@ -2234,7 +2234,7 @@
     {
      "id": "dfugue",
      "title": "The double fugue begins",
-     "abc": "X:1\nM:6/4\nL:1/32\n%%score {1 2 3}\nK:D\nV:1 clef=treble\nz48 | f16 f8 g16 a8 | a16 g8 f16 e8 | d16 d8 e16 f8 |\nV:2 clef=treble\nz24 d24- | d24 d24 | c24 A24 | B24 B24 |\nV:3 clef=treble\nz48 | f4 A4 B4 c4 d4 e4 f4 e4 d4 e4 f4 g4 | a4 b4 a4 g4 a4 g4 f4 g4 f4 e4 f4 e4 | d4 F4 G4 A4 B4 c4 d4 c4 B4 c4 d4 e4 |",
+     "abc": "X:1\nM:6/4\nL:1/32\n%%score {1 2 3}\nK:D\nV:1 clef=treble\nz48 | f16 f8 g16 a8 | a16 g8 f16 e8 | d16 d8 e16 f8 |\nV:2 clef=treble\nz24 d24- | d24 d24 | c24 A24 | B24 B24 |\nV:3 clef=treble\nz48 | f4A4 B4c4 d4e4 f4e4 d4e4 f4g4 | a4b4 a4g4 a4g4 f4g4 f4e4 f4e4 | d4F4 G4A4 B4c4 d4c4 B4c4 d4e4 |",
      "anchor": 656,
      "src": "S",
      "note": "Top: sopranos with the Joy theme in a long-short rhythm. Middle: altos with the \"Seid umschlungen\" theme, whose first note is held across the bar line, as when the men first sang it. Bottom: first violins in running eighth notes. [S; W]"
@@ -2953,7 +2953,7 @@
     {
      "id": "penta",
      "title": "Bars 15–18: five notes only",
-     "abc": "X:1\nM:C\nL:1/32\n%%score {1 2}\nK:Db\nV:1 clef=treble name=\"English horn\"\n!pp!F6 A2 A8 F4 E4 D8 | E6 F2 A6 F2 E16 | F6 A2 A8 d6 e2 f8 | !f!e6 d2 e4 B4 d16 |\nV:2 clef=bass name=\"Bassoon\"\nz32 | z32 | !p!F,6 A,2 A,8 D6 E2 F8 | E6 D2 E4 B,4 D16 |",
+     "abc": "X:1\nM:C\nL:1/32\n%%score {1 2}\nK:Db\nV:1 clef=treble name=\"English horn\"\n!pp!F6A2 A8 F4E4 D8 | E6F2 A6F2 E16 | F6A2 A8 d6e2 f8 | !f!e6d2 e4B4 d16 |\nV:2 clef=bass name=\"Bassoon\"\nz32 | z32 | !p!F,6A,2 A,8 D6E2 F8 | E6D2 E4B,4 D16 |",
      "anchor": 15,
      "src": "S",
      "note": "At the pitch you hear. The tune uses only D-flat, E-flat, F, A-flat and B-flat. In bars 17 and 18 the bassoon doubles it an octave lower. [S] Dynamics from the edition. [MU]"
@@ -2969,7 +2969,7 @@
     {
      "id": "march",
      "title": "Bars 54–57: the funeral march",
-     "abc": "X:1\nM:C\nL:1/32\n%%score {1 2}\nK:C#m\nV:1 clef=treble name=\"Clarinet\"\n!pp!c16 d8 e8 | g8 f16 a8- | a8 g12 f8 e4 | e8 d8 f8 e4 d4 |\nV:2 clef=bass name=\"Basses\"\n\"^pizz.\"!pp!C,,4 E,,4 G,,4 C,,4 F,,4 A,,4 G,,4 C,,4 | F,,4 A,,4 =D,4 E,4 F,4 D,4 C,4 ^B,,4 | C,4 D,4 E,4 ^A,,4 ^B,,4 G,,4 C,4 =A,,4 | F,,4 G,,4 A,,4 F,,4 D,,4 F,,4 G,,4 G,,,4 |",
+     "abc": "X:1\nM:C\nL:1/32\n%%score {1 2}\nK:C#m\nV:1 clef=treble name=\"Clarinet\"\n!pp!c16 d8 e8 | g8 f16 a8- | a8 g12 f8 e4 | e8 d8 f8 e4d4 |\nV:2 clef=bass name=\"Basses\"\n\"^pizz.\"!pp!C,,4E,,4 G,,4C,,4 F,,4A,,4 G,,4C,,4 | F,,4A,,4 =D,4E,4 F,4D,4 C,4^B,,4 | C,4D,4 E,4^A,,4 ^B,,4G,,4 C,4=A,,4 | F,,4G,,4 A,,4F,,4 D,,4F,,4 G,,4G,,,4 |",
      "anchor": 54,
      "src": "S",
      "note": "Top: the first clarinet's melody, at the pitch you hear. Bottom: the plucked double basses, also at the pitch you hear (their part is printed an octave higher). [S; MU]"
@@ -2977,7 +2977,7 @@
     {
      "id": "trio",
      "title": "Bars 110–111: three soloists",
-     "abc": "X:1\nM:C\nL:1/32\n%%score {1 2 3}\nK:Db\nV:1 clef=treble name=\"Violin\"\n!pp!F6 A2 A8 F6 E2 D8 | E6 F2 A6 F2 E8 =E8 |\nV:2 clef=alto name=\"Viola\"\n!pp!D,32- | D,32 |\nV:3 clef=bass name=\"Cello\"\n!pp!D6 F2 F8 D6 A,2 F,8 | A,6 D2 E6 D2 C8 B,4 =A,4 |",
+     "abc": "X:1\nM:C\nL:1/32\n%%score {1 2 3}\nK:Db\nV:1 clef=treble name=\"Violin\"\n!pp!F6A2 A8 F6E2 D8 | E6F2 A6F2 E8 =E8 |\nV:2 clef=alto name=\"Viola\"\n!pp!D,32- | D,32 |\nV:3 clef=bass name=\"Cello\"\n!pp!D6F2 F8 D6A,2 F,8 | A,6D2 E6D2 C8 B,4=A,4 |",
      "anchor": 110,
      "src": "S",
      "note": "The edition marks these bars \"1 violin\", \"1 viola\" and \"1 cello\", pp. [MU] The violin plays the opening of the theme; the cello moves in harmony below it, and the viola holds D-flat. [S]"
